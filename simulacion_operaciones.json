@@ -54448,7 +54448,7 @@
     "id": "SAMPO.HE-2026-11-19",
     "ticker": "SAMPO.HE",
     "nombre": "Sampo Oyj",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-11-19",
     "precio_entrada": 9.8,
     "acciones": 10.204082,
@@ -54537,6 +54537,48 @@
         ]
       },
       "resumen_negocio": "Sampo Oyj, together with its subsidiaries, provides non-life insurance products and services in Finland, Sweden, Norway, Denmark, Estonia, Lithuania, Latvia, Spain, Gibraltar, Germany, the Netherlands, France, and the United Kingdom."
+    },
+    "precio_salida": 10.094,
+    "fecha_salida": "2026-11-30",
+    "sesiones": 7,
+    "motivo_salida": "stop subido",
+    "rentabilidad_bruta_pct": 3.0,
+    "rentabilidad_neta_pct": 1.0,
+    "resultado_neto_eur": 1.0,
+    "indice_pct": -0.36,
+    "vs_indice_pct": 1.36,
+    "rentabilidad_7d_pct": 2.45,
+    "exito": false,
+    "llego_al_objetivo": false,
+    "sesiones_hasta_equilibrio": null,
+    "precio_equilibrio": 9.996,
+    "estado_resultado": "flojo",
+    "explicacion": "Acabo en positivo (1.00 EUR) pero sin llegar a los 5 EUR limpios. La escalera protegio la ganancia, aunque fuera pequena.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 7,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 7,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 7,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x4": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 7,
+        "motivo": "stop subido"
+      }
     }
   },
   {
@@ -58019,6 +58061,101 @@
       },
       "profundizacion": null,
       "resumen_negocio": "Genesis Minerals Limited engages in the gold mining, project development, and exploration activities in Western Australia. Its flagship project is the Tower Hill project located in Leonora district."
+    }
+  },
+  {
+    "id": "ANET-2026-11-30",
+    "ticker": "ANET",
+    "nombre": "Arista Networks, Inc.",
+    "estado": "abierta",
+    "fecha_entrada": "2026-11-30",
+    "precio_entrada": 183.42,
+    "acciones": 0.545197,
+    "invertido": 100.0,
+    "posicion_ranking": 21,
+    "tramo": "21-30",
+    "score": 45.7,
+    "potencial_pct": 35.5,
+    "tarjeta": {
+      "ticker": "ANET",
+      "nombre_empresa": "Arista Networks, Inc.",
+      "isin": "US0404132054",
+      "sector": "Technology",
+      "score": 45.7,
+      "version_scoring": 33,
+      "precio_actual": 183.42,
+      "consenso": "strong_buy",
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 11.3,
+        "pct_strong_buy": 30.0,
+        "pct_vender": 0.0,
+        "total_analistas": 30
+      },
+      "precio_objetivo_medio": 248.61214,
+      "dispersion_pct": 51.2,
+      "momentum_30d_pct": -0.4,
+      "momentum_5d_pct": 9.4,
+      "fuerza_relativa_pct": 4.6,
+      "regimen_mercado": "adverso",
+      "indice_referencia": "^GSPC",
+      "rsi_14": 48.9,
+      "tendencia_tecnica": "mixta",
+      "sma50": 189.85,
+      "sma200": 169.43,
+      "tendencia_analistas": "estable",
+      "catalizador_resultados": null,
+      "cotiza_en_euros": false,
+      "liquidez_dia": 1596339599.922943,
+      "volumen_relativo": 0.7,
+      "volatilidad_diaria_pct": 6.09,
+      "sesiones_hasta_stop": 4,
+      "distancia_max_52s_pct": -15.4,
+      "metodo_datos": "periodo_220d",
+      "noticias": {
+        "sentimiento_total": 5,
+        "titulares": [
+          {
+            "titulo": "Arista Networks (ANET) Upgraded to Strong Buy: Here's What You Should Know - Yahoo Finance",
+            "fuente": "Yahoo Finance",
+            "sentimiento": 2
+          },
+          {
+            "titulo": "Arista Networks se dispara en Bolsa: claves de sus resultados - XTB.com",
+            "fuente": "XTB.com",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "Arista Networks, Inc. : Recibe una recomendación de compra del BNP Paribas - MarketScreener España",
+            "fuente": "MarketScreener España",
+            "sentimiento": 1
+          }
+        ]
+      },
+      "profundizacion": {
+        "sentimiento_adicional": 2,
+        "puntos_roe_sostenido": 3.0,
+        "verificado": true,
+        "ajuste": 0,
+        "titulares_adicionales": [
+          {
+            "titulo": "Arista Networks se dispara en Bolsa: claves de sus resultados - XTB.com",
+            "fuente": "XTB.com",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "Arista Networks supera las expectativas y brinda un nuevo respaldo al ciclo de inversión en IA. - XTB.com",
+            "fuente": "XTB.com",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "Arista Networks Stock Is Up 26% in 3 Months. Is It Still a Buy After a Third Guidance Hike? - TIKR.com",
+            "fuente": "TIKR.com",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "resumen_negocio": "Arista Networks, Inc. engages in the development, marketing, and sale of data-driven, client to cloud networking solutions for AI, data center, campus, and routing environments in the Americas, Europe, the Middle East, Africa, and the Asia-Pacific."
     }
   }
 ]
