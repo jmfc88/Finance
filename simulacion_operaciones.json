@@ -43404,7 +43404,7 @@
     "id": "VIE.PA-2026-11-04",
     "ticker": "VIE.PA",
     "nombre": "Veolia Environnement SA",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-11-04",
     "precio_entrada": 33.75,
     "acciones": 2.962963,
@@ -43471,6 +43471,90 @@
       },
       "profundizacion": null,
       "resumen_negocio": "Veolia Environnement SA designs and provides water, waste, and energy management solutions. It operates through France and Hazardous Waste Europe; Europe; Americas, Asia Pacific, Africa Middle-East; Water Technologies; and Other segments."
+    },
+    "precio_salida": 35.91,
+    "fecha_salida": "2026-12-02",
+    "sesiones": 20,
+    "motivo_salida": "plazo maximo",
+    "rentabilidad_bruta_pct": 6.4,
+    "rentabilidad_neta_pct": 4.4,
+    "resultado_neto_eur": 4.4,
+    "indice_pct": -1.36,
+    "vs_indice_pct": 5.76,
+    "rentabilidad_7d_pct": 3.53,
+    "exito": false,
+    "llego_al_objetivo": false,
+    "sesiones_hasta_equilibrio": null,
+    "precio_equilibrio": 34.425,
+    "estado_resultado": "flojo",
+    "explicacion": "Acabo en positivo (4.40 EUR) pero sin llegar a los 5 EUR limpios. La escalera protegio la ganancia, aunque fuera pequena.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": 4.4,
+        "neto_pct": 4.4,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": 4.4,
+        "neto_pct": 4.4,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": 4.4,
+        "neto_pct": 4.4,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "escalera + stop vol x4": {
+        "neto_eur": 4.4,
+        "neto_pct": 4.4,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "actual (8% / +5% / 5%)": {
+        "neto_eur": 4.4,
+        "neto_pct": 4.4,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "trailing suelto (7%)": {
+        "neto_eur": 4.4,
+        "neto_pct": 4.4,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "trailing pegado (3%)": {
+        "neto_eur": 4.4,
+        "neto_pct": 4.4,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "arranca antes (+3%)": {
+        "neto_eur": 4.4,
+        "neto_pct": 4.4,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "arranca despues (+8%)": {
+        "neto_eur": 4.4,
+        "neto_pct": 4.4,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "stop corto (5%)": {
+        "neto_eur": 4.4,
+        "neto_pct": 4.4,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "sin trailing, solo stop": {
+        "neto_eur": 4.4,
+        "neto_pct": 4.4,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      }
     }
   },
   {
@@ -53742,7 +53826,7 @@
     "id": "AMS.MC-2026-11-18",
     "ticker": "AMS.MC",
     "nombre": "Amadeus IT Group, S.A.",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-11-18",
     "precio_entrada": 61.12,
     "acciones": 1.636126,
@@ -53831,6 +53915,48 @@
         ]
       },
       "resumen_negocio": "Amadeus IT Group, S.A., together with its subsidiaries, operates as a transaction processor for the travel and tourism industry in Europe, Central and South America, the Middle East, Africa, and Asia Pacific."
+    },
+    "precio_salida": 62.9536,
+    "fecha_salida": "2026-12-02",
+    "sesiones": 10,
+    "motivo_salida": "stop subido",
+    "rentabilidad_bruta_pct": 3.0,
+    "rentabilidad_neta_pct": 1.0,
+    "resultado_neto_eur": 1.0,
+    "indice_pct": 0.42,
+    "vs_indice_pct": 0.58,
+    "rentabilidad_7d_pct": 2.68,
+    "exito": false,
+    "llego_al_objetivo": false,
+    "sesiones_hasta_equilibrio": null,
+    "precio_equilibrio": 62.3424,
+    "estado_resultado": "flojo",
+    "explicacion": "Acabo en positivo (1.00 EUR) pero sin llegar a los 5 EUR limpios. La escalera protegio la ganancia, aunque fuera pequena.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 10,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": -4.12,
+        "neto_pct": -4.12,
+        "sesiones": 2,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 10,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x4": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 10,
+        "motivo": "stop subido"
+      }
     }
   },
   {
