@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-06T19:35:40.527497",
+  "generado": "2026-12-06T22:14:13.206595",
   "version_scoring": 33,
   "regimen_mercado": {
     "euro": {
@@ -220,6 +220,106 @@
       }
     },
     {
+      "ticker": "BN.PA",
+      "descartado": false,
+      "nombre_empresa": "Danone S.A.",
+      "isin": null,
+      "precio_actual": 69.3,
+      "score": 53.9,
+      "consenso": "buy",
+      "precio_objetivo_medio": 78.5,
+      "dispersion_pct": 57.6,
+      "momentum_30d_pct": 1.1,
+      "momentum_5d_pct": 0.8,
+      "fuerza_relativa_pct": 1.6,
+      "regimen_mercado": "neutro",
+      "indice_referencia": "^STOXX50E",
+      "version_scoring": 33,
+      "metodo_datos": "periodo_220d",
+      "vwap": 66.0565,
+      "vwap_distancia_pct": 4.91,
+      "vwap_anclaje": "resultados",
+      "puntos_vwap": 4.91,
+      "roe_pct": 12.2,
+      "margen_operativo_pct": 13.5,
+      "per": 22.9,
+      "puntos_fundamentales": 3.34,
+      "horquilla_pct": null,
+      "coste_horquilla_200e": null,
+      "liquidez_dia": 94222245.99722672,
+      "volumen_relativo": 0.94,
+      "volatilidad_diaria_pct": 1.11,
+      "sesiones_hasta_stop": 125,
+      "distancia_max_52s_pct": -6.4,
+      "catalizador_resultados": null,
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 3.7,
+        "pct_strong_buy": 27.3,
+        "pct_vender": 0.0,
+        "total_analistas": 22
+      },
+      "cotiza_en_euros": true,
+      "noticias": {
+        "sentimiento_total": 5,
+        "titulares": [
+          {
+            "titulo": "Danone España dispara el beneficio tras vender sus acciones de la matriz francesa - Expansión",
+            "fuente": "Expansión",
+            "sentimiento": 2
+          },
+          {
+            "titulo": "Explore la estrategia de crecimiento Renew Danone | Grupo Danone - Danone",
+            "fuente": "Danone",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "Danone: Strong Fundamentals, Why I'm Raising My PT For 2027 (OTCMKTS:DANOY) - Seeking Alpha",
+            "fuente": "Seeking Alpha",
+            "sentimiento": 1
+          }
+        ]
+      },
+      "rsi_14": 42.7,
+      "tendencia_tecnica": "alcista",
+      "sma50": 64.43,
+      "sma200": 65.84,
+      "tendencia_analistas": "mejorando",
+      "sector": "Consumer Defensive",
+      "resumen_negocio": "Danone S.A. operates in the food and beverage industry in Europe, Ukraine, North America, China, North Asia, the Oceania, Latin America, rest of Asia, Africa, Turkey, the Middle East, and the Commonwealth of Independent States.",
+      "roe_sostenido": {
+        "roes": [
+          10.8,
+          11.4,
+          5.4,
+          5.4
+        ],
+        "anos": 4,
+        "media": 8.2,
+        "peor": 5.4,
+        "negativos": 0,
+        "puntos": 1.08
+      },
+      "profundizacion": {
+        "sentimiento_adicional": 0,
+        "puntos_roe_sostenido": 1.08,
+        "verificado": true,
+        "ajuste": 0,
+        "titulares_adicionales": [
+          {
+            "titulo": "Campari, Coca-Cola y Danone sufren el mayor recorte del margen previsto - El Economista",
+            "fuente": "El Economista",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "Here’s Why Danone Stock Could Jump 20% in 2026 - TIKR.com",
+            "fuente": "TIKR.com",
+            "sentimiento": 0
+          }
+        ]
+      }
+    },
+    {
       "ticker": "GLE.PA",
       "descartado": false,
       "nombre_empresa": "Société Générale Société anonyme",
@@ -409,106 +509,6 @@
           {
             "titulo": "L'Air Liquide S.A. (ENXTPA:AI) adquiere Lumiar Health Builders Equipamentos Hospitalares Ltda. - MarketScreener España",
             "fuente": "MarketScreener España",
-            "sentimiento": 0
-          }
-        ]
-      }
-    },
-    {
-      "ticker": "BN.PA",
-      "descartado": false,
-      "nombre_empresa": "Danone S.A.",
-      "isin": null,
-      "precio_actual": 69.3,
-      "score": 52.6,
-      "consenso": "buy",
-      "precio_objetivo_medio": 78.5,
-      "dispersion_pct": 57.6,
-      "momentum_30d_pct": 1.1,
-      "momentum_5d_pct": 0.8,
-      "fuerza_relativa_pct": 1.6,
-      "regimen_mercado": "neutro",
-      "indice_referencia": "^STOXX50E",
-      "version_scoring": 33,
-      "metodo_datos": "periodo_220d",
-      "vwap": 66.0565,
-      "vwap_distancia_pct": 4.91,
-      "vwap_anclaje": "resultados",
-      "puntos_vwap": 4.91,
-      "roe_pct": 12.2,
-      "margen_operativo_pct": 13.5,
-      "per": 22.9,
-      "puntos_fundamentales": 3.34,
-      "horquilla_pct": null,
-      "coste_horquilla_200e": null,
-      "liquidez_dia": 94222245.99722672,
-      "volumen_relativo": 0.94,
-      "volatilidad_diaria_pct": 1.11,
-      "sesiones_hasta_stop": 125,
-      "distancia_max_52s_pct": -6.4,
-      "catalizador_resultados": null,
-      "consenso_real": {
-        "excluida": false,
-        "empujon": 3.7,
-        "pct_strong_buy": 27.3,
-        "pct_vender": 0.0,
-        "total_analistas": 22
-      },
-      "cotiza_en_euros": true,
-      "noticias": {
-        "sentimiento_total": 4,
-        "titulares": [
-          {
-            "titulo": "Danone España dispara el beneficio tras vender sus acciones de la matriz francesa - Expansión",
-            "fuente": "Expansión",
-            "sentimiento": 2
-          },
-          {
-            "titulo": "Danone: Strong Fundamentals, Why I'm Raising My PT For 2027 (OTCMKTS:DANOY) - Seeking Alpha",
-            "fuente": "Seeking Alpha",
-            "sentimiento": 1
-          },
-          {
-            "titulo": "Danone North America’s Largest Plant in the World Continues Growth in the Shenandoah Valley | VEDP - VEDP",
-            "fuente": "VEDP",
-            "sentimiento": 1
-          }
-        ]
-      },
-      "rsi_14": 42.7,
-      "tendencia_tecnica": "alcista",
-      "sma50": 64.43,
-      "sma200": 65.84,
-      "tendencia_analistas": "mejorando",
-      "sector": "Consumer Defensive",
-      "resumen_negocio": "Danone S.A. operates in the food and beverage industry in Europe, Ukraine, North America, China, North Asia, the Oceania, Latin America, rest of Asia, Africa, Turkey, the Middle East, and the Commonwealth of Independent States.",
-      "roe_sostenido": {
-        "roes": [
-          10.8,
-          11.4,
-          5.4,
-          5.4
-        ],
-        "anos": 4,
-        "media": 8.2,
-        "peor": 5.4,
-        "negativos": 0,
-        "puntos": 1.08
-      },
-      "profundizacion": {
-        "sentimiento_adicional": 0,
-        "puntos_roe_sostenido": 1.08,
-        "verificado": true,
-        "ajuste": 0,
-        "titulares_adicionales": [
-          {
-            "titulo": "Campari, Coca-Cola y Danone sufren el mayor recorte del margen previsto - El Economista",
-            "fuente": "El Economista",
-            "sentimiento": 0
-          },
-          {
-            "titulo": "Here’s Why Danone Stock Could Jump 20% in 2026 - TIKR.com",
-            "fuente": "TIKR.com",
             "sentimiento": 0
           }
         ]
@@ -814,95 +814,6 @@
       }
     },
     {
-      "ticker": "GMD.AX",
-      "descartado": false,
-      "nombre_empresa": "Genesis Minerals Limited",
-      "isin": null,
-      "precio_actual": 7.44,
-      "score": 50.2,
-      "consenso": "strong_buy",
-      "precio_objetivo_medio": 8.67,
-      "dispersion_pct": 33.1,
-      "momentum_30d_pct": 1.5,
-      "momentum_5d_pct": 9.1,
-      "fuerza_relativa_pct": 6.6,
-      "regimen_mercado": "adverso",
-      "indice_referencia": "^GSPC",
-      "version_scoring": 33,
-      "metodo_datos": "periodo_220d",
-      "vwap": 6.8643,
-      "vwap_distancia_pct": 8.39,
-      "vwap_anclaje": "50 sesiones",
-      "puntos_vwap": 5.0,
-      "roe_pct": 36.1,
-      "margen_operativo_pct": 44.6,
-      "per": 14.0,
-      "puntos_fundamentales": 6.78,
-      "horquilla_pct": 0.4,
-      "coste_horquilla_200e": 0.8,
-      "liquidez_dia": 87938179.4701252,
-      "volumen_relativo": 1.16,
-      "volatilidad_diaria_pct": 5.34,
-      "sesiones_hasta_stop": 5,
-      "distancia_max_52s_pct": -13.7,
-      "catalizador_resultados": null,
-      "consenso_real": {
-        "excluida": false,
-        "empujon": 6.3,
-        "pct_strong_buy": 13.3,
-        "pct_vender": 0.0,
-        "total_analistas": 15
-      },
-      "cotiza_en_euros": false,
-      "noticias": {
-        "sentimiento_total": 3,
-        "titulares": [
-          {
-            "titulo": "Genesis Minerals Limited (ASX:GMD): How Is Its Expanded Gold Portfolio Reshaping Operations? - Kalkine",
-            "fuente": "Kalkine",
-            "sentimiento": 2
-          },
-          {
-            "titulo": "Genesis Minerals Limited : Obtiene una recomendación de compra de Argonaut Securities - MarketScreener España",
-            "fuente": "MarketScreener España",
-            "sentimiento": 1
-          },
-          {
-            "titulo": "Precio de acciones, noticias, cotización e historial de Genesis Minerals Limited (GMD.AX) - Yahoo",
-            "fuente": "Yahoo",
-            "sentimiento": 0
-          }
-        ]
-      },
-      "rsi_14": 58.2,
-      "tendencia_tecnica": "alcista",
-      "sma50": 6.91,
-      "sma200": 6.58,
-      "tendencia_analistas": "mejorando",
-      "sector": "Basic Materials",
-      "resumen_negocio": "Genesis Minerals Limited engages in the gold mining, project development, and exploration activities in Western Australia. Its flagship project is the Tower Hill project located in Leonora district.",
-      "roe_sostenido": {
-        "roes": [
-          29.0,
-          17.6,
-          8.5,
-          -13.3
-        ],
-        "anos": 4,
-        "media": 10.4,
-        "peor": -13.3,
-        "negativos": 1,
-        "puntos": 0.0
-      },
-      "profundizacion": {
-        "sentimiento_adicional": 0,
-        "puntos_roe_sostenido": 0.0,
-        "verificado": true,
-        "ajuste": 0,
-        "titulares_adicionales": []
-      }
-    },
-    {
       "ticker": "ENGI.PA",
       "descartado": false,
       "nombre_empresa": "Engie SA",
@@ -1108,12 +1019,101 @@
       }
     },
     {
+      "ticker": "GMD.AX",
+      "descartado": false,
+      "nombre_empresa": "Genesis Minerals Limited",
+      "isin": null,
+      "precio_actual": 7.44,
+      "score": 48.9,
+      "consenso": "strong_buy",
+      "precio_objetivo_medio": 8.67,
+      "dispersion_pct": 33.1,
+      "momentum_30d_pct": 1.5,
+      "momentum_5d_pct": 9.1,
+      "fuerza_relativa_pct": 6.6,
+      "regimen_mercado": "adverso",
+      "indice_referencia": "^GSPC",
+      "version_scoring": 33,
+      "metodo_datos": "periodo_220d",
+      "vwap": 6.8643,
+      "vwap_distancia_pct": 8.39,
+      "vwap_anclaje": "50 sesiones",
+      "puntos_vwap": 5.0,
+      "roe_pct": 36.1,
+      "margen_operativo_pct": 44.6,
+      "per": 14.0,
+      "puntos_fundamentales": 6.78,
+      "horquilla_pct": null,
+      "coste_horquilla_200e": null,
+      "liquidez_dia": 87938179.4701252,
+      "volumen_relativo": 1.16,
+      "volatilidad_diaria_pct": 5.34,
+      "sesiones_hasta_stop": 5,
+      "distancia_max_52s_pct": -13.7,
+      "catalizador_resultados": null,
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 6.3,
+        "pct_strong_buy": 13.3,
+        "pct_vender": 0.0,
+        "total_analistas": 15
+      },
+      "cotiza_en_euros": false,
+      "noticias": {
+        "sentimiento_total": 2,
+        "titulares": [
+          {
+            "titulo": "Genesis Minerals Limited (ASX:GMD): How Is Its Expanded Gold Portfolio Reshaping Operations? - Kalkine",
+            "fuente": "Kalkine",
+            "sentimiento": 2
+          },
+          {
+            "titulo": "Genesis Minerals Ltd (3G2.HA) Insider Ownership & Holdings - Yahoo Finance - Yahoo! Finance Canada",
+            "fuente": "Yahoo! Finance Canada",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "Macquarie Adjusts Genesis Minerals' Price Target to AU$9 - www.marketscreener.com",
+            "fuente": "www.marketscreener.com",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "rsi_14": 58.2,
+      "tendencia_tecnica": "alcista",
+      "sma50": 6.91,
+      "sma200": 6.58,
+      "tendencia_analistas": "mejorando",
+      "sector": "Basic Materials",
+      "resumen_negocio": "Genesis Minerals Limited engages in the gold mining, project development, and exploration activities in Western Australia. Its flagship project is the Tower Hill project located in Leonora district.",
+      "roe_sostenido": {
+        "roes": [
+          29.0,
+          17.6,
+          8.5,
+          -13.3
+        ],
+        "anos": 4,
+        "media": 10.4,
+        "peor": -13.3,
+        "negativos": 1,
+        "puntos": 0.0
+      },
+      "profundizacion": {
+        "sentimiento_adicional": 0,
+        "puntos_roe_sostenido": 0.0,
+        "verificado": true,
+        "ajuste": 0,
+        "titulares_adicionales": []
+      }
+    },
+    {
       "ticker": "SAN.PA",
       "descartado": false,
       "nombre_empresa": "Sanofi",
       "isin": "FR001400UEY9",
       "precio_actual": 99.63,
-      "score": 48.9,
+      "score": 48.8,
       "consenso": "buy",
       "precio_objetivo_medio": 108.58095,
       "dispersion_pct": 47.1,
@@ -1130,8 +1130,8 @@
       "puntos_vwap": 5.0,
       "roe_pct": 5.7,
       "margen_operativo_pct": 22.3,
-      "per": 28.4,
-      "puntos_fundamentales": 2.81,
+      "per": 28.8,
+      "puntos_fundamentales": 2.76,
       "horquilla_pct": null,
       "coste_horquilla_200e": null,
       "liquidez_dia": 259452077.92056656,
@@ -1208,6 +1208,111 @@
             "titulo": "Sanofi mejora previsiones para 2026 tras subir un 16% sus ventas en el segundo trimestre - El Economista",
             "fuente": "El Economista",
             "sentimiento": 1
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "TTE.PA",
+      "descartado": false,
+      "nombre_empresa": "TotalEnergies SE",
+      "isin": "NETTOTALOIL1",
+      "precio_actual": 80.55,
+      "score": 48.6,
+      "consenso": "buy",
+      "precio_objetivo_medio": 92.97301,
+      "dispersion_pct": 18.1,
+      "momentum_30d_pct": -0.2,
+      "momentum_5d_pct": 2.5,
+      "fuerza_relativa_pct": 0.3,
+      "regimen_mercado": "neutro",
+      "indice_referencia": "^STOXX50E",
+      "version_scoring": 33,
+      "metodo_datos": "periodo_220d",
+      "vwap": 80.3704,
+      "vwap_distancia_pct": 0.22,
+      "vwap_anclaje": "resultados",
+      "puntos_vwap": 0.22,
+      "roe_pct": 17.8,
+      "margen_operativo_pct": 17.0,
+      "per": 9.3,
+      "puntos_fundamentales": 5.7,
+      "horquilla_pct": null,
+      "coste_horquilla_200e": null,
+      "liquidez_dia": 236035747.72091675,
+      "volumen_relativo": 1.06,
+      "volatilidad_diaria_pct": 1.33,
+      "sesiones_hasta_stop": 87,
+      "distancia_max_52s_pct": -5.7,
+      "catalizador_resultados": null,
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 3.2,
+        "pct_strong_buy": 13.6,
+        "pct_vender": 4.5,
+        "total_analistas": 22
+      },
+      "cotiza_en_euros": true,
+      "noticias": {
+        "sentimiento_total": 2,
+        "titulares": [
+          {
+            "titulo": "TotalEnergies buys Enerparc's solar assets to expand German power business - Reuters",
+            "fuente": "Reuters",
+            "sentimiento": 2
+          },
+          {
+            "titulo": "Gráfico de rentabilidades estacionales de TotalEnergies SE (TOTBD.XD) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "TotalEnergies compra activos de Enerparc: 2 GW solares en Alemania - El Periódico de la Energía",
+            "fuente": "El Periódico de la Energía",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "rsi_14": 44.0,
+      "tendencia_tecnica": "alcista",
+      "sma50": 79.81,
+      "sma200": 75.14,
+      "tendencia_analistas": "estable",
+      "sector": "Energy",
+      "resumen_negocio": "TotalEnergies SE, an integrated energy company, produces and markets oil and biofuels, natural gas, biogas and low-carbon hydrogen, renewables, and electricity in France, the United States, Europe, Africa, and internationally.",
+      "roe_sostenido": {
+        "roes": [
+          11.4,
+          13.4,
+          18.3,
+          18.4
+        ],
+        "anos": 4,
+        "media": 15.4,
+        "peor": 11.4,
+        "negativos": 0,
+        "puntos": 2.28
+      },
+      "profundizacion": {
+        "sentimiento_adicional": 2,
+        "puntos_roe_sostenido": 2.28,
+        "verificado": true,
+        "ajuste": 0,
+        "titulares_adicionales": [
+          {
+            "titulo": "¿Por qué sube hoy la acción de TotalEnergies? - Investing.com España",
+            "fuente": "Investing.com España",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "TotalEnergies gana visibilidad en materia de dividendos - El Periódico de la Energía",
+            "fuente": "El Periódico de la Energía",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "TotalEnergies: solidez multienergía a precio de descuento - Estrategias de Inversión",
+            "fuente": "Estrategias de Inversión",
+            "sentimiento": 0
           }
         ]
       }
@@ -1294,7 +1399,7 @@
         "puntos": 1.68
       },
       "profundizacion": {
-        "sentimiento_adicional": 5,
+        "sentimiento_adicional": 6,
         "puntos_roe_sostenido": 1.68,
         "verificado": true,
         "ajuste": 0,
@@ -1340,7 +1445,7 @@
       "puntos_vwap": 0.09,
       "roe_pct": 16.1,
       "margen_operativo_pct": 63.8,
-      "per": 10.1,
+      "per": 10.3,
       "puntos_fundamentales": 5.89,
       "horquilla_pct": 1.26,
       "coste_horquilla_200e": 2.52,
@@ -1472,13 +1577,13 @@
             "sentimiento": 0
           },
           {
-            "titulo": "Unibail-Rodamco-Westfield se transforma en Westfield Group - distribucionactualidad.com",
-            "fuente": "distribucionactualidad.com",
+            "titulo": "Unibail-Rodamco-Westfield se convierte en Westfield Group - El Inmobiliario mes a mes",
+            "fuente": "El Inmobiliario mes a mes",
             "sentimiento": 0
           },
           {
-            "titulo": "Unibail-Rodamco-Westfield se convierte en Westfield Group - El Inmobiliario mes a mes",
-            "fuente": "El Inmobiliario mes a mes",
+            "titulo": "Unibail-Rodamco-Westfield se convierte en Westfield Group - Just Retail",
+            "fuente": "Just Retail",
             "sentimiento": 0
           }
         ]
@@ -1567,19 +1672,19 @@
         "sentimiento_total": 1,
         "titulares": [
           {
-            "titulo": "Akzo Nobel NV ADR rebajado por Kepler Cheuvreux por escaso potencial alcista - Investing.com España",
-            "fuente": "Investing.com España",
-            "sentimiento": -1
-          },
-          {
-            "titulo": "AkzoNobel cotiza al alza: Deutsche Bank eleva su recomendación a comprar - MarketScreener España",
-            "fuente": "MarketScreener España",
-            "sentimiento": 1
-          },
-          {
             "titulo": "Akzo Nobel N.V. : JP Morgan reaffirms its Buy rating - marketscreener.com",
             "fuente": "marketscreener.com",
             "sentimiento": 1
+          },
+          {
+            "titulo": "AkzoNobel completes sale of Indonesia Decorative Paints business to Nippon Paint - AkzoNobel",
+            "fuente": "AkzoNobel",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "Akzo Nobel N.V. (AKZO.VI) Seasonal returns chart - Yahoo Finance UK",
+            "fuente": "Yahoo Finance UK",
+            "sentimiento": 0
           }
         ]
       },
@@ -1635,7 +1740,7 @@
       "precio_actual": 56.68,
       "score": 47.7,
       "consenso": "buy",
-      "precio_objetivo_medio": 70.99304,
+      "precio_objetivo_medio": 70.95462,
       "dispersion_pct": 47.4,
       "momentum_30d_pct": 4.3,
       "momentum_5d_pct": 4.1,
@@ -1677,13 +1782,13 @@
             "sentimiento": 0
           },
           {
-            "titulo": "Gráfico de rentabilidades estacionales de ArcelorMittal SA (MT.PA) - Yahoo",
-            "fuente": "Yahoo",
+            "titulo": "ArcelorMittal y los sindicatos constituyen la mesa negociadora del ERE que podría afectar a 233 trabajadores - La Voz de Asturias",
+            "fuente": "La Voz de Asturias",
             "sentimiento": 0
           },
           {
-            "titulo": "ArcelorMittal y los sindicatos constituyen la mesa negociadora del ERE que podría afectar a 233 trabajadores - La Voz de Asturias",
-            "fuente": "La Voz de Asturias",
+            "titulo": "ArcelorMittal recompra 140.000 acciones a un precio medio de 52,42 euros - Investing.com España",
+            "fuente": "Investing.com España",
             "sentimiento": 0
           }
         ]
@@ -1709,20 +1814,20 @@
         "puntos": 0.34
       },
       "profundizacion": {
-        "sentimiento_adicional": 3,
+        "sentimiento_adicional": 4,
         "puntos_roe_sostenido": 0.34,
         "verificado": true,
         "ajuste": 0,
         "titulares_adicionales": [
           {
-            "titulo": "ArcelorMittal supera las previsiones de beneficio operativo gracias al freno de la UE a las importaciones de acero - MarketScreener España",
+            "titulo": "ArcelorMittal supera las previsiones de beneficios gracias a las medidas de la UE - MarketScreener España",
             "fuente": "MarketScreener España",
             "sentimiento": 2
           },
           {
-            "titulo": "Deutsche Bank eleva sus previsiones para ArcelorMittal - MarketScreener España",
+            "titulo": "ArcelorMittal supera las previsiones de beneficio operativo gracias al freno de la UE a las importaciones de acero - MarketScreener España",
             "fuente": "MarketScreener España",
-            "sentimiento": 1
+            "sentimiento": 2
           },
           {
             "titulo": "Jefferies, J.P. Morgan y Bankinter sitúan en 2027 el recorrido de ArcelorMittal - Benzinga España",
@@ -1955,7 +2060,7 @@
       "puntos_vwap": 0.02,
       "roe_pct": 20.4,
       "margen_operativo_pct": 24.2,
-      "per": 7.8,
+      "per": 7.0,
       "puntos_fundamentales": 6.42,
       "horquilla_pct": 0.62,
       "coste_horquilla_200e": 1.24,
@@ -2032,216 +2137,6 @@
           {
             "titulo": "Gráfico de acciones interactivo de Poste Italiane S.p.A.(PSTEY) - Yahoo",
             "fuente": "Yahoo",
-            "sentimiento": 0
-          }
-        ]
-      }
-    },
-    {
-      "ticker": "TTE.PA",
-      "descartado": false,
-      "nombre_empresa": "TotalEnergies SE",
-      "isin": "NETTOTALOIL1",
-      "precio_actual": 80.55,
-      "score": 47.3,
-      "consenso": "buy",
-      "precio_objetivo_medio": 93.003204,
-      "dispersion_pct": 18.1,
-      "momentum_30d_pct": -0.2,
-      "momentum_5d_pct": 2.5,
-      "fuerza_relativa_pct": 0.3,
-      "regimen_mercado": "neutro",
-      "indice_referencia": "^STOXX50E",
-      "version_scoring": 33,
-      "metodo_datos": "periodo_220d",
-      "vwap": 80.3704,
-      "vwap_distancia_pct": 0.22,
-      "vwap_anclaje": "resultados",
-      "puntos_vwap": 0.22,
-      "roe_pct": 17.8,
-      "margen_operativo_pct": 17.0,
-      "per": 9.3,
-      "puntos_fundamentales": 5.7,
-      "horquilla_pct": null,
-      "coste_horquilla_200e": null,
-      "liquidez_dia": 236035747.72091675,
-      "volumen_relativo": 1.06,
-      "volatilidad_diaria_pct": 1.33,
-      "sesiones_hasta_stop": 87,
-      "distancia_max_52s_pct": -5.7,
-      "catalizador_resultados": null,
-      "consenso_real": {
-        "excluida": false,
-        "empujon": 3.2,
-        "pct_strong_buy": 13.6,
-        "pct_vender": 4.5,
-        "total_analistas": 22
-      },
-      "cotiza_en_euros": true,
-      "noticias": {
-        "sentimiento_total": 1,
-        "titulares": [
-          {
-            "titulo": "TotalEnergies: Record Downstream Cash Flow Doesn’t Fix An Unattractive Risk-Reward (TTE) - Seeking Alpha",
-            "fuente": "Seeking Alpha",
-            "sentimiento": 1
-          },
-          {
-            "titulo": "Gráfico de rentabilidades estacionales de TotalEnergies SE (TOTBD.XD) - Yahoo",
-            "fuente": "Yahoo",
-            "sentimiento": 0
-          },
-          {
-            "titulo": "TotalEnergies compra activos de Enerparc: 2 GW solares en Alemania - El Periódico de la Energía",
-            "fuente": "El Periódico de la Energía",
-            "sentimiento": 0
-          }
-        ]
-      },
-      "rsi_14": 44.0,
-      "tendencia_tecnica": "alcista",
-      "sma50": 79.81,
-      "sma200": 75.14,
-      "tendencia_analistas": "estable",
-      "sector": "Energy",
-      "resumen_negocio": "TotalEnergies SE, an integrated energy company, produces and markets oil and biofuels, natural gas, biogas and low-carbon hydrogen, renewables, and electricity in France, the United States, Europe, Africa, and internationally.",
-      "roe_sostenido": {
-        "roes": [
-          11.4,
-          13.4,
-          18.3,
-          18.4
-        ],
-        "anos": 4,
-        "media": 15.4,
-        "peor": 11.4,
-        "negativos": 0,
-        "puntos": 2.28
-      },
-      "profundizacion": {
-        "sentimiento_adicional": 2,
-        "puntos_roe_sostenido": 2.28,
-        "verificado": true,
-        "ajuste": 0,
-        "titulares_adicionales": [
-          {
-            "titulo": "TotalEnergies SE ADR supera por 0,43$ las previsiones de BPA en el tercer trimestre del año - Investing.com España",
-            "fuente": "Investing.com España",
-            "sentimiento": 1
-          },
-          {
-            "titulo": "TotalEnergies gana visibilidad en materia de dividendos - El Periódico de la Energía",
-            "fuente": "El Periódico de la Energía",
-            "sentimiento": 1
-          },
-          {
-            "titulo": "TotalEnergies: solidez multienergía a precio de descuento - Estrategias de Inversión",
-            "fuente": "Estrategias de Inversión",
-            "sentimiento": 0
-          }
-        ]
-      }
-    },
-    {
-      "ticker": "ASRNL.AS",
-      "descartado": false,
-      "nombre_empresa": "ASR Nederland N.V.",
-      "isin": null,
-      "precio_actual": 81.86,
-      "score": 46.7,
-      "consenso": "buy",
-      "precio_objetivo_medio": 82.87571,
-      "dispersion_pct": 90.5,
-      "momentum_30d_pct": 4.5,
-      "momentum_5d_pct": 3.9,
-      "fuerza_relativa_pct": 5.0,
-      "regimen_mercado": "neutro",
-      "indice_referencia": "^STOXX50E",
-      "version_scoring": 33,
-      "metodo_datos": "periodo_220d",
-      "vwap": 76.4452,
-      "vwap_distancia_pct": 7.08,
-      "vwap_anclaje": "50 sesiones",
-      "puntos_vwap": 5.0,
-      "roe_pct": 12.2,
-      "margen_operativo_pct": 38.9,
-      "per": 16.0,
-      "puntos_fundamentales": 4.97,
-      "horquilla_pct": null,
-      "coste_horquilla_200e": null,
-      "liquidez_dia": 37027640.877571106,
-      "volumen_relativo": 1.51,
-      "volatilidad_diaria_pct": 1.46,
-      "sesiones_hasta_stop": 73,
-      "distancia_max_52s_pct": -1.7,
-      "catalizador_resultados": null,
-      "consenso_real": {
-        "excluida": false,
-        "empujon": 7.7,
-        "pct_strong_buy": 33.3,
-        "pct_vender": 0.0,
-        "total_analistas": 15
-      },
-      "cotiza_en_euros": true,
-      "noticias": {
-        "sentimiento_total": 1,
-        "titulares": [
-          {
-            "titulo": "ASR Nederland N.V. : Berenberg Research mantiene una recomendación de compra. - MarketScreener España",
-            "fuente": "MarketScreener España",
-            "sentimiento": 1
-          },
-          {
-            "titulo": "Gráfico de rentabilidades estacionales de ASR Nederland N.V. (ASRNL.AS) - Yahoo",
-            "fuente": "Yahoo",
-            "sentimiento": 0
-          },
-          {
-            "titulo": "Perfil y datos de empresa de ASR Nederland NV (A16.HA) - Yahoo",
-            "fuente": "Yahoo",
-            "sentimiento": 0
-          }
-        ]
-      },
-      "rsi_14": 57.7,
-      "tendencia_tecnica": "alcista",
-      "sma50": 76.07,
-      "sma200": 67.35,
-      "tendencia_analistas": "mejorando",
-      "sector": "Financial Services",
-      "resumen_negocio": "ASR Nederland N.V. provides insurance, pensions, and mortgages products and services for consumers, businesses, and employers in the Netherlands. The company operates through five segments: Non-Life, Life, Asset Management, Distribution and Services, and Holding and Other.",
-      "roe_sostenido": {
-        "roes": [
-          5.4,
-          9.7,
-          11.6,
-          -27.8
-        ],
-        "anos": 4,
-        "media": -0.3,
-        "peor": -27.8,
-        "negativos": 1,
-        "puntos": 0.0
-      },
-      "profundizacion": {
-        "sentimiento_adicional": 1,
-        "puntos_roe_sostenido": 0.0,
-        "verificado": true,
-        "ajuste": 0,
-        "titulares_adicionales": [
-          {
-            "titulo": "ASR Nederland N.V. : Berenberg Research mantiene una recomendación de compra. - MarketScreener España",
-            "fuente": "MarketScreener España",
-            "sentimiento": 1
-          },
-          {
-            "titulo": "Calificaciones, estimaciones y previsiones de analistas de ASR Nederland NV (A16.HA) - Yahoo",
-            "fuente": "Yahoo",
-            "sentimiento": 0
-          },
-          {
-            "titulo": "Calificaciones de analistas financieros, estimaciones y pronósticos de ASR Nederland NV (A16.HA) - Yahoo Finanzas",
-            "fuente": "Yahoo Finanzas",
             "sentimiento": 0
           }
         ]
@@ -2353,200 +2248,105 @@
       }
     },
     {
-      "ticker": "VALMT.HE",
+      "ticker": "ASRNL.AS",
       "descartado": false,
-      "nombre_empresa": "Valmet Oyj",
+      "nombre_empresa": "ASR Nederland N.V.",
       "isin": null,
-      "precio_actual": 28.52,
+      "precio_actual": 81.86,
       "score": 45.4,
       "consenso": "buy",
-      "precio_objetivo_medio": 32.58333,
-      "dispersion_pct": 30.4,
-      "momentum_30d_pct": -2.4,
-      "momentum_5d_pct": 1.6,
-      "fuerza_relativa_pct": -1.9,
+      "precio_objetivo_medio": 82.87571,
+      "dispersion_pct": 90.5,
+      "momentum_30d_pct": 4.5,
+      "momentum_5d_pct": 3.9,
+      "fuerza_relativa_pct": 5.0,
       "regimen_mercado": "neutro",
       "indice_referencia": "^STOXX50E",
       "version_scoring": 33,
       "metodo_datos": "periodo_220d",
-      "vwap": 28.4255,
-      "vwap_distancia_pct": 0.33,
-      "vwap_anclaje": "resultados",
-      "puntos_vwap": 0.33,
-      "roe_pct": 11.2,
-      "margen_operativo_pct": 10.1,
-      "per": 18.4,
-      "puntos_fundamentales": 3.25,
-      "horquilla_pct": 0.14,
-      "coste_horquilla_200e": 0.28,
-      "liquidez_dia": 5312374.173910141,
-      "volumen_relativo": 1.73,
-      "volatilidad_diaria_pct": 1.31,
-      "sesiones_hasta_stop": 90,
-      "distancia_max_52s_pct": -3.2,
-      "catalizador_resultados": null,
-      "consenso_real": {
-        "excluida": false,
-        "empujon": 2.0,
-        "pct_strong_buy": 16.7,
-        "pct_vender": 0.0,
-        "total_analistas": 6
-      },
-      "cotiza_en_euros": true,
-      "noticias": {
-        "sentimiento_total": 4,
-        "titulares": [
-          {
-            "titulo": "Valmet secures board upgrade contract with Egypt’s Greenliner - Yahoo Finance",
-            "fuente": "Yahoo Finance",
-            "sentimiento": 2
-          },
-          {
-            "titulo": "Valmet Oyj : accelerates Greenliner’s next growth leap with a board machine upgrade and expert services - www.marketscreener.com",
-            "fuente": "www.marketscreener.com",
-            "sentimiento": 2
-          },
-          {
-            "titulo": "Gráfico de rentabilidades estacionales de Valmet Oyj (VLMTY) - Yahoo",
-            "fuente": "Yahoo",
-            "sentimiento": 0
-          }
-        ]
-      },
-      "rsi_14": 47.8,
-      "tendencia_tecnica": "alcista",
-      "sma50": 27.88,
-      "sma200": 25.18,
-      "tendencia_analistas": null,
-      "sector": "Industrials",
-      "resumen_negocio": "Valmet Oyj develops and supplies process technologies, automation, and services for the pulp, paper, and energy industries in North America, Latin America, EMEA, China, and Asia-Pacific.",
-      "roe_sostenido": {
-        "roes": [
-          10.8,
-          10.7,
-          13.9,
-          13.5
-        ],
-        "anos": 4,
-        "media": 12.2,
-        "peor": 10.7,
-        "negativos": 0,
-        "puntos": 2.14
-      },
-      "profundizacion": {
-        "sentimiento_adicional": 0,
-        "puntos_roe_sostenido": 2.14,
-        "verificado": true,
-        "ajuste": 0,
-        "titulares_adicionales": [
-          {
-            "titulo": "Precio de acciones, noticias, cotización e historial de Valmet Oyj (VALMT.HE) - Yahoo",
-            "fuente": "Yahoo",
-            "sentimiento": 0
-          },
-          {
-            "titulo": "Valmet introduces ultra-high definition optics to fiber analysis - Cision News",
-            "fuente": "Cision News",
-            "sentimiento": 0
-          }
-        ]
-      }
-    },
-    {
-      "ticker": "NN.AS",
-      "descartado": false,
-      "nombre_empresa": "NN Group N.V.",
-      "isin": null,
-      "precio_actual": 80.4,
-      "score": 44.1,
-      "consenso": "buy",
-      "precio_objetivo_medio": 85.07071,
-      "dispersion_pct": 38.9,
-      "momentum_30d_pct": -0.2,
-      "momentum_5d_pct": 1.1,
-      "fuerza_relativa_pct": 0.3,
-      "regimen_mercado": "neutro",
-      "indice_referencia": "^STOXX50E",
-      "version_scoring": 33,
-      "metodo_datos": "periodo_220d",
-      "vwap": 72.5832,
-      "vwap_distancia_pct": 10.77,
-      "vwap_anclaje": "resultados",
+      "vwap": 76.4452,
+      "vwap_distancia_pct": 7.08,
+      "vwap_anclaje": "50 sesiones",
       "puntos_vwap": 5.0,
-      "roe_pct": 8.8,
-      "margen_operativo_pct": 35.4,
-      "per": 11.9,
+      "roe_pct": 12.2,
+      "margen_operativo_pct": 38.9,
+      "per": 16.0,
       "puntos_fundamentales": 4.97,
       "horquilla_pct": null,
       "coste_horquilla_200e": null,
-      "liquidez_dia": 42714337.969329834,
-      "volumen_relativo": 1.29,
-      "volatilidad_diaria_pct": 1.3,
-      "sesiones_hasta_stop": 91,
-      "distancia_max_52s_pct": -2.4,
+      "liquidez_dia": 37027640.877571106,
+      "volumen_relativo": 1.51,
+      "volatilidad_diaria_pct": 1.46,
+      "sesiones_hasta_stop": 73,
+      "distancia_max_52s_pct": -1.7,
       "catalizador_resultados": null,
       "consenso_real": {
         "excluida": false,
-        "empujon": 0,
-        "pct_strong_buy": 21.4,
+        "empujon": 7.7,
+        "pct_strong_buy": 33.3,
         "pct_vender": 0.0,
-        "total_analistas": 14
+        "total_analistas": 15
       },
       "cotiza_en_euros": true,
       "noticias": {
-        "sentimiento_total": 2,
+        "sentimiento_total": 0,
         "titulares": [
           {
-            "titulo": "Continued strong commercial performance in the first half of 2026, resulting in 5% growth in operating capital generation - NN Group",
-            "fuente": "NN Group",
-            "sentimiento": 2
-          },
-          {
-            "titulo": "Accionistas principales de acciones de ASR Nederland NV (A16.HA) - Yahoo",
-            "fuente": "Yahoo",
+            "titulo": "ASRNLN | ASR Nederland N.V. Stock Overview (Mexico) - Barron's",
+            "fuente": "Barron's",
             "sentimiento": 0
           },
           {
-            "titulo": "Transacciones de personas con información privilegiada de ASR Nederland NV (A16.HA) - Yahoo",
-            "fuente": "Yahoo",
+            "titulo": "ASR Nederland N.V. (ARNNY) Analyst/Investor Day - Slideshow - Seeking Alpha",
+            "fuente": "Seeking Alpha",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "ASR Nederland N.V. (ASRNL.AS) stock price, news, quote and history - Yahoo Finance Australia",
+            "fuente": "Yahoo Finance Australia",
             "sentimiento": 0
           }
         ]
       },
-      "rsi_14": 46.9,
+      "rsi_14": 57.7,
       "tendencia_tecnica": "alcista",
-      "sma50": 78.24,
-      "sma200": 74.0,
-      "tendencia_analistas": "estable",
+      "sma50": 76.07,
+      "sma200": 67.35,
+      "tendencia_analistas": "mejorando",
       "sector": "Financial Services",
-      "resumen_negocio": "NN Group N.V., a financial services company, provides life and non-life insurance products in the Netherlands and internationally. It operates through the Netherlands Life, the Netherlands Non-Life, Insurance Europe, Japan Life, and NN Bank segments.",
+      "resumen_negocio": "ASR Nederland N.V. provides insurance, pensions, and mortgages products and services for consumers, businesses, and employers in the Netherlands. The company operates through five segments: Non-Life, Life, Asset Management, Distribution and Services, and Holding and Other.",
       "roe_sostenido": {
         "roes": [
-          5.6,
-          7.3,
-          5.6,
-          7.8
+          5.4,
+          9.7,
+          11.6,
+          -27.8
         ],
         "anos": 4,
-        "media": 6.6,
-        "peor": 5.6,
-        "negativos": 0,
-        "puntos": 1.12
+        "media": -0.3,
+        "peor": -27.8,
+        "negativos": 1,
+        "puntos": 0.0
       },
       "profundizacion": {
-        "sentimiento_adicional": 0,
-        "puntos_roe_sostenido": 1.12,
+        "sentimiento_adicional": 1,
+        "puntos_roe_sostenido": 0.0,
         "verificado": true,
         "ajuste": 0,
         "titulares_adicionales": [
           {
-            "titulo": "Acciones NN Group N.V. - Cotizacion NN Euronext Amsterdam - MarketScreener España",
+            "titulo": "ASR Nederland N.V. : Berenberg Research mantiene una recomendación de compra. - MarketScreener España",
             "fuente": "MarketScreener España",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "Calificaciones, estimaciones y previsiones de analistas de ASR Nederland NV (A16.HA) - Yahoo",
+            "fuente": "Yahoo",
             "sentimiento": 0
           },
           {
-            "titulo": "Precio de acciones, noticias, cotización e historial de NN Group N.V. (NN.AS) - Yahoo",
-            "fuente": "Yahoo",
+            "titulo": "Calificaciones de analistas financieros, estimaciones y pronósticos de ASR Nederland NV (A16.HA) - Yahoo Finanzas",
+            "fuente": "Yahoo Finanzas",
             "sentimiento": 0
           }
         ]
@@ -2558,7 +2358,7 @@
       "nombre_empresa": "Enel SpA",
       "isin": "CL0002266774",
       "precio_actual": 9.954,
-      "score": 42.9,
+      "score": 44.1,
       "consenso": "buy",
       "precio_objetivo_medio": 10.2413,
       "dispersion_pct": 39.5,
@@ -2619,7 +2419,43 @@
       "sma200": 9.44,
       "tendencia_analistas": "estable",
       "sector": "Utilities",
-      "resumen_negocio": "Enel SpA operates as an integrated operator in the electricity and gas industries worldwide. The company operates through the Thermal Generation and Trading, Enel Green Power, Enel Grids, and End-User Markets segments."
+      "resumen_negocio": "Enel SpA operates as an integrated operator in the electricity and gas industries worldwide. The company operates through the Thermal Generation and Trading, Enel Green Power, Enel Grids, and End-User Markets segments.",
+      "roe_sostenido": {
+        "roes": [
+          13.2,
+          20.8,
+          10.8,
+          5.9
+        ],
+        "anos": 4,
+        "media": 12.7,
+        "peor": 5.9,
+        "negativos": 0,
+        "puntos": 1.18
+      },
+      "profundizacion": {
+        "sentimiento_adicional": 1,
+        "puntos_roe_sostenido": 1.18,
+        "verificado": true,
+        "ajuste": 0,
+        "titulares_adicionales": [
+          {
+            "titulo": "Enel S.p.A. : Barclays mantiene una recomendación de compra. - MarketScreener España",
+            "fuente": "MarketScreener España",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "Enel SpA (ENEL.MI) Perspectivas de analistas, precios objetivo y recomendaciones - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "Acciones Enel hoy | Cotización BIT:ENEL - Investing.com España",
+            "fuente": "Investing.com España",
+            "sentimiento": 0
+          }
+        ]
+      }
     },
     {
       "ticker": "VIE.PA",
@@ -2967,6 +2803,144 @@
       "resumen_negocio": "Unilever PLC operates as a fast-moving consumer goods company in the Asia Pacific, Africa, the Americas, and Europe. It operates through four segments: Beauty & Wellbeing, Personal Care, Home Care, and Foods."
     },
     {
+      "ticker": "ZIP.AX",
+      "descartado": false,
+      "nombre_empresa": "Zip Co Limited",
+      "isin": null,
+      "precio_actual": 9.56,
+      "score": 41.8,
+      "consenso": "strong_buy",
+      "precio_objetivo_medio": 16.58385,
+      "dispersion_pct": 84.8,
+      "momentum_30d_pct": -10.7,
+      "momentum_5d_pct": 4.9,
+      "fuerza_relativa_pct": -5.6,
+      "regimen_mercado": "adverso",
+      "indice_referencia": "^GSPC",
+      "version_scoring": 33,
+      "metodo_datos": "periodo_220d",
+      "vwap": 9.2972,
+      "vwap_distancia_pct": 2.83,
+      "vwap_anclaje": "50 sesiones",
+      "puntos_vwap": 2.83,
+      "roe_pct": 16.8,
+      "margen_operativo_pct": 41.5,
+      "per": 21.2,
+      "puntos_fundamentales": 4.98,
+      "horquilla_pct": null,
+      "coste_horquilla_200e": null,
+      "liquidez_dia": 20202333.822226524,
+      "volumen_relativo": 1.24,
+      "volatilidad_diaria_pct": 5.09,
+      "sesiones_hasta_stop": 6,
+      "distancia_max_52s_pct": -41.0,
+      "catalizador_resultados": null,
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 11.4,
+        "pct_strong_buy": 30.8,
+        "pct_vender": 0.0,
+        "total_analistas": 13
+      },
+      "cotiza_en_euros": false,
+      "noticias": {
+        "sentimiento_total": 1,
+        "titulares": [
+          {
+            "titulo": "Ord Minnett Keeps Their Buy Rating on Zip Co Ltd. (ZIP) - The Globe and Mail",
+            "fuente": "The Globe and Mail",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "Precio de acciones, noticias, cotización e historial de Zip Co Limited (ZIZTD) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "Balance general de Zip Co Limited (ZIZTD) - Yahoo Finanzas",
+            "fuente": "Yahoo Finanzas",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "rsi_14": 46.6,
+      "tendencia_tecnica": "bajista",
+      "sma50": 9.71,
+      "sma200": 11.34,
+      "tendencia_analistas": "mejorando",
+      "sector": "Financial Services",
+      "resumen_negocio": "Zip Co Limited engages in the provision of digital retail finance, personal finance, and payments solutions in Australia and the United States. The company offers retail line of credit products and personal loans; retail installment products; and Buy Now Pay Later installment products to consumers."
+    },
+    {
+      "ticker": "BGN.MI",
+      "descartado": false,
+      "nombre_empresa": "Banca Generali S.p.A.",
+      "isin": null,
+      "precio_actual": 56.05,
+      "score": 41.4,
+      "consenso": "buy",
+      "precio_objetivo_medio": 70.9,
+      "dispersion_pct": 20.0,
+      "momentum_30d_pct": -5.2,
+      "momentum_5d_pct": -2.9,
+      "fuerza_relativa_pct": -4.7,
+      "regimen_mercado": "neutro",
+      "indice_referencia": "^STOXX50E",
+      "version_scoring": 33,
+      "metodo_datos": "periodo_220d",
+      "vwap": 58.1126,
+      "vwap_distancia_pct": -3.55,
+      "vwap_anclaje": "resultados",
+      "puntos_vwap": -3.55,
+      "roe_pct": 33.7,
+      "margen_operativo_pct": 61.5,
+      "per": 12.3,
+      "puntos_fundamentales": 6.97,
+      "horquilla_pct": 1.41,
+      "coste_horquilla_200e": 2.82,
+      "liquidez_dia": 19471681.03981018,
+      "volumen_relativo": 0.62,
+      "volatilidad_diaria_pct": 1.8,
+      "sesiones_hasta_stop": 48,
+      "distancia_max_52s_pct": -17.8,
+      "catalizador_resultados": null,
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 5.2,
+        "pct_strong_buy": 28.6,
+        "pct_vender": 0.0,
+        "total_analistas": 7
+      },
+      "cotiza_en_euros": true,
+      "noticias": {
+        "sentimiento_total": 2,
+        "titulares": [
+          {
+            "titulo": "Generali says MPS bid for Banca Generali offers 'growth opportunities' - Reuters",
+            "fuente": "Reuters",
+            "sentimiento": 2
+          },
+          {
+            "titulo": "Gráfico de rentabilidades estacionales de Banca Generali S.p.A. (BGN.VI) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "Banca Generali lanza una emisión de bonos Additional Tier 1 por 125 millones EUR - MarketScreener España",
+            "fuente": "MarketScreener España",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "rsi_14": 33.6,
+      "tendencia_tecnica": "bajista",
+      "sma50": 59.74,
+      "sma200": 59.37,
+      "tendencia_analistas": "mejorando",
+      "sector": "Financial Services",
+      "resumen_negocio": "Banca Generali S.p.A. distributes financial products and services for high net worth, affluent and private customers through financial advisors in Italy. The company operates through Private Banking CGU (PB CGU) and Senior Partner CGU (SP CGU) segments."
+    },
+    {
       "ticker": "ORA.PA",
       "descartado": false,
       "nombre_empresa": "Orange S.A.",
@@ -3036,75 +3010,6 @@
       "resumen_negocio": "Orange S.A. operates as a telecommunications operator in France and internationally. The company offers mobile services, such as voice, SMS, and data; and fixed broadband and narrowband services, as well as B2B fixed solutions and network services, including voice and data services."
     },
     {
-      "ticker": "BGN.MI",
-      "descartado": false,
-      "nombre_empresa": "Banca Generali S.p.A.",
-      "isin": null,
-      "precio_actual": 56.05,
-      "score": 41.3,
-      "consenso": "buy",
-      "precio_objetivo_medio": 70.9,
-      "dispersion_pct": 20.0,
-      "momentum_30d_pct": -5.2,
-      "momentum_5d_pct": -2.9,
-      "fuerza_relativa_pct": -4.7,
-      "regimen_mercado": "neutro",
-      "indice_referencia": "^STOXX50E",
-      "version_scoring": 33,
-      "metodo_datos": "periodo_220d",
-      "vwap": 58.1126,
-      "vwap_distancia_pct": -3.55,
-      "vwap_anclaje": "resultados",
-      "puntos_vwap": -3.55,
-      "roe_pct": 33.7,
-      "margen_operativo_pct": 61.5,
-      "per": 12.4,
-      "puntos_fundamentales": 6.96,
-      "horquilla_pct": 1.41,
-      "coste_horquilla_200e": 2.82,
-      "liquidez_dia": 19471681.03981018,
-      "volumen_relativo": 0.62,
-      "volatilidad_diaria_pct": 1.8,
-      "sesiones_hasta_stop": 48,
-      "distancia_max_52s_pct": -17.8,
-      "catalizador_resultados": null,
-      "consenso_real": {
-        "excluida": false,
-        "empujon": 5.2,
-        "pct_strong_buy": 28.6,
-        "pct_vender": 0.0,
-        "total_analistas": 7
-      },
-      "cotiza_en_euros": true,
-      "noticias": {
-        "sentimiento_total": 2,
-        "titulares": [
-          {
-            "titulo": "Generali says MPS bid for Banca Generali offers 'growth opportunities' - Reuters",
-            "fuente": "Reuters",
-            "sentimiento": 2
-          },
-          {
-            "titulo": "Gráfico de rentabilidades estacionales de Banca Generali S.p.A. (BGN.VI) - Yahoo",
-            "fuente": "Yahoo",
-            "sentimiento": 0
-          },
-          {
-            "titulo": "Banca Generali lanza una emisión de bonos Additional Tier 1 por 125 millones EUR - MarketScreener España",
-            "fuente": "MarketScreener España",
-            "sentimiento": 0
-          }
-        ]
-      },
-      "rsi_14": 33.6,
-      "tendencia_tecnica": "bajista",
-      "sma50": 59.74,
-      "sma200": 59.37,
-      "tendencia_analistas": "mejorando",
-      "sector": "Financial Services",
-      "resumen_negocio": "Banca Generali S.p.A. distributes financial products and services for high net worth, affluent and private customers through financial advisors in Italy. The company operates through Private Banking CGU (PB CGU) and Senior Partner CGU (SP CGU) segments."
-    },
-    {
       "ticker": "CS.PA",
       "descartado": false,
       "nombre_empresa": "AXA SA",
@@ -3159,7 +3064,7 @@
             "sentimiento": 0
           },
           {
-            "titulo": "Riesgo de AXA JAPN EUR-B-AC (1379669.IR) - Yahoo",
+            "titulo": "Gráfico de rentabilidades estacionales de Axa Previdenza Europa-MAIN (0P00017OQ4.F) - Yahoo",
             "fuente": "Yahoo",
             "sentimiento": 0
           }
@@ -3381,73 +3286,73 @@
       "resumen_negocio": "Wolters Kluwer N.V. provides information, software solutions, and services for professionals in the Netherlands, rest of Europe, the United States, Canada, the Asia Pacific, and internationally."
     },
     {
-      "ticker": "ZIP.AX",
+      "ticker": "VALMT.HE",
       "descartado": false,
-      "nombre_empresa": "Zip Co Limited",
+      "nombre_empresa": "Valmet Oyj",
       "isin": null,
-      "precio_actual": 9.56,
+      "precio_actual": 28.52,
       "score": 40.7,
-      "consenso": "strong_buy",
-      "precio_objetivo_medio": 16.58385,
-      "dispersion_pct": 84.8,
-      "momentum_30d_pct": -10.7,
-      "momentum_5d_pct": 4.9,
-      "fuerza_relativa_pct": -5.6,
-      "regimen_mercado": "adverso",
-      "indice_referencia": "^GSPC",
+      "consenso": "buy",
+      "precio_objetivo_medio": 32.58333,
+      "dispersion_pct": 30.4,
+      "momentum_30d_pct": -2.4,
+      "momentum_5d_pct": 1.6,
+      "fuerza_relativa_pct": -1.9,
+      "regimen_mercado": "neutro",
+      "indice_referencia": "^STOXX50E",
       "version_scoring": 33,
       "metodo_datos": "periodo_220d",
-      "vwap": 9.2972,
-      "vwap_distancia_pct": 2.83,
-      "vwap_anclaje": "50 sesiones",
-      "puntos_vwap": 2.83,
-      "roe_pct": 16.8,
-      "margen_operativo_pct": 41.5,
-      "per": 19.9,
-      "puntos_fundamentales": 5.12,
-      "horquilla_pct": 0.31,
-      "coste_horquilla_200e": 0.62,
-      "liquidez_dia": 20202333.822226524,
-      "volumen_relativo": 1.24,
-      "volatilidad_diaria_pct": 5.09,
-      "sesiones_hasta_stop": 6,
-      "distancia_max_52s_pct": -41.0,
+      "vwap": 28.4255,
+      "vwap_distancia_pct": 0.33,
+      "vwap_anclaje": "resultados",
+      "puntos_vwap": 0.33,
+      "roe_pct": 11.2,
+      "margen_operativo_pct": 10.1,
+      "per": 18.5,
+      "puntos_fundamentales": 3.24,
+      "horquilla_pct": 0.14,
+      "coste_horquilla_200e": 0.28,
+      "liquidez_dia": 5312374.173910141,
+      "volumen_relativo": 1.73,
+      "volatilidad_diaria_pct": 1.31,
+      "sesiones_hasta_stop": 90,
+      "distancia_max_52s_pct": -3.2,
       "catalizador_resultados": null,
       "consenso_real": {
         "excluida": false,
-        "empujon": 11.4,
-        "pct_strong_buy": 30.8,
+        "empujon": 2.0,
+        "pct_strong_buy": 16.7,
         "pct_vender": 0.0,
-        "total_analistas": 13
+        "total_analistas": 6
       },
-      "cotiza_en_euros": false,
+      "cotiza_en_euros": true,
       "noticias": {
-        "sentimiento_total": 0,
+        "sentimiento_total": 2,
         "titulares": [
           {
-            "titulo": "La bolsa australiana cierra a la baja; ALS cae tras sus resultados del primer semestre fiscal - MarketScreener España",
-            "fuente": "MarketScreener España",
-            "sentimiento": -1
+            "titulo": "Valmet Oyj : accelerates Greenliner’s next growth leap with a board machine upgrade and expert services - www.marketscreener.com",
+            "fuente": "www.marketscreener.com",
+            "sentimiento": 2
           },
           {
-            "titulo": "Ord Minnett Keeps Their Buy Rating on Zip Co Ltd. (ZIP) - The Globe and Mail",
-            "fuente": "The Globe and Mail",
-            "sentimiento": 1
-          },
-          {
-            "titulo": "Precio de acciones, noticias, cotización e historial de Zip Co Limited (ZIZTD) - Yahoo",
+            "titulo": "Gráfico de rentabilidades estacionales de Valmet Oyj (VLMTY) - Yahoo",
             "fuente": "Yahoo",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "Valmet Oyj (VLMTY) Gráfico de rendimientos estacionales - Yahoo Finanzas",
+            "fuente": "Yahoo Finanzas",
             "sentimiento": 0
           }
         ]
       },
-      "rsi_14": 46.6,
-      "tendencia_tecnica": "bajista",
-      "sma50": 9.71,
-      "sma200": 11.34,
-      "tendencia_analistas": "mejorando",
-      "sector": "Financial Services",
-      "resumen_negocio": "Zip Co Limited engages in the provision of digital retail finance, personal finance, and payments solutions in Australia and the United States. The company offers retail line of credit products and personal loans; retail installment products; and Buy Now Pay Later installment products to consumers."
+      "rsi_14": 47.8,
+      "tendencia_tecnica": "alcista",
+      "sma50": 27.88,
+      "sma200": 25.18,
+      "tendencia_analistas": null,
+      "sector": "Industrials",
+      "resumen_negocio": "Valmet Oyj develops and supplies process technologies, automation, and services for the pulp, paper, and energy industries in North America, Latin America, EMEA, China, and Asia-Pacific."
     },
     {
       "ticker": "EN.PA",
@@ -3519,6 +3424,111 @@
       "resumen_negocio": "Bouygues SA, together with its subsidiaries, operates in the construction, energies and services, telecom, and media sectors in France and internationally. It operates through Colas, Bouygues Construction, Bouygues Immobilier, Equans, Bouygues Telecom, TF1, and Other segments."
     },
     {
+      "ticker": "NN.AS",
+      "descartado": false,
+      "nombre_empresa": "NN Group N.V.",
+      "isin": null,
+      "precio_actual": 80.4,
+      "score": 40.1,
+      "consenso": "buy",
+      "precio_objetivo_medio": 85.07071,
+      "dispersion_pct": 38.9,
+      "momentum_30d_pct": -0.2,
+      "momentum_5d_pct": 1.1,
+      "fuerza_relativa_pct": 0.3,
+      "regimen_mercado": "neutro",
+      "indice_referencia": "^STOXX50E",
+      "version_scoring": 33,
+      "metodo_datos": "periodo_220d",
+      "vwap": 72.5832,
+      "vwap_distancia_pct": 10.77,
+      "vwap_anclaje": "resultados",
+      "puntos_vwap": 5.0,
+      "roe_pct": 8.8,
+      "margen_operativo_pct": 35.4,
+      "per": 12.0,
+      "puntos_fundamentales": 4.97,
+      "horquilla_pct": null,
+      "coste_horquilla_200e": null,
+      "liquidez_dia": 42714337.969329834,
+      "volumen_relativo": 1.29,
+      "volatilidad_diaria_pct": 1.3,
+      "sesiones_hasta_stop": 91,
+      "distancia_max_52s_pct": -2.4,
+      "catalizador_resultados": null,
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 0,
+        "pct_strong_buy": 21.4,
+        "pct_vender": 0.0,
+        "total_analistas": 14
+      },
+      "cotiza_en_euros": true,
+      "noticias": {
+        "sentimiento_total": 2,
+        "titulares": [
+          {
+            "titulo": "Continued strong commercial performance in the first half of 2026, resulting in 5% growth in operating capital generation - NN Group",
+            "fuente": "NN Group",
+            "sentimiento": 2
+          },
+          {
+            "titulo": "Accionistas principales de acciones de ASR Nederland NV (A16.HA) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "Transacciones de personas con información privilegiada de ASR Nederland NV (A16.HA) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "rsi_14": 46.9,
+      "tendencia_tecnica": "alcista",
+      "sma50": 78.24,
+      "sma200": 74.0,
+      "tendencia_analistas": "estable",
+      "sector": "Financial Services",
+      "resumen_negocio": "NN Group N.V., a financial services company, provides life and non-life insurance products in the Netherlands and internationally. It operates through the Netherlands Life, the Netherlands Non-Life, Insurance Europe, Japan Life, and NN Bank segments.",
+      "roe_sostenido": {
+        "roes": [
+          5.6,
+          7.3,
+          5.6,
+          7.8
+        ],
+        "anos": 4,
+        "media": 6.6,
+        "peor": 5.6,
+        "negativos": 0,
+        "puntos": 1.12
+      },
+      "profundizacion": {
+        "sentimiento_adicional": -1,
+        "puntos_roe_sostenido": 1.12,
+        "verificado": false,
+        "ajuste": -4,
+        "titulares_adicionales": [
+          {
+            "titulo": "¿Por qué caen hoy las acciones de NN Group? - Investing.com España",
+            "fuente": "Investing.com España",
+            "sentimiento": -1
+          },
+          {
+            "titulo": "Acciones NN Group N.V. - Cotizacion NN Euronext Amsterdam - MarketScreener España",
+            "fuente": "MarketScreener España",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "Precio de acciones, noticias, cotización e historial de NN Group N.V. (NN.AS) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          }
+        ]
+      }
+    },
+    {
       "ticker": "CAP.PA",
       "descartado": false,
       "nombre_empresa": "Capgemini SE",
@@ -3541,8 +3551,8 @@
       "puntos_vwap": 5.0,
       "roe_pct": 12.2,
       "margen_operativo_pct": 11.2,
-      "per": 16.2,
-      "puntos_fundamentales": 3.77,
+      "per": 16.0,
+      "puntos_fundamentales": 3.79,
       "horquilla_pct": null,
       "coste_horquilla_200e": null,
       "liquidez_dia": 58183384.93997574,
@@ -3573,8 +3583,8 @@
             "sentimiento": -1
           },
           {
-            "titulo": "Gráfico de rentabilidades estacionales de Capgemini SE (CGM.SG) - Yahoo",
-            "fuente": "Yahoo",
+            "titulo": "El decimotercer plan de accionariado para empleados de Capgemini se completa con éxito - MarketScreener España",
+            "fuente": "MarketScreener España",
             "sentimiento": 0
           }
         ]
@@ -3679,7 +3689,7 @@
       "puntos_vwap": 1.09,
       "roe_pct": 10.0,
       "margen_operativo_pct": 74.2,
-      "per": 8.1,
+      "per": 8.0,
       "puntos_fundamentales": 5.13,
       "horquilla_pct": 1.94,
       "coste_horquilla_200e": 3.88,
@@ -3706,13 +3716,13 @@
             "sentimiento": 1
           },
           {
-            "titulo": "MERLIN Properties SOCIMI, S.A. (MRL.MC) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
-            "fuente": "Yahoo! Finance Canada",
+            "titulo": "Merlin Properties, la mayor inmobiliaria del Ibex-35, presenta el primer recurso contra el decreto de los centros de datos - El Periódico",
+            "fuente": "El Periódico",
             "sentimiento": 0
           },
           {
-            "titulo": "MERLIN Properties SOCIMI, S.A. (MRPRF) Seasonal returns chart - Yahoo Finance UK",
-            "fuente": "Yahoo Finance UK",
+            "titulo": "Gráfico de rentabilidades estacionales de MERLIN Properties SOCIMI, S.A. (0QVM.IL) - Yahoo",
+            "fuente": "Yahoo",
             "sentimiento": 0
           }
         ]
@@ -3839,11 +3849,6 @@
         "sentimiento_total": 0,
         "titulares": [
           {
-            "titulo": "Goldman Sachs saca a BBVA de su lista de favoritos: ¿qué ve en Intesa? - Bolsamania",
-            "fuente": "Bolsamania",
-            "sentimiento": 0
-          },
-          {
             "titulo": "Gráfico de rentabilidades estacionales de Intesa Sanpaolo S.p.A. (IES.DE) - Yahoo",
             "fuente": "Yahoo",
             "sentimiento": 0
@@ -3851,6 +3856,11 @@
           {
             "titulo": "Antimonopolio: La adquisición de MPS por parte de Intesa Sanpaolo se aprueba con condiciones. - Agenzia Nova",
             "fuente": "Agenzia Nova",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "Goldman Sachs saca a BBVA de su lista de favoritos: ¿qué ve en Intesa? - Bolsamania",
+            "fuente": "Bolsamania",
             "sentimiento": 0
           }
         ]
@@ -4024,7 +4034,7 @@
       "puntos_vwap": 3.8,
       "roe_pct": 26.8,
       "margen_operativo_pct": 16.9,
-      "per": 42.8,
+      "per": 42.2,
       "puntos_fundamentales": 4.08,
       "horquilla_pct": 1.32,
       "coste_horquilla_200e": 2.64,
@@ -4112,7 +4122,7 @@
       },
       "cotiza_en_euros": false,
       "noticias": {
-        "sentimiento_total": 6,
+        "sentimiento_total": 7,
         "titulares": [
           {
             "titulo": "Fincantieri wins Carnival contract for two next-generation cruise ships - Reuters",
@@ -4162,8 +4172,8 @@
       "puntos_vwap": 1.21,
       "roe_pct": 12.5,
       "margen_operativo_pct": 11.1,
-      "per": 24.4,
-      "puntos_fundamentales": 2.91,
+      "per": 23.9,
+      "puntos_fundamentales": 2.96,
       "horquilla_pct": 0.21,
       "coste_horquilla_200e": 0.42,
       "liquidez_dia": 4556175.857652664,
@@ -4253,17 +4263,17 @@
         "sentimiento_total": 0,
         "titulares": [
           {
-            "titulo": "Gráfico de rentabilidades estacionales de Italgas S.p.A. (IG.VI) - Yahoo",
-            "fuente": "Yahoo",
-            "sentimiento": 0
-          },
-          {
             "titulo": "Italgas: concesión en Biella e inversiones de más de 75 millones EUR - MarketScreener España",
             "fuente": "MarketScreener España",
             "sentimiento": 0
           },
           {
             "titulo": "Precio de acciones, noticias, cotización e historial de Italgas S.p.A. (IG.MI) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "Perfil y datos de empresa de Italgas S.p.A. (IG.MI) - Yahoo",
             "fuente": "Yahoo",
             "sentimiento": 0
           }
@@ -4332,8 +4342,8 @@
             "sentimiento": 1
           },
           {
-            "titulo": "Santander y la Junta de Castilla y León amplían su colaboración para llevar la educación financiera a las aulas - www.santander.com",
-            "fuente": "www.santander.com",
+            "titulo": "Santander y la Junta de Castilla y León amplían su colaboración para llevar la educación financiera a las aulas - Banco Santander",
+            "fuente": "Banco Santander",
             "sentimiento": 0
           }
         ]
@@ -4347,73 +4357,141 @@
       "resumen_negocio": "Banco Santander, S.A. provides various financial products and services to individuals, small and medium-sized enterprises, large corporations, and public entities worldwide. The company operates through five segments: Retail & Commercial Banking, Digital Consumer Bank, Corporate & Investment Banking, Wealth Management & Insurance, and Payments."
     },
     {
-      "ticker": "HEIA.AS",
+      "ticker": "AAI.AX",
       "descartado": false,
-      "nombre_empresa": "Heineken N.V.",
+      "nombre_empresa": "Alcoa Corporation",
       "isin": null,
-      "precio_actual": 87.44,
-      "score": 36.7,
-      "consenso": "buy",
-      "precio_objetivo_medio": 90.78826,
-      "dispersion_pct": 65.5,
-      "momentum_30d_pct": 4.1,
-      "momentum_5d_pct": 2.7,
-      "fuerza_relativa_pct": 4.6,
+      "precio_actual": 55.6,
+      "score": 37.5,
+      "consenso": "strong_buy",
+      "precio_objetivo_medio": 89.800255,
+      "dispersion_pct": 24.9,
+      "momentum_30d_pct": -6.3,
+      "momentum_5d_pct": 1.0,
+      "fuerza_relativa_pct": -1.2,
+      "regimen_mercado": "adverso",
+      "indice_referencia": "^GSPC",
+      "version_scoring": 33,
+      "metodo_datos": "periodo_220d",
+      "vwap": 63.1783,
+      "vwap_distancia_pct": -12.0,
+      "vwap_anclaje": "resultados",
+      "puntos_vwap": -5.0,
+      "roe_pct": 20.6,
+      "margen_operativo_pct": 15.3,
+      "per": 6.7,
+      "puntos_fundamentales": 5.82,
+      "horquilla_pct": null,
+      "coste_horquilla_200e": null,
+      "liquidez_dia": 13551099.842407227,
+      "volumen_relativo": 1.22,
+      "volatilidad_diaria_pct": 2.68,
+      "sesiones_hasta_stop": 21,
+      "distancia_max_52s_pct": -52.3,
+      "catalizador_resultados": null,
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 0,
+        "muestra_insuficiente": true,
+        "total_analistas": 4
+      },
+      "cotiza_en_euros": false,
+      "noticias": {
+        "sentimiento_total": 1,
+        "titulares": [
+          {
+            "titulo": "Alcoa reivindica que con el arranque ha cumplido «con una parte clave más» del acuerdo - La Voz de Galicia",
+            "fuente": "La Voz de Galicia",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "Gráfico de rentabilidades estacionales de Alcoa Corporation (AAI.AX) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "Alcoa garantiza a los inversores que está blindada frente a los precios de la energía en San Cibrao - Economía Digital",
+            "fuente": "Economía Digital",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "rsi_14": 42.1,
+      "tendencia_tecnica": "bajista",
+      "sma50": 57.47,
+      "sma200": 76.0,
+      "tendencia_analistas": "mejorando",
+      "sector": "Basic Materials",
+      "resumen_negocio": "Alcoa Corporation, together with its subsidiaries, engages in the bauxite mining, alumina refining, aluminum production, and energy generation business in Australia, Brazil, Canada, Iceland, Norway, Spain, the United States, and internationally."
+    },
+    {
+      "ticker": "AVIO.MI",
+      "descartado": false,
+      "nombre_empresa": "Avio S.p.A.",
+      "isin": "CNE0000018C0",
+      "precio_actual": 39.88,
+      "score": 37.1,
+      "consenso": "strong_buy",
+      "precio_objetivo_medio": 42.28571,
+      "dispersion_pct": 23.1,
+      "momentum_30d_pct": 35.1,
+      "momentum_5d_pct": 1.9,
+      "fuerza_relativa_pct": 35.6,
       "regimen_mercado": "neutro",
       "indice_referencia": "^STOXX50E",
       "version_scoring": 33,
       "metodo_datos": "periodo_220d",
-      "vwap": 72.519,
-      "vwap_distancia_pct": 20.58,
-      "vwap_anclaje": "resultados",
+      "vwap": 34.229,
+      "vwap_distancia_pct": 16.51,
+      "vwap_anclaje": "50 sesiones",
       "puntos_vwap": 5.0,
-      "roe_pct": 12.1,
-      "margen_operativo_pct": 11.9,
-      "per": 21.3,
-      "puntos_fundamentales": 3.3,
-      "horquilla_pct": null,
-      "coste_horquilla_200e": null,
-      "liquidez_dia": 50964152.74368286,
-      "volumen_relativo": 1.28,
-      "volatilidad_diaria_pct": 0.91,
-      "sesiones_hasta_stop": 187,
-      "distancia_max_52s_pct": 0.0,
+      "roe_pct": 4.1,
+      "margen_operativo_pct": 1.6,
+      "per": 83.1,
+      "puntos_fundamentales": 0.0,
+      "horquilla_pct": 0.92,
+      "coste_horquilla_200e": 1.84,
+      "liquidez_dia": 39103089.60253143,
+      "volumen_relativo": 0.35,
+      "volatilidad_diaria_pct": 3.7,
+      "sesiones_hasta_stop": 11,
+      "distancia_max_52s_pct": -9.1,
       "catalizador_resultados": null,
       "consenso_real": {
         "excluida": false,
-        "empujon": 3.0,
-        "pct_strong_buy": 8.7,
+        "empujon": 4.5,
+        "pct_strong_buy": 14.3,
         "pct_vender": 0.0,
-        "total_analistas": 23
+        "total_analistas": 7
       },
       "cotiza_en_euros": true,
       "noticias": {
-        "sentimiento_total": 3,
+        "sentimiento_total": 1,
         "titulares": [
           {
-            "titulo": "Heineken Posts Volume Growth on Strength in Asia, Africa - Bloomberg.com",
-            "fuente": "Bloomberg.com",
-            "sentimiento": 2
-          },
-          {
-            "titulo": "A Strong Premium Portfolio and Distribution Network Should Safeguard Heineken’s Wide Moat - Morningstar",
-            "fuente": "Morningstar",
+            "titulo": "¿Por qué se dispara hoy la acción de Avio SpA? - Investing.com España",
+            "fuente": "Investing.com España",
             "sentimiento": 1
           },
           {
-            "titulo": "Gráfico de rentabilidades estacionales de Heineken N.V. (HNK1.DE) - Yahoo",
+            "titulo": "Precio de acciones, noticias, cotización e historial de Avio SpA (2ZP.HA) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "Perfil y datos de empresa de Avio SpA (2ZP.HA) - Yahoo",
             "fuente": "Yahoo",
             "sentimiento": 0
           }
         ]
       },
-      "rsi_14": 63.1,
+      "rsi_14": 83.1,
       "tendencia_tecnica": "alcista",
-      "sma50": 78.98,
-      "sma200": 72.73,
-      "tendencia_analistas": "empeorando",
-      "sector": "Consumer Defensive",
-      "resumen_negocio": "Heineken N.V. brews and sells beer and cider in Europe, the Americas, Africa, the Middle East, and the Asia Pacific. The company also provides soft drinks. It sells its products under the Heineken, Heineken 0.0, Heineken Silver, Amstel, Moretti, Tiger, Desperados, Edelweiss, Lagunitas, Orchard Thieves, Windhoek, Dos Equis, Red Stripe, Kingfisher, Bintang, Gosser, Affligem, Mort Subite, Strongbow, Stassen, Bulmers..."
+      "sma50": 32.96,
+      "sma200": 32.88,
+      "tendencia_analistas": null,
+      "sector": "Industrials",
+      "resumen_negocio": "Avio S.p.A. designs, develops, produces, and integrates space launchers in Italy and internationally. The company involved in the design, development, and production of solid and liquid propulsion systems for launchers; design, development, and production of solid propulsion systems for tactical missiles; development, integration, and supply of complete light space launchers; research and development of new..."
     },
     {
       "ticker": "QTCOM.HE",
@@ -4421,7 +4499,7 @@
       "nombre_empresa": "Qt Group Oyj",
       "isin": null,
       "precio_actual": 30.14,
-      "score": 36.2,
+      "score": 36.3,
       "consenso": "buy",
       "precio_objetivo_medio": 38.125,
       "dispersion_pct": 12.3,
@@ -4438,8 +4516,8 @@
       "puntos_vwap": -1.7,
       "roe_pct": 11.1,
       "margen_operativo_pct": 14.1,
-      "per": 35.0,
-      "puntos_fundamentales": 1.98,
+      "per": 34.2,
+      "puntos_fundamentales": 2.06,
       "horquilla_pct": 0.26,
       "coste_horquilla_200e": 0.52,
       "liquidez_dia": 1436032.9128818512,
@@ -4484,150 +4562,12 @@
       "resumen_negocio": "Qt Group Oyj offers cross-platform solutions for the software development lifecycle in Finland, rest of Europe, the Asia Pacific, and North America. The company offers Qt Design Studio, which turns design visions into production-ready UIs; Qt Creator IDE, a cross-platform integrated development environment for software development; Qt Framework, a comprehensive set of libraries and APIs; Qt AI Assistant that..."
     },
     {
-      "ticker": "AGN.AS",
-      "descartado": false,
-      "nombre_empresa": "Aegon Ltd.",
-      "isin": "JP3860270002",
-      "precio_actual": 7.936,
-      "score": 36.1,
-      "consenso": "buy",
-      "precio_objetivo_medio": 8.23357,
-      "dispersion_pct": 33.9,
-      "momentum_30d_pct": 4.0,
-      "momentum_5d_pct": 0.7,
-      "fuerza_relativa_pct": 4.5,
-      "regimen_mercado": "neutro",
-      "indice_referencia": "^STOXX50E",
-      "version_scoring": 33,
-      "metodo_datos": "periodo_220d",
-      "vwap": 6.9003,
-      "vwap_distancia_pct": 15.01,
-      "vwap_anclaje": "resultados",
-      "puntos_vwap": 5.0,
-      "roe_pct": 11.1,
-      "margen_operativo_pct": 4.3,
-      "per": 13.5,
-      "puntos_fundamentales": 3.1,
-      "horquilla_pct": null,
-      "coste_horquilla_200e": null,
-      "liquidez_dia": 31953886.490733624,
-      "volumen_relativo": 1.34,
-      "volatilidad_diaria_pct": 1.28,
-      "sesiones_hasta_stop": 94,
-      "distancia_max_52s_pct": -2.3,
-      "catalizador_resultados": null,
-      "consenso_real": {
-        "excluida": false,
-        "empujon": 0,
-        "pct_strong_buy": 7.1,
-        "pct_vender": 0.0,
-        "total_analistas": 14
-      },
-      "cotiza_en_euros": true,
-      "noticias": {
-        "sentimiento_total": 1,
-        "titulares": [
-          {
-            "titulo": "El fondo Aegon High Yield supera los 1.000 millones de dólares de activos bajo gestión - Funds Society",
-            "fuente": "Funds Society",
-            "sentimiento": 1
-          },
-          {
-            "titulo": "Precio de acciones, noticias, cotización e historial de Aegon Ltd. (AGN.AS) - Yahoo",
-            "fuente": "Yahoo",
-            "sentimiento": 0
-          },
-          {
-            "titulo": "Precio de acciones, noticias, cotización e historial de Aegon Ltd. (AEG) - Yahoo",
-            "fuente": "Yahoo",
-            "sentimiento": 0
-          }
-        ]
-      },
-      "rsi_14": 54.2,
-      "tendencia_tecnica": "alcista",
-      "sma50": 7.62,
-      "sma200": 7.2,
-      "tendencia_analistas": "empeorando",
-      "sector": "Financial Services",
-      "resumen_negocio": "Aegon Ltd. provides insurance services in the Americas, the Netherlands, the United Kingdom, and internationally. It offers retirement plans, mutual funds, and unit-linked products; and annuities, life, and health insurance."
-    },
-    {
-      "ticker": "AVIO.MI",
-      "descartado": false,
-      "nombre_empresa": "Avio S.p.A.",
-      "isin": "CNE0000018C0",
-      "precio_actual": 39.88,
-      "score": 35.8,
-      "consenso": "strong_buy",
-      "precio_objetivo_medio": 42.28571,
-      "dispersion_pct": 23.1,
-      "momentum_30d_pct": 35.1,
-      "momentum_5d_pct": 1.9,
-      "fuerza_relativa_pct": 35.6,
-      "regimen_mercado": "neutro",
-      "indice_referencia": "^STOXX50E",
-      "version_scoring": 33,
-      "metodo_datos": "periodo_220d",
-      "vwap": 34.229,
-      "vwap_distancia_pct": 16.51,
-      "vwap_anclaje": "50 sesiones",
-      "puntos_vwap": 5.0,
-      "roe_pct": 4.1,
-      "margen_operativo_pct": 1.6,
-      "per": 83.1,
-      "puntos_fundamentales": 0.0,
-      "horquilla_pct": 0.92,
-      "coste_horquilla_200e": 1.84,
-      "liquidez_dia": 39103089.60253143,
-      "volumen_relativo": 0.35,
-      "volatilidad_diaria_pct": 3.7,
-      "sesiones_hasta_stop": 11,
-      "distancia_max_52s_pct": -9.1,
-      "catalizador_resultados": null,
-      "consenso_real": {
-        "excluida": false,
-        "empujon": 4.5,
-        "pct_strong_buy": 14.3,
-        "pct_vender": 0.0,
-        "total_analistas": 7
-      },
-      "cotiza_en_euros": true,
-      "noticias": {
-        "sentimiento_total": 0,
-        "titulares": [
-          {
-            "titulo": "¿Por qué se dispara hoy la acción de Avio SpA? - Investing.com España",
-            "fuente": "Investing.com España",
-            "sentimiento": 1
-          },
-          {
-            "titulo": "Iceye's acquisition bid for Avio is heaven-sent for ESA and the European Commission, even if they won't say so - Space Intel Report",
-            "fuente": "Space Intel Report",
-            "sentimiento": -1
-          },
-          {
-            "titulo": "Perfil y datos de empresa de Avio SpA (2ZP.HA) - Yahoo",
-            "fuente": "Yahoo",
-            "sentimiento": 0
-          }
-        ]
-      },
-      "rsi_14": 83.1,
-      "tendencia_tecnica": "alcista",
-      "sma50": 32.96,
-      "sma200": 32.88,
-      "tendencia_analistas": null,
-      "sector": "Industrials",
-      "resumen_negocio": "Avio S.p.A. designs, develops, produces, and integrates space launchers in Italy and internationally. The company involved in the design, development, and production of solid and liquid propulsion systems for launchers; design, development, and production of solid propulsion systems for tactical missiles; development, integration, and supply of complete light space launchers; research and development of new..."
-    },
-    {
       "ticker": "ACA.PA",
       "descartado": false,
       "nombre_empresa": "Crédit Agricole S.A.",
       "isin": "FR0000044323",
       "precio_actual": 15.77,
-      "score": 34.8,
+      "score": 36.1,
       "consenso": "buy",
       "precio_objetivo_medio": 20.74,
       "dispersion_pct": 62.5,
@@ -4663,20 +4603,20 @@
       },
       "cotiza_en_euros": true,
       "noticias": {
-        "sentimiento_total": -1,
+        "sentimiento_total": 0,
         "titulares": [
           {
-            "titulo": "Credit Agricole tops Q2 forecasts, dismisses Monte Paschi-Banco BPM tie-up talk - Reuters",
-            "fuente": "Reuters",
-            "sentimiento": -2
-          },
-          {
-            "titulo": "Credit Agricole S A : Crédit Agricole Auto Bank and MG Motor renew their exclusive partnership in France until 2029 - www.marketscreener.com",
-            "fuente": "www.marketscreener.com",
-            "sentimiento": 1
-          },
-          {
             "titulo": "Gráfico de rentabilidades estacionales de Crédit Agricole S.A. (ACAFN.MX) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "Caisse Régionale de Crédit Agricole Mutuel Alpes Provence Société coopérative (0O3R.L) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "Gráfico de rentabilidades estacionales de Crédit Agricole Vita - Duemme Flex1 (0P00018N21.F) - Yahoo",
             "fuente": "Yahoo",
             "sentimiento": 0
           }
@@ -4689,6 +4629,75 @@
       "tendencia_analistas": "mejorando",
       "sector": "Financial Services",
       "resumen_negocio": "Crédit Agricole S.A. provides retail and corporate banking, insurance, and investment banking products and services in France, Italy, rest of the European Union, rest of Europe, North America, Central and South America, Africa, the Middle East, the Asia Pacific, and Japan."
+    },
+    {
+      "ticker": "AGN.AS",
+      "descartado": false,
+      "nombre_empresa": "Aegon Ltd.",
+      "isin": "JP3860270002",
+      "precio_actual": 7.936,
+      "score": 34.8,
+      "consenso": "buy",
+      "precio_objetivo_medio": 8.23357,
+      "dispersion_pct": 33.9,
+      "momentum_30d_pct": 4.0,
+      "momentum_5d_pct": 0.7,
+      "fuerza_relativa_pct": 4.5,
+      "regimen_mercado": "neutro",
+      "indice_referencia": "^STOXX50E",
+      "version_scoring": 33,
+      "metodo_datos": "periodo_220d",
+      "vwap": 6.9003,
+      "vwap_distancia_pct": 15.01,
+      "vwap_anclaje": "resultados",
+      "puntos_vwap": 5.0,
+      "roe_pct": 11.1,
+      "margen_operativo_pct": 4.3,
+      "per": 13.5,
+      "puntos_fundamentales": 3.1,
+      "horquilla_pct": null,
+      "coste_horquilla_200e": null,
+      "liquidez_dia": 31953886.490733624,
+      "volumen_relativo": 1.34,
+      "volatilidad_diaria_pct": 1.28,
+      "sesiones_hasta_stop": 94,
+      "distancia_max_52s_pct": -2.3,
+      "catalizador_resultados": null,
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 0,
+        "pct_strong_buy": 7.1,
+        "pct_vender": 0.0,
+        "total_analistas": 14
+      },
+      "cotiza_en_euros": true,
+      "noticias": {
+        "sentimiento_total": 0,
+        "titulares": [
+          {
+            "titulo": "Aegon Ltd. (AEG) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "fuente": "Yahoo! Finance Canada",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "M&G hires Duncan Russell from Aegon to be new CFO - www.marketscreener.com",
+            "fuente": "www.marketscreener.com",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "Aegon Ltd. New York Registry Sh (AEG) Stock Forecasts - Yahoo! Finance Canada",
+            "fuente": "Yahoo! Finance Canada",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "rsi_14": 54.2,
+      "tendencia_tecnica": "alcista",
+      "sma50": 7.62,
+      "sma200": 7.2,
+      "tendencia_analistas": "empeorando",
+      "sector": "Financial Services",
+      "resumen_negocio": "Aegon Ltd. provides insurance services in the Americas, the Netherlands, the United Kingdom, and internationally. It offers retirement plans, mutual funds, and unit-linked products; and annuities, life, and health insurance."
     },
     {
       "ticker": "IDR.MC",
@@ -4758,6 +4767,75 @@
       "tendencia_analistas": null,
       "sector": "Technology",
       "resumen_negocio": "Indra Sistemas, S.A., together with its subsidiaries, provides technology services for the defense, aerospace, and advanced digital technologies sectors in Spain, Brazil, the rest of America, Italy, the rest of Europe, Asia, the Middle East, and Africa."
+    },
+    {
+      "ticker": "HEIA.AS",
+      "descartado": false,
+      "nombre_empresa": "Heineken N.V.",
+      "isin": null,
+      "precio_actual": 87.44,
+      "score": 34.1,
+      "consenso": "buy",
+      "precio_objetivo_medio": 90.78826,
+      "dispersion_pct": 65.5,
+      "momentum_30d_pct": 4.1,
+      "momentum_5d_pct": 2.7,
+      "fuerza_relativa_pct": 4.6,
+      "regimen_mercado": "neutro",
+      "indice_referencia": "^STOXX50E",
+      "version_scoring": 33,
+      "metodo_datos": "periodo_220d",
+      "vwap": 72.519,
+      "vwap_distancia_pct": 20.58,
+      "vwap_anclaje": "resultados",
+      "puntos_vwap": 5.0,
+      "roe_pct": 12.1,
+      "margen_operativo_pct": 11.9,
+      "per": 21.3,
+      "puntos_fundamentales": 3.3,
+      "horquilla_pct": null,
+      "coste_horquilla_200e": null,
+      "liquidez_dia": 50964152.74368286,
+      "volumen_relativo": 1.28,
+      "volatilidad_diaria_pct": 0.91,
+      "sesiones_hasta_stop": 187,
+      "distancia_max_52s_pct": 0.0,
+      "catalizador_resultados": null,
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 3.0,
+        "pct_strong_buy": 8.7,
+        "pct_vender": 0.0,
+        "total_analistas": 23
+      },
+      "cotiza_en_euros": true,
+      "noticias": {
+        "sentimiento_total": 1,
+        "titulares": [
+          {
+            "titulo": "A Strong Premium Portfolio and Distribution Network Should Safeguard Heineken’s Wide Moat - Morningstar",
+            "fuente": "Morningstar",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "Precio de acciones, noticias, cotización e historial de Heineken Holding NV (4H5.HM) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "Heineken exprime a su filial española con dividendos de 323 millones en 2 años - Economía Digital",
+            "fuente": "Economía Digital",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "rsi_14": 63.1,
+      "tendencia_tecnica": "alcista",
+      "sma50": 78.98,
+      "sma200": 72.73,
+      "tendencia_analistas": "empeorando",
+      "sector": "Consumer Defensive",
+      "resumen_negocio": "Heineken N.V. brews and sells beer and cider in Europe, the Americas, Africa, the Middle East, and the Asia Pacific. The company also provides soft drinks. It sells its products under the Heineken, Heineken 0.0, Heineken Silver, Amstel, Moretti, Tiger, Desperados, Edelweiss, Lagunitas, Orchard Thieves, Windhoek, Dos Equis, Red Stripe, Kingfisher, Bintang, Gosser, Affligem, Mort Subite, Strongbow, Stassen, Bulmers..."
     },
     {
       "ticker": "INGA.AS",
@@ -4870,7 +4948,7 @@
       },
       "cotiza_en_euros": true,
       "noticias": {
-        "sentimiento_total": 6,
+        "sentimiento_total": 5,
         "titulares": [
           {
             "titulo": "AlphaValue/Baader Europe eleva sus previsiones de beneficio por acción para ABN Amro tras superar las expectativas en el tercer trimestre - MarketScreener España",
@@ -4883,9 +4961,9 @@
             "sentimiento": 2
           },
           {
-            "titulo": "ABN AMRO posts net profit of € 940 million in Q3 2026 - ABN AMRO",
-            "fuente": "ABN AMRO",
-            "sentimiento": 1
+            "titulo": "Gráfico de rentabilidades estacionales de ABN AMRO Bank N.V. (ABN.AS) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
           }
         ]
       },
@@ -4920,8 +4998,8 @@
       "puntos_vwap": 4.24,
       "roe_pct": 17.2,
       "margen_operativo_pct": 54.8,
-      "per": 24.1,
-      "puntos_fundamentales": 4.71,
+      "per": 23.9,
+      "puntos_fundamentales": 4.72,
       "horquilla_pct": null,
       "coste_horquilla_200e": null,
       "liquidez_dia": 43843458.85787964,
@@ -4989,8 +5067,8 @@
       "puntos_vwap": 0.9,
       "roe_pct": 11.0,
       "margen_operativo_pct": 10.8,
-      "per": 14.4,
-      "puntos_fundamentales": 3.76,
+      "per": 14.0,
+      "puntos_fundamentales": 3.8,
       "horquilla_pct": null,
       "coste_horquilla_200e": null,
       "liquidez_dia": 80084205.6582489,
@@ -5179,9 +5257,9 @@
       "nombre_empresa": "Anheuser-Busch InBev SA/NV",
       "isin": null,
       "precio_actual": 72.42,
-      "score": 33.0,
+      "score": 32.9,
       "consenso": "buy",
-      "precio_objetivo_medio": 84.97552,
+      "precio_objetivo_medio": 84.93873,
       "dispersion_pct": 37.9,
       "momentum_30d_pct": -3.8,
       "momentum_5d_pct": 0.5,
@@ -5312,6 +5390,75 @@
       "resumen_negocio": "Buzzi S.p.A., together with its subsidiaries, manufactures, distributes, and sells cement, ready-mix concrete, and natural aggregates. It has operations primarily in Italy, United States of America, Germany, Luxembourg, Netherlands, United Arab Emirates, Poland, Czech Republic and Slovakia, Brazil, Russia, Algeria, Slovenia, and Mexico."
     },
     {
+      "ticker": "STMPA.PA",
+      "descartado": false,
+      "nombre_empresa": "STMicroelectronics N.V.",
+      "isin": null,
+      "precio_actual": 39.8,
+      "score": 31.1,
+      "consenso": "buy",
+      "precio_objetivo_medio": 63.79312,
+      "dispersion_pct": 77.2,
+      "momentum_30d_pct": 7.4,
+      "momentum_5d_pct": 7.1,
+      "fuerza_relativa_pct": 7.9,
+      "regimen_mercado": "neutro",
+      "indice_referencia": "^STOXX50E",
+      "version_scoring": 33,
+      "metodo_datos": "periodo_220d",
+      "vwap": 39.5718,
+      "vwap_distancia_pct": 0.58,
+      "vwap_anclaje": "resultados",
+      "puntos_vwap": 0.58,
+      "roe_pct": 3.0,
+      "margen_operativo_pct": 7.9,
+      "per": 81.2,
+      "puntos_fundamentales": 0.39,
+      "horquilla_pct": null,
+      "coste_horquilla_200e": null,
+      "liquidez_dia": 102258878.93939018,
+      "volumen_relativo": 0.95,
+      "volatilidad_diaria_pct": 5.12,
+      "sesiones_hasta_stop": 5,
+      "distancia_max_52s_pct": -42.5,
+      "catalizador_resultados": null,
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 3.0,
+        "pct_strong_buy": 9.5,
+        "pct_vender": 0.0,
+        "total_analistas": 21
+      },
+      "cotiza_en_euros": true,
+      "noticias": {
+        "sentimiento_total": 2,
+        "titulares": [
+          {
+            "titulo": "¿Por qué suben hoy las acciones de STMicroelectronics NV? - Investing.com España",
+            "fuente": "Investing.com España",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "STMicroelectronics to expand silicon-photonics design and development capabilities with the acquisition of PICadvanced - STMicroelectronics",
+            "fuente": "STMicroelectronics",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "Gráfico de rentabilidades estacionales de STMicroelectronics N.V. (STMEF) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "rsi_14": 47.5,
+      "tendencia_tecnica": "bajista",
+      "sma50": 42.11,
+      "sma200": 45.48,
+      "tendencia_analistas": "estable",
+      "sector": "Technology",
+      "resumen_negocio": "STMicroelectronics N.V., together with its subsidiaries, designs, develops, manufactures, and sells semiconductor products in Europe, the Middle East, Africa, the Americas, and the Asia Pacific."
+    },
+    {
       "ticker": "BN.TO",
       "descartado": false,
       "nombre_empresa": "Brookfield Corporation",
@@ -5319,7 +5466,7 @@
       "precio_actual": 61.45,
       "score": 30.6,
       "consenso": "buy",
-      "precio_objetivo_medio": 67.68477,
+      "precio_objetivo_medio": 67.64622,
       "dispersion_pct": 93.6,
       "momentum_30d_pct": 5.0,
       "momentum_5d_pct": 4.6,
@@ -5448,75 +5595,6 @@
       "tendencia_analistas": "mejorando",
       "sector": "Financial Services",
       "resumen_negocio": "Nordea Bank Abp offers banking products and services for individuals, families, and businesses in Sweden, Finland, Norway, Denmark, and internationally. It operates through Personal Banking, Business Banking, Large Corporates & Institutions, and Asset & Wealth Management segments."
-    },
-    {
-      "ticker": "RI.PA",
-      "descartado": false,
-      "nombre_empresa": "Pernod Ricard SA",
-      "isin": null,
-      "precio_actual": 71.3,
-      "score": 30.5,
-      "consenso": "buy",
-      "precio_objetivo_medio": 79.65789,
-      "dispersion_pct": 103.3,
-      "momentum_30d_pct": 2.9,
-      "momentum_5d_pct": 2.2,
-      "fuerza_relativa_pct": 3.4,
-      "regimen_mercado": "neutro",
-      "indice_referencia": "^STOXX50E",
-      "version_scoring": 33,
-      "metodo_datos": "periodo_220d",
-      "vwap": 63.7577,
-      "vwap_distancia_pct": 11.83,
-      "vwap_anclaje": "resultados",
-      "puntos_vwap": 5.0,
-      "roe_pct": 7.6,
-      "margen_operativo_pct": 25.7,
-      "per": 14.9,
-      "puntos_fundamentales": 4.5,
-      "horquilla_pct": null,
-      "coste_horquilla_200e": null,
-      "liquidez_dia": 56128716.95145416,
-      "volumen_relativo": 1.16,
-      "volatilidad_diaria_pct": 1.24,
-      "sesiones_hasta_stop": 101,
-      "distancia_max_52s_pct": -11.9,
-      "catalizador_resultados": null,
-      "consenso_real": {
-        "excluida": false,
-        "empujon": -5.2,
-        "pct_strong_buy": 15.0,
-        "pct_vender": 10.0,
-        "total_analistas": 20
-      },
-      "cotiza_en_euros": true,
-      "noticias": {
-        "sentimiento_total": 2,
-        "titulares": [
-          {
-            "titulo": "Propietario del whisky Jack Daniel’s favorece el acuerdo con Pernod Ricard - Bloomberg.com",
-            "fuente": "Bloomberg.com",
-            "sentimiento": 2
-          },
-          {
-            "titulo": "Pernod Ricard asegura que la India ha vulnerado el acuerdo comercial con Reino Unido - MarketScreener España",
-            "fuente": "MarketScreener España",
-            "sentimiento": 1
-          },
-          {
-            "titulo": "Las acciones de Pernod Ricard caen un 5% por la debilidad en EE.UU. y China - Investing.com España",
-            "fuente": "Investing.com España",
-            "sentimiento": -1
-          }
-        ]
-      },
-      "rsi_14": 51.8,
-      "tendencia_tecnica": "alcista",
-      "sma50": 65.53,
-      "sma200": 62.46,
-      "tendencia_analistas": "estable",
-      "sector": "Consumer Defensive",
-      "resumen_negocio": "Pernod Ricard SA produces and sells wines and spirits worldwide. The company offers whiskey, vodka, gin, rum, liqueur and bitters, champagne, tequila and mezcal, and aperitif under the brands Ricard, Mumm, Perrier-Jouët, Martell, Malibu, Ballantine's, Chivas, Beefeater, Jameson, Havana Club, Royal Salute, The Glenlivet, Absolut, KI NO BI, The Chuan, Midleton Very Rare, Rabbit Hole, Royal Salute, Secret Speyside..."
     },
     {
       "ticker": "BX",
@@ -5657,81 +5735,12 @@
       "resumen_negocio": ""
     },
     {
-      "ticker": "AD.AS",
-      "descartado": false,
-      "nombre_empresa": "Koninklijke Ahold Delhaize N.V.",
-      "isin": null,
-      "precio_actual": 35.68,
-      "score": 29.3,
-      "consenso": "buy",
-      "precio_objetivo_medio": 37.57333,
-      "dispersion_pct": 84.7,
-      "momentum_30d_pct": 3.0,
-      "momentum_5d_pct": -0.9,
-      "fuerza_relativa_pct": 3.5,
-      "regimen_mercado": "neutro",
-      "indice_referencia": "^STOXX50E",
-      "version_scoring": 33,
-      "metodo_datos": "periodo_220d",
-      "vwap": 35.1015,
-      "vwap_distancia_pct": 1.65,
-      "vwap_anclaje": "resultados",
-      "puntos_vwap": 1.65,
-      "roe_pct": 16.1,
-      "margen_operativo_pct": 4.1,
-      "per": 13.8,
-      "puntos_fundamentales": 3.69,
-      "horquilla_pct": null,
-      "coste_horquilla_200e": null,
-      "liquidez_dia": 82581298.8288002,
-      "volumen_relativo": 0.95,
-      "volatilidad_diaria_pct": 1.24,
-      "sesiones_hasta_stop": 100,
-      "distancia_max_52s_pct": -13.3,
-      "catalizador_resultados": null,
-      "consenso_real": {
-        "excluida": false,
-        "empujon": -5.2,
-        "pct_strong_buy": 15.8,
-        "pct_vender": 10.5,
-        "total_analistas": 19
-      },
-      "cotiza_en_euros": true,
-      "noticias": {
-        "sentimiento_total": 3,
-        "titulares": [
-          {
-            "titulo": "Informe de resultados: Las ventas de Ahold Delhaize en el tercer trimestre de 2026 suben y las acciones ganan - Investing.com España",
-            "fuente": "Investing.com España",
-            "sentimiento": 2
-          },
-          {
-            "titulo": "Resilient US helps Ahold Delhaize top profit forecast, but CEO change knocks shares - Reuters",
-            "fuente": "Reuters",
-            "sentimiento": 2
-          },
-          {
-            "titulo": "Ahold Delhaize rebaja su previsión anual tras un ciberataque - Investing.com España",
-            "fuente": "Investing.com España",
-            "sentimiento": -1
-          }
-        ]
-      },
-      "rsi_14": 49.4,
-      "tendencia_tecnica": "alcista",
-      "sma50": 33.57,
-      "sma200": 35.26,
-      "tendencia_analistas": "estable",
-      "sector": "Consumer Defensive",
-      "resumen_negocio": "Koninklijke Ahold Delhaize N.V. operates retail food stores and e-commerce in the Netherlands, the United States, and internationally. The company's stores offer produce, dairy, meat, deli, bakery, seafood, and frozen products; grocery, beer, and wine; floral, pet food, health and beauty care, kitchen and cookware, gardening tools, general merchandise articles, electronics, newspapers and magazines, and tobacco..."
-    },
-    {
       "ticker": "JMT.LS",
       "descartado": false,
       "nombre_empresa": "Jerónimo Martins, SGPS, S.A.",
       "isin": null,
       "precio_actual": 18.97,
-      "score": 29.1,
+      "score": 29.3,
       "consenso": "buy",
       "precio_objetivo_medio": 22.18571,
       "dispersion_pct": 78.8,
@@ -5748,8 +5757,8 @@
       "puntos_vwap": -1.48,
       "roe_pct": 17.2,
       "margen_operativo_pct": 3.5,
-      "per": 20.6,
-      "puntos_fundamentales": 3.09,
+      "per": 18.6,
+      "puntos_fundamentales": 3.31,
       "horquilla_pct": null,
       "coste_horquilla_200e": null,
       "liquidez_dia": 18159058.058220863,
@@ -6002,75 +6011,6 @@
       "resumen_negocio": "Koninklijke Philips N.V. operates as a health technology company in North America, the Greater China, and internationally. It operates through Diagnosis & Treatment, Connected Care, and Personal Health segments."
     },
     {
-      "ticker": "STMPA.PA",
-      "descartado": false,
-      "nombre_empresa": "STMicroelectronics N.V.",
-      "isin": null,
-      "precio_actual": 39.8,
-      "score": 28.5,
-      "consenso": "buy",
-      "precio_objetivo_medio": 63.813843,
-      "dispersion_pct": 77.2,
-      "momentum_30d_pct": 7.4,
-      "momentum_5d_pct": 7.1,
-      "fuerza_relativa_pct": 7.9,
-      "regimen_mercado": "neutro",
-      "indice_referencia": "^STOXX50E",
-      "version_scoring": 33,
-      "metodo_datos": "periodo_220d",
-      "vwap": 39.5718,
-      "vwap_distancia_pct": 0.58,
-      "vwap_anclaje": "resultados",
-      "puntos_vwap": 0.58,
-      "roe_pct": 3.0,
-      "margen_operativo_pct": 7.9,
-      "per": 81.2,
-      "puntos_fundamentales": 0.39,
-      "horquilla_pct": null,
-      "coste_horquilla_200e": null,
-      "liquidez_dia": 102258878.93939018,
-      "volumen_relativo": 0.95,
-      "volatilidad_diaria_pct": 5.12,
-      "sesiones_hasta_stop": 5,
-      "distancia_max_52s_pct": -42.5,
-      "catalizador_resultados": null,
-      "consenso_real": {
-        "excluida": false,
-        "empujon": 3.0,
-        "pct_strong_buy": 9.5,
-        "pct_vender": 0.0,
-        "total_analistas": 21
-      },
-      "cotiza_en_euros": true,
-      "noticias": {
-        "sentimiento_total": 0,
-        "titulares": [
-          {
-            "titulo": "Accionistas principales de acciones de STMicroelectronics NV (SGMR.HA) - Yahoo",
-            "fuente": "Yahoo",
-            "sentimiento": 0
-          },
-          {
-            "titulo": "STMicroelectronics reforzará sus capacidades en fotónica de silicio con la adquisición de PICadvanced - MarketScreener España",
-            "fuente": "MarketScreener España",
-            "sentimiento": 0
-          },
-          {
-            "titulo": "STMicroelectronics adquirirá la empresa de fotónica PICadvanced de Portugal - Investing.com España",
-            "fuente": "Investing.com España",
-            "sentimiento": 0
-          }
-        ]
-      },
-      "rsi_14": 47.5,
-      "tendencia_tecnica": "bajista",
-      "sma50": 42.11,
-      "sma200": 45.48,
-      "tendencia_analistas": "estable",
-      "sector": "Technology",
-      "resumen_negocio": "STMicroelectronics N.V., together with its subsidiaries, designs, develops, manufactures, and sells semiconductor products in Europe, the Middle East, Africa, the Americas, and the Asia Pacific."
-    },
-    {
       "ticker": "A2A.MI",
       "descartado": false,
       "nombre_empresa": "A2A S.p.A.",
@@ -6125,7 +6065,7 @@
             "sentimiento": 0
           },
           {
-            "titulo": "Precio de acciones, noticias, cotización e historial de A2A S.p.A. (A2A.MI) - Yahoo",
+            "titulo": "Precio de acciones, noticias, cotización e historial de A2A S.p.A. (A2AN.MX) - Yahoo",
             "fuente": "Yahoo",
             "sentimiento": 0
           }
@@ -6138,6 +6078,144 @@
       "tendencia_analistas": null,
       "sector": "Utilities",
       "resumen_negocio": "A2A S.p.A. engages in the production, sale, and distribution of gas and electricity, and district heating in Italy and internationally. It generates electricity through hydroelectric, thermoelectric, photovoltaic, and wind plants; and sells and distributes gas."
+    },
+    {
+      "ticker": "AD.AS",
+      "descartado": false,
+      "nombre_empresa": "Koninklijke Ahold Delhaize N.V.",
+      "isin": null,
+      "precio_actual": 35.68,
+      "score": 28.0,
+      "consenso": "buy",
+      "precio_objetivo_medio": 37.57333,
+      "dispersion_pct": 84.7,
+      "momentum_30d_pct": 3.0,
+      "momentum_5d_pct": -0.9,
+      "fuerza_relativa_pct": 3.5,
+      "regimen_mercado": "neutro",
+      "indice_referencia": "^STOXX50E",
+      "version_scoring": 33,
+      "metodo_datos": "periodo_220d",
+      "vwap": 35.1015,
+      "vwap_distancia_pct": 1.65,
+      "vwap_anclaje": "resultados",
+      "puntos_vwap": 1.65,
+      "roe_pct": 16.1,
+      "margen_operativo_pct": 4.1,
+      "per": 13.8,
+      "puntos_fundamentales": 3.69,
+      "horquilla_pct": null,
+      "coste_horquilla_200e": null,
+      "liquidez_dia": 82581298.8288002,
+      "volumen_relativo": 0.95,
+      "volatilidad_diaria_pct": 1.24,
+      "sesiones_hasta_stop": 100,
+      "distancia_max_52s_pct": -13.3,
+      "catalizador_resultados": null,
+      "consenso_real": {
+        "excluida": false,
+        "empujon": -5.2,
+        "pct_strong_buy": 15.8,
+        "pct_vender": 10.5,
+        "total_analistas": 19
+      },
+      "cotiza_en_euros": true,
+      "noticias": {
+        "sentimiento_total": 2,
+        "titulares": [
+          {
+            "titulo": "Resilient US helps Ahold Delhaize top profit forecast, but CEO change knocks shares - Reuters",
+            "fuente": "Reuters",
+            "sentimiento": 2
+          },
+          {
+            "titulo": "Koninklijke Ahold Delhaize NV (AHOG.DU) Seasonal returns chart - Yahoo Finance UK",
+            "fuente": "Yahoo Finance UK",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "Koninklijke Ahold Delhaize N.V. (AHODF) Seasonal returns chart - Yahoo Finance UK",
+            "fuente": "Yahoo Finance UK",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "rsi_14": 49.4,
+      "tendencia_tecnica": "alcista",
+      "sma50": 33.57,
+      "sma200": 35.26,
+      "tendencia_analistas": "estable",
+      "sector": "Consumer Defensive",
+      "resumen_negocio": "Koninklijke Ahold Delhaize N.V. operates retail food stores and e-commerce in the Netherlands, the United States, and internationally. The company's stores offer produce, dairy, meat, deli, bakery, seafood, and frozen products; grocery, beer, and wine; floral, pet food, health and beauty care, kitchen and cookware, gardening tools, general merchandise articles, electronics, newspapers and magazines, and tobacco..."
+    },
+    {
+      "ticker": "RI.PA",
+      "descartado": false,
+      "nombre_empresa": "Pernod Ricard SA",
+      "isin": null,
+      "precio_actual": 71.3,
+      "score": 27.9,
+      "consenso": "buy",
+      "precio_objetivo_medio": 79.65789,
+      "dispersion_pct": 103.3,
+      "momentum_30d_pct": 2.9,
+      "momentum_5d_pct": 2.2,
+      "fuerza_relativa_pct": 3.4,
+      "regimen_mercado": "neutro",
+      "indice_referencia": "^STOXX50E",
+      "version_scoring": 33,
+      "metodo_datos": "periodo_220d",
+      "vwap": 63.7577,
+      "vwap_distancia_pct": 11.83,
+      "vwap_anclaje": "resultados",
+      "puntos_vwap": 5.0,
+      "roe_pct": 7.6,
+      "margen_operativo_pct": 25.7,
+      "per": 14.9,
+      "puntos_fundamentales": 4.5,
+      "horquilla_pct": null,
+      "coste_horquilla_200e": null,
+      "liquidez_dia": 56128716.95145416,
+      "volumen_relativo": 1.16,
+      "volatilidad_diaria_pct": 1.24,
+      "sesiones_hasta_stop": 101,
+      "distancia_max_52s_pct": -11.9,
+      "catalizador_resultados": null,
+      "consenso_real": {
+        "excluida": false,
+        "empujon": -5.2,
+        "pct_strong_buy": 15.0,
+        "pct_vender": 10.0,
+        "total_analistas": 20
+      },
+      "cotiza_en_euros": true,
+      "noticias": {
+        "sentimiento_total": 0,
+        "titulares": [
+          {
+            "titulo": "Pernod Ricard asegura que la India ha vulnerado el acuerdo comercial con Reino Unido - MarketScreener España",
+            "fuente": "MarketScreener España",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "Las acciones de Pernod Ricard caen un 5% por la debilidad en EE.UU. y China - Investing.com España",
+            "fuente": "Investing.com España",
+            "sentimiento": -1
+          },
+          {
+            "titulo": "Gráfico de rentabilidades estacionales de Pernod Ricard SA (0HAT.L) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "rsi_14": 51.8,
+      "tendencia_tecnica": "alcista",
+      "sma50": 65.53,
+      "sma200": 62.46,
+      "tendencia_analistas": "estable",
+      "sector": "Consumer Defensive",
+      "resumen_negocio": "Pernod Ricard SA produces and sells wines and spirits worldwide. The company offers whiskey, vodka, gin, rum, liqueur and bitters, champagne, tequila and mezcal, and aperitif under the brands Ricard, Mumm, Perrier-Jouët, Martell, Malibu, Ballantine's, Chivas, Beefeater, Jameson, Havana Club, Royal Salute, The Glenlivet, Absolut, KI NO BI, The Chuan, Midleton Very Rare, Rabbit Hole, Royal Salute, Secret Speyside..."
     },
     {
       "ticker": "XYZ",
@@ -6162,7 +6240,7 @@
       "puntos_vwap": -4.3,
       "roe_pct": 2.0,
       "margen_operativo_pct": 4.9,
-      "per": 101.2,
+      "per": 98.6,
       "puntos_fundamentales": 0.0,
       "horquilla_pct": 0.52,
       "coste_horquilla_200e": 1.04,
@@ -6302,8 +6380,8 @@
       "margen_operativo_pct": 32.5,
       "per": 15.6,
       "puntos_fundamentales": 4.75,
-      "horquilla_pct": 0.31,
-      "coste_horquilla_200e": 0.62,
+      "horquilla_pct": null,
+      "coste_horquilla_200e": null,
       "liquidez_dia": 19730654.11161995,
       "volumen_relativo": 1.16,
       "volatilidad_diaria_pct": 3.67,
@@ -6354,7 +6432,7 @@
       "precio_actual": 91.51,
       "score": 27.6,
       "consenso": "buy",
-      "precio_objetivo_medio": 101.606064,
+      "precio_objetivo_medio": 101.548195,
       "dispersion_pct": 48.0,
       "momentum_30d_pct": 4.8,
       "momentum_5d_pct": 2.9,
@@ -6484,6 +6562,75 @@
       "resumen_negocio": "Ibersol, S.G.P.S., S.A., through its subsidiaries, operates a network of restaurants in Portugal, Spain, and Angola. The company operates through Restaurants; Counters; Concessions, Travel, and Catering; and Other segments."
     },
     {
+      "ticker": "SFR.AX",
+      "descartado": false,
+      "nombre_empresa": "Sandfire Resources Limited",
+      "isin": null,
+      "precio_actual": 18.65,
+      "score": 27.3,
+      "consenso": "buy",
+      "precio_objetivo_medio": 22.17667,
+      "dispersion_pct": 31.4,
+      "momentum_30d_pct": -8.1,
+      "momentum_5d_pct": 3.6,
+      "fuerza_relativa_pct": -3.0,
+      "regimen_mercado": "adverso",
+      "indice_referencia": "^GSPC",
+      "version_scoring": 33,
+      "metodo_datos": "periodo_220d",
+      "vwap": 19.5984,
+      "vwap_distancia_pct": -4.84,
+      "vwap_anclaje": "50 sesiones",
+      "puntos_vwap": -4.84,
+      "roe_pct": 17.7,
+      "margen_operativo_pct": 32.3,
+      "per": 16.5,
+      "puntos_fundamentales": 5.6,
+      "horquilla_pct": 0.0,
+      "coste_horquilla_200e": null,
+      "liquidez_dia": 41796574.69018173,
+      "volumen_relativo": 1.13,
+      "volatilidad_diaria_pct": 3.31,
+      "sesiones_hasta_stop": 14,
+      "distancia_max_52s_pct": -21.6,
+      "catalizador_resultados": null,
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 3.4,
+        "pct_strong_buy": 20.0,
+        "pct_vender": 6.7,
+        "total_analistas": 15
+      },
+      "cotiza_en_euros": false,
+      "noticias": {
+        "sentimiento_total": 1,
+        "titulares": [
+          {
+            "titulo": "Did Strong FY26 Earnings And A$0.35 Dividend Just Shift Sandfire Resources' (ASX:SFR) Investment Narrative? - Webull",
+            "fuente": "Webull",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "Sandfire Matsa Operations celebra el 20 aniversario de sus operaciones mineras en el MMH - Interempresas Media",
+            "fuente": "Interempresas Media",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "Sandfire MATSA asume un impacto de 10 millones al deshacer su joint venture con Avrupa en Portugal - Economía Digital",
+            "fuente": "Economía Digital",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "rsi_14": 48.7,
+      "tendencia_tecnica": "bajista",
+      "sma50": 19.81,
+      "sma200": 19.16,
+      "tendencia_analistas": "mejorando",
+      "sector": "Basic Materials",
+      "resumen_negocio": "Sandfire Resources Limited engages in the exploration, evaluation, and development of mineral tenements and projects. The company primarily explores for copper, gold, silver, lead, and zinc deposits."
+    },
+    {
       "ticker": "MONC.MI",
       "descartado": false,
       "nombre_empresa": "Moncler S.p.A.",
@@ -6558,7 +6705,7 @@
       "nombre_empresa": "EssilorLuxottica Société anonyme",
       "isin": "FR001400EFS2",
       "precio_actual": 171.7,
-      "score": 25.5,
+      "score": 25.4,
       "consenso": "buy",
       "precio_objetivo_medio": 215.43478,
       "dispersion_pct": 105.0,
@@ -6575,8 +6722,8 @@
       "puntos_vwap": 1.23,
       "roe_pct": 6.7,
       "margen_operativo_pct": 12.8,
-      "per": 32.1,
-      "puntos_fundamentales": 1.58,
+      "per": 32.5,
+      "puntos_fundamentales": 1.53,
       "horquilla_pct": null,
       "coste_horquilla_200e": null,
       "liquidez_dia": 107748485.78771973,
@@ -6620,75 +6767,6 @@
       "tendencia_analistas": "estable",
       "sector": "Healthcare",
       "resumen_negocio": "EssilorLuxottica Société anonyme designs, manufactures, and distributes ophthalmic lenses, frames, sunglasses, and instruments and equipment in North America, the Middle East, Africa, Europe, Latin America, and the Asia-Pacific."
-    },
-    {
-      "ticker": "HPE",
-      "descartado": false,
-      "nombre_empresa": "Hewlett Packard Enterprise Company",
-      "isin": null,
-      "precio_actual": 46.22,
-      "score": 25.5,
-      "consenso": "buy",
-      "precio_objetivo_medio": 64.77333,
-      "dispersion_pct": 76.0,
-      "momentum_30d_pct": -7.7,
-      "momentum_5d_pct": 8.1,
-      "fuerza_relativa_pct": -2.6,
-      "regimen_mercado": "adverso",
-      "indice_referencia": "^GSPC",
-      "version_scoring": 33,
-      "metodo_datos": "periodo_220d",
-      "vwap": 54.6543,
-      "vwap_distancia_pct": -15.43,
-      "vwap_anclaje": "50 sesiones",
-      "puntos_vwap": -5.0,
-      "roe_pct": 16.9,
-      "margen_operativo_pct": 10.6,
-      "per": 15.1,
-      "puntos_fundamentales": 4.4,
-      "horquilla_pct": 0.55,
-      "coste_horquilla_200e": 1.1,
-      "liquidez_dia": 760841027.7797699,
-      "volumen_relativo": 1.07,
-      "volatilidad_diaria_pct": 6.71,
-      "sesiones_hasta_stop": 3,
-      "distancia_max_52s_pct": -37.1,
-      "catalizador_resultados": null,
-      "consenso_real": {
-        "excluida": false,
-        "empujon": 3.4,
-        "pct_strong_buy": 20.8,
-        "pct_vender": 0.0,
-        "total_analistas": 24
-      },
-      "cotiza_en_euros": false,
-      "noticias": {
-        "sentimiento_total": 4,
-        "titulares": [
-          {
-            "titulo": "Hewlett Packard Enterprise (HPE): Can Record AI Orders and Backlog Drive Further Growth? - Yahoo Finance",
-            "fuente": "Yahoo Finance",
-            "sentimiento": 2
-          },
-          {
-            "titulo": "Hewlett Packard Enterprise Orders Surge, but Supply Constraints Threaten Revenue Growth - Nasdaq",
-            "fuente": "Nasdaq",
-            "sentimiento": 2
-          },
-          {
-            "titulo": "Transcript : Hewlett Packard Enterprise Company Presents at 30th Annual UBS Global Technology and AI Conference, Dec-02-2026 04:15 PM - MarketScreener España",
-            "fuente": "MarketScreener España",
-            "sentimiento": 0
-          }
-        ]
-      },
-      "rsi_14": 46.9,
-      "tendencia_tecnica": "mixta",
-      "sma50": 54.96,
-      "sma200": 43.59,
-      "tendencia_analistas": "mejorando",
-      "sector": "Technology",
-      "resumen_negocio": "Hewlett Packard Enterprise Company, together with its subsidiaries, develops intelligent solutions in the United States, the Americas, Europe, the Middle East, Africa, the Asia Pacific, Japan, and internationally."
     },
     {
       "ticker": "LRCX",
@@ -7036,6 +7114,75 @@
       "resumen_negocio": "Pirelli & C. S.p.A., through its subsidiaries, manufactures and sells tires for cars, motorcycles, and bicycles in Europe, North America, the Asia-Pacific, South America, Russia, India, the Middle East, and Africa."
     },
     {
+      "ticker": "AC.PA",
+      "descartado": false,
+      "nombre_empresa": "Accor SA",
+      "isin": "FR0014003PZ3",
+      "precio_actual": 48.95,
+      "score": 24.0,
+      "consenso": "buy",
+      "precio_objetivo_medio": 55.35882,
+      "dispersion_pct": 70.7,
+      "momentum_30d_pct": -1.1,
+      "momentum_5d_pct": 0.5,
+      "fuerza_relativa_pct": -0.6,
+      "regimen_mercado": "neutro",
+      "indice_referencia": "^STOXX50E",
+      "version_scoring": 33,
+      "metodo_datos": "periodo_220d",
+      "vwap": 47.8213,
+      "vwap_distancia_pct": 2.36,
+      "vwap_anclaje": "50 sesiones",
+      "puntos_vwap": 2.36,
+      "roe_pct": 8.0,
+      "margen_operativo_pct": 15.6,
+      "per": 42.9,
+      "puntos_fundamentales": 1.78,
+      "horquilla_pct": null,
+      "coste_horquilla_200e": null,
+      "liquidez_dia": 40703126.02816963,
+      "volumen_relativo": 0.88,
+      "volatilidad_diaria_pct": 1.91,
+      "sesiones_hasta_stop": 42,
+      "distancia_max_52s_pct": -7.2,
+      "catalizador_resultados": null,
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 0,
+        "pct_strong_buy": 5.9,
+        "pct_vender": 5.9,
+        "total_analistas": 17
+      },
+      "cotiza_en_euros": true,
+      "noticias": {
+        "sentimiento_total": -1,
+        "titulares": [
+          {
+            "titulo": "Deutsche Bank rebaja Accor por riesgos de deuda en la compra de Ennismore - Investing.com España",
+            "fuente": "Investing.com España",
+            "sentimiento": -1
+          },
+          {
+            "titulo": "Gráfico de rentabilidades estacionales de Accor SA (ACR1.DU) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "Gráfico de rentabilidades estacionales de Accor SA (ACR.SG) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "rsi_14": 32.4,
+      "tendencia_tecnica": "alcista",
+      "sma50": 47.67,
+      "sma200": 45.65,
+      "tendencia_analistas": "empeorando",
+      "sector": "Consumer Cyclical",
+      "resumen_negocio": "Accor SA operates a chain of hotels worldwide. The company operates through Premium, Midscale and Economy; and Luxury & Lifestyle segments. Its Premium, Midscale and Economy segment includes the Ibis, Novotel, Mercure, Swissôtel, Mövenpick, and Pullman brands operating in Europe and North Africa, the Middle East, Africa, the Asia-Pacific, the Americas, and China."
+    },
+    {
       "ticker": "ENI.MI",
       "descartado": false,
       "nombre_empresa": "Eni S.p.A.",
@@ -7090,8 +7237,8 @@
             "sentimiento": 1
           },
           {
-            "titulo": "Eni S.p.A. : RBC se mantiene neutral. - MarketScreener España",
-            "fuente": "MarketScreener España",
+            "titulo": "Gráfico de rentabilidades estacionales de Eni SpA (ENI.HA) - Yahoo",
+            "fuente": "Yahoo",
             "sentimiento": 0
           }
         ]
@@ -7243,73 +7390,73 @@
       "resumen_negocio": "Universal Music Group N.V. operates as a music company worldwide. The company operates through Recorded Music, Music Publishing, and Merchandising & Other segments. Its Recorded Music segment discovers and develops recording artists, as well as licenses, markets, promotes, distributes, and sells their music across various formats and platforms; and engages in the live events, sponsorship, film, and television..."
     },
     {
-      "ticker": "AC.PA",
+      "ticker": "HPE",
       "descartado": false,
-      "nombre_empresa": "Accor SA",
-      "isin": "FR0014003PZ3",
-      "precio_actual": 48.95,
-      "score": 22.7,
+      "nombre_empresa": "Hewlett Packard Enterprise Company",
+      "isin": null,
+      "precio_actual": 46.22,
+      "score": 22.9,
       "consenso": "buy",
-      "precio_objetivo_medio": 55.35882,
-      "dispersion_pct": 70.7,
-      "momentum_30d_pct": -1.1,
-      "momentum_5d_pct": 0.5,
-      "fuerza_relativa_pct": -0.6,
-      "regimen_mercado": "neutro",
-      "indice_referencia": "^STOXX50E",
+      "precio_objetivo_medio": 64.77333,
+      "dispersion_pct": 76.0,
+      "momentum_30d_pct": -7.7,
+      "momentum_5d_pct": 8.1,
+      "fuerza_relativa_pct": -2.6,
+      "regimen_mercado": "adverso",
+      "indice_referencia": "^GSPC",
       "version_scoring": 33,
       "metodo_datos": "periodo_220d",
-      "vwap": 47.8213,
-      "vwap_distancia_pct": 2.36,
+      "vwap": 54.6543,
+      "vwap_distancia_pct": -15.43,
       "vwap_anclaje": "50 sesiones",
-      "puntos_vwap": 2.36,
-      "roe_pct": 8.0,
-      "margen_operativo_pct": 15.6,
-      "per": 42.9,
-      "puntos_fundamentales": 1.78,
-      "horquilla_pct": null,
-      "coste_horquilla_200e": null,
-      "liquidez_dia": 40703126.02816963,
-      "volumen_relativo": 0.88,
-      "volatilidad_diaria_pct": 1.91,
-      "sesiones_hasta_stop": 42,
-      "distancia_max_52s_pct": -7.2,
+      "puntos_vwap": -5.0,
+      "roe_pct": 16.9,
+      "margen_operativo_pct": 10.6,
+      "per": 15.1,
+      "puntos_fundamentales": 4.4,
+      "horquilla_pct": 0.55,
+      "coste_horquilla_200e": 1.1,
+      "liquidez_dia": 760841027.7797699,
+      "volumen_relativo": 1.07,
+      "volatilidad_diaria_pct": 6.71,
+      "sesiones_hasta_stop": 3,
+      "distancia_max_52s_pct": -37.1,
       "catalizador_resultados": null,
       "consenso_real": {
         "excluida": false,
-        "empujon": 0,
-        "pct_strong_buy": 5.9,
-        "pct_vender": 5.9,
-        "total_analistas": 17
+        "empujon": 3.4,
+        "pct_strong_buy": 20.8,
+        "pct_vender": 0.0,
+        "total_analistas": 24
       },
-      "cotiza_en_euros": true,
+      "cotiza_en_euros": false,
       "noticias": {
-        "sentimiento_total": -2,
+        "sentimiento_total": 2,
         "titulares": [
           {
-            "titulo": "Deutsche Bank rebaja Accor por riesgos de deuda en la compra de Ennismore - Investing.com España",
-            "fuente": "Investing.com España",
-            "sentimiento": -1
+            "titulo": "Hewlett Packard Enterprise Orders Surge, but Supply Constraints Threaten Revenue Growth - Nasdaq",
+            "fuente": "Nasdaq",
+            "sentimiento": 2
           },
           {
-            "titulo": "Deutsche Bank cuts Accor on debt risks from Ennismore stake deal - Investing.com",
-            "fuente": "Investing.com",
-            "sentimiento": -1
+            "titulo": "Transcript : Hewlett Packard Enterprise Company Presents at 30th Annual UBS Global Technology and AI Conference, Dec-02-2026 04:15 PM - MarketScreener España",
+            "fuente": "MarketScreener España",
+            "sentimiento": 0
           },
           {
-            "titulo": "Gráfico de rentabilidades estacionales de Accor SA (ACR1.DU) - Yahoo",
+            "titulo": "Hewlett Packard Enterprise Co (2HP.DU) Perspectivas de analistas, precios objetivo y recomendaciones - Yahoo",
             "fuente": "Yahoo",
             "sentimiento": 0
           }
         ]
       },
-      "rsi_14": 32.4,
-      "tendencia_tecnica": "alcista",
-      "sma50": 47.67,
-      "sma200": 45.65,
-      "tendencia_analistas": "empeorando",
-      "sector": "Consumer Cyclical",
-      "resumen_negocio": "Accor SA operates a chain of hotels worldwide. The company operates through Premium, Midscale and Economy; and Luxury & Lifestyle segments. Its Premium, Midscale and Economy segment includes the Ibis, Novotel, Mercure, Swissôtel, Mövenpick, and Pullman brands operating in Europe and North Africa, the Middle East, Africa, the Asia-Pacific, the Americas, and China."
+      "rsi_14": 46.9,
+      "tendencia_tecnica": "mixta",
+      "sma50": 54.96,
+      "sma200": 43.59,
+      "tendencia_analistas": "mejorando",
+      "sector": "Technology",
+      "resumen_negocio": "Hewlett Packard Enterprise Company, together with its subsidiaries, develops intelligent solutions in the United States, the Americas, Europe, the Middle East, Africa, the Asia Pacific, Japan, and internationally."
     },
     {
       "ticker": "KPN.AS",
@@ -7403,7 +7550,7 @@
       "puntos_vwap": 1.16,
       "roe_pct": 3.9,
       "margen_operativo_pct": 9.9,
-      "per": 49.0,
+      "per": 52.5,
       "puntos_fundamentales": 0.65,
       "horquilla_pct": 0.08,
       "coste_horquilla_200e": 0.16,
@@ -7494,8 +7641,8 @@
         "sentimiento_total": 3,
         "titulares": [
           {
-            "titulo": "Renault Korea's sales surge 15.5% in November on strong exports - The Korea Herald",
-            "fuente": "The Korea Herald",
+            "titulo": "Renault Korea's sales surge 15.5 pct in Nov. on strong exports - Yonhap News Agency",
+            "fuente": "Yonhap News Agency",
             "sentimiento": 2
           },
           {
@@ -7504,8 +7651,8 @@
             "sentimiento": 1
           },
           {
-            "titulo": "En 1929 Renault construyó el mayor símbolo industrial de Francia en una isla vacía del río Sena: 75 años de... - OkDiario",
-            "fuente": "OkDiario",
+            "titulo": "Renault SA (RNL1.F) Perspectivas de analistas, precios objetivo y recomendaciones - Yahoo",
+            "fuente": "Yahoo",
             "sentimiento": 0
           }
         ]
@@ -7526,7 +7673,7 @@
       "precio_actual": 27.47,
       "score": 21.0,
       "consenso": "buy",
-      "precio_objetivo_medio": 50.399456,
+      "precio_objetivo_medio": 50.370754,
       "dispersion_pct": 138.9,
       "momentum_30d_pct": -14.0,
       "momentum_5d_pct": 1.0,
@@ -7541,7 +7688,7 @@
       "puntos_vwap": -5.0,
       "roe_pct": 0.9,
       "margen_operativo_pct": 18.2,
-      "per": 85.8,
+      "per": 94.7,
       "puntos_fundamentales": 1.75,
       "horquilla_pct": 0.44,
       "coste_horquilla_200e": 0.88,
@@ -7664,7 +7811,7 @@
       "precio_actual": 28.84,
       "score": 19.8,
       "consenso": "buy",
-      "precio_objetivo_medio": 50.187107,
+      "precio_objetivo_medio": 50.158524,
       "dispersion_pct": 62.0,
       "momentum_30d_pct": -4.5,
       "momentum_5d_pct": 1.6,
@@ -7724,6 +7871,75 @@
       "tendencia_analistas": null,
       "sector": "Basic Materials",
       "resumen_negocio": "Kinross Gold Corporation, together with its subsidiaries, engages in the acquisition, exploration, and development of gold properties principally in the United States, Brazil, Chile, Canada, and Mauritania."
+    },
+    {
+      "ticker": "STM",
+      "descartado": false,
+      "nombre_empresa": "STMicroelectronics N.V.",
+      "isin": "US8610121027",
+      "precio_actual": 42.53,
+      "score": 19.7,
+      "consenso": "buy",
+      "precio_objetivo_medio": 68.88462,
+      "dispersion_pct": 80.0,
+      "momentum_30d_pct": -6.7,
+      "momentum_5d_pct": 3.7,
+      "fuerza_relativa_pct": -1.6,
+      "regimen_mercado": "adverso",
+      "indice_referencia": "^GSPC",
+      "version_scoring": 33,
+      "metodo_datos": "periodo_220d",
+      "vwap": 43.4618,
+      "vwap_distancia_pct": -2.14,
+      "vwap_anclaje": "resultados",
+      "puntos_vwap": -2.14,
+      "roe_pct": 3.0,
+      "margen_operativo_pct": 7.9,
+      "per": 74.6,
+      "puntos_fundamentales": 0.39,
+      "horquilla_pct": 1.06,
+      "coste_horquilla_200e": 2.12,
+      "liquidez_dia": 440750101.8737793,
+      "volumen_relativo": 0.82,
+      "volatilidad_diaria_pct": 5.22,
+      "sesiones_hasta_stop": 5,
+      "distancia_max_52s_pct": -46.6,
+      "catalizador_resultados": null,
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 3.2,
+        "pct_strong_buy": 14.3,
+        "pct_vender": 0.0,
+        "total_analistas": 14
+      },
+      "cotiza_en_euros": false,
+      "noticias": {
+        "sentimiento_total": 2,
+        "titulares": [
+          {
+            "titulo": "¿Por qué suben hoy las acciones de STMicroelectronics NV? - Investing.com España",
+            "fuente": "Investing.com España",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "STMicroelectronics to expand silicon-photonics design and development capabilities with the acquisition of PICadvanced - STMicroelectronics",
+            "fuente": "STMicroelectronics",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "Gráfico de rentabilidades estacionales de STMicroelectronics N.V. (STMEF) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "rsi_14": 42.2,
+      "tendencia_tecnica": "bajista",
+      "sma50": 47.03,
+      "sma200": 51.61,
+      "tendencia_analistas": "mejorando",
+      "sector": "Technology",
+      "resumen_negocio": "STMicroelectronics N.V., together with its subsidiaries, designs, develops, manufactures, and sells semiconductor products in Europe, the Middle East, Africa, the Americas, and the Asia Pacific."
     },
     {
       "ticker": "NESTE.HE",
@@ -7793,6 +8009,75 @@
       "tendencia_analistas": "estable",
       "sector": "Energy",
       "resumen_negocio": "Neste Oyj, together with its subsidiaries, provides renewable diesel and sustainable aviation fuel in Finland, other Nordic countries, Baltic Rim, other European countries, the United States, and internationally."
+    },
+    {
+      "ticker": "PDN.AX",
+      "descartado": false,
+      "nombre_empresa": "Paladin Energy Ltd",
+      "isin": null,
+      "precio_actual": 6.88,
+      "score": 18.7,
+      "consenso": "buy",
+      "precio_objetivo_medio": 12.316401,
+      "dispersion_pct": 106.2,
+      "momentum_30d_pct": -9.1,
+      "momentum_5d_pct": 2.4,
+      "fuerza_relativa_pct": -4.0,
+      "regimen_mercado": "adverso",
+      "indice_referencia": "^GSPC",
+      "version_scoring": 33,
+      "metodo_datos": "periodo_220d",
+      "vwap": 9.9224,
+      "vwap_distancia_pct": -30.66,
+      "vwap_anclaje": "resultados",
+      "puntos_vwap": -5.0,
+      "roe_pct": 0.1,
+      "margen_operativo_pct": 6.8,
+      "per": 344.0,
+      "puntos_fundamentales": 0.23,
+      "horquilla_pct": null,
+      "coste_horquilla_200e": null,
+      "liquidez_dia": 35042476.78937006,
+      "volumen_relativo": 0.69,
+      "volatilidad_diaria_pct": 6.22,
+      "sesiones_hasta_stop": 4,
+      "distancia_max_52s_pct": -52.7,
+      "catalizador_resultados": null,
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 6.9,
+        "pct_strong_buy": 21.4,
+        "pct_vender": 7.1,
+        "total_analistas": 14
+      },
+      "cotiza_en_euros": false,
+      "noticias": {
+        "sentimiento_total": 0,
+        "titulares": [
+          {
+            "titulo": "Precio de acciones, noticias, cotización e historial de Paladin Energy Ltd (PDN.AX) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "Precio de acciones, noticias, cotización e historial de Boss Energy Limited (BOE.AX) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "Precio de acciones, noticias, cotización e historial de Bannerman Energy Ltd (BMN.AX) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "rsi_14": 48.1,
+      "tendencia_tecnica": "bajista",
+      "sma50": 7.6,
+      "sma200": 10.13,
+      "tendencia_analistas": "mejorando",
+      "sector": "Energy",
+      "resumen_negocio": "Paladin Energy Ltd, through its subsidiaries, engages in the development and exploration of mineral properties in Australia, Canada, and Namibia. The company explores for uranium deposits."
     },
     {
       "ticker": "COL.MC",
@@ -7931,75 +8216,6 @@
       "tendencia_analistas": "empeorando",
       "sector": "Consumer Cyclical",
       "resumen_negocio": "Norwegian Cruise Line Holdings Ltd., together with its subsidiaries, operates as a cruise company in North America, Europe, the Asia-Pacific, and internationally. It offers itineraries to destinations, such as Europe, Asia, Australia, New Zealand, South America, Africa, Canada, Bermuda, the Caribbean, and Alaska; and inter-island itinerary in Hawaii."
-    },
-    {
-      "ticker": "PDN.AX",
-      "descartado": false,
-      "nombre_empresa": "Paladin Energy Ltd",
-      "isin": null,
-      "precio_actual": 6.88,
-      "score": 18.5,
-      "consenso": "buy",
-      "precio_objetivo_medio": 12.317212,
-      "dispersion_pct": 106.2,
-      "momentum_30d_pct": -9.1,
-      "momentum_5d_pct": 2.4,
-      "fuerza_relativa_pct": -4.0,
-      "regimen_mercado": "adverso",
-      "indice_referencia": "^GSPC",
-      "version_scoring": 33,
-      "metodo_datos": "periodo_220d",
-      "vwap": 9.9224,
-      "vwap_distancia_pct": -30.66,
-      "vwap_anclaje": "resultados",
-      "puntos_vwap": -5.0,
-      "roe_pct": 0.1,
-      "margen_operativo_pct": 6.8,
-      "per": 344.0,
-      "puntos_fundamentales": 0.23,
-      "horquilla_pct": 0.43,
-      "coste_horquilla_200e": 0.86,
-      "liquidez_dia": 35042476.78937006,
-      "volumen_relativo": 0.69,
-      "volatilidad_diaria_pct": 6.22,
-      "sesiones_hasta_stop": 4,
-      "distancia_max_52s_pct": -52.7,
-      "catalizador_resultados": null,
-      "consenso_real": {
-        "excluida": false,
-        "empujon": 6.9,
-        "pct_strong_buy": 21.4,
-        "pct_vender": 7.1,
-        "total_analistas": 14
-      },
-      "cotiza_en_euros": false,
-      "noticias": {
-        "sentimiento_total": 0,
-        "titulares": [
-          {
-            "titulo": "Precio de acciones, noticias, cotización e historial de Paladin Energy Ltd (PDN.AX) - Yahoo",
-            "fuente": "Yahoo",
-            "sentimiento": 0
-          },
-          {
-            "titulo": "Precio de acciones, noticias, cotización e historial de Boss Energy Limited (BOE.AX) - Yahoo",
-            "fuente": "Yahoo",
-            "sentimiento": 0
-          },
-          {
-            "titulo": "Precio de acciones, noticias, cotización e historial de Bannerman Energy Ltd (BMN.AX) - Yahoo",
-            "fuente": "Yahoo",
-            "sentimiento": 0
-          }
-        ]
-      },
-      "rsi_14": 48.1,
-      "tendencia_tecnica": "bajista",
-      "sma50": 7.6,
-      "sma200": 10.13,
-      "tendencia_analistas": "mejorando",
-      "sector": "Energy",
-      "resumen_negocio": "Paladin Energy Ltd, through its subsidiaries, engages in the development and exploration of mineral properties in Australia, Canada, and Namibia. The company explores for uranium deposits."
     },
     {
       "ticker": "BKT.MC",
@@ -8209,75 +8425,6 @@
       "resumen_negocio": "Repsol, S.A. operates as a multi-energy company in Spain, Peru, the United States, Portugal, and internationally. The Upstream segment engages in the exploration, development, and production of crude oil and natural gas reserves; and development of low-carbon geological solutions."
     },
     {
-      "ticker": "STM",
-      "descartado": false,
-      "nombre_empresa": "STMicroelectronics N.V.",
-      "isin": "US8610121027",
-      "precio_actual": 42.53,
-      "score": 17.1,
-      "consenso": "buy",
-      "precio_objetivo_medio": 68.88462,
-      "dispersion_pct": 80.0,
-      "momentum_30d_pct": -6.7,
-      "momentum_5d_pct": 3.7,
-      "fuerza_relativa_pct": -1.6,
-      "regimen_mercado": "adverso",
-      "indice_referencia": "^GSPC",
-      "version_scoring": 33,
-      "metodo_datos": "periodo_220d",
-      "vwap": 43.4618,
-      "vwap_distancia_pct": -2.14,
-      "vwap_anclaje": "resultados",
-      "puntos_vwap": -2.14,
-      "roe_pct": 3.0,
-      "margen_operativo_pct": 7.9,
-      "per": 74.6,
-      "puntos_fundamentales": 0.39,
-      "horquilla_pct": 1.06,
-      "coste_horquilla_200e": 2.12,
-      "liquidez_dia": 440750101.8737793,
-      "volumen_relativo": 0.82,
-      "volatilidad_diaria_pct": 5.22,
-      "sesiones_hasta_stop": 5,
-      "distancia_max_52s_pct": -46.6,
-      "catalizador_resultados": null,
-      "consenso_real": {
-        "excluida": false,
-        "empujon": 3.2,
-        "pct_strong_buy": 14.3,
-        "pct_vender": 0.0,
-        "total_analistas": 14
-      },
-      "cotiza_en_euros": false,
-      "noticias": {
-        "sentimiento_total": 0,
-        "titulares": [
-          {
-            "titulo": "Accionistas principales de acciones de STMicroelectronics NV (SGMR.HA) - Yahoo",
-            "fuente": "Yahoo",
-            "sentimiento": 0
-          },
-          {
-            "titulo": "STMicroelectronics reforzará sus capacidades en fotónica de silicio con la adquisición de PICadvanced - MarketScreener España",
-            "fuente": "MarketScreener España",
-            "sentimiento": 0
-          },
-          {
-            "titulo": "STMicroelectronics adquirirá la empresa de fotónica PICadvanced de Portugal - Investing.com España",
-            "fuente": "Investing.com España",
-            "sentimiento": 0
-          }
-        ]
-      },
-      "rsi_14": 42.2,
-      "tendencia_tecnica": "bajista",
-      "sma50": 47.03,
-      "sma200": 51.61,
-      "tendencia_analistas": "mejorando",
-      "sector": "Technology",
-      "resumen_negocio": "STMicroelectronics N.V., together with its subsidiaries, designs, develops, manufactures, and sells semiconductor products in Europe, the Middle East, Africa, the Americas, and the Asia Pacific."
-    },
-    {
       "ticker": "TWLO",
       "descartado": false,
       "nombre_empresa": "Twilio Inc.",
@@ -8460,7 +8607,7 @@
         "sentimiento_total": 1,
         "titulares": [
           {
-            "titulo": "Goldman Sachs Initiates SOLARIA ENERGIA Y MEDIO AMBIENTE SA(SEYMF.US) With Buy Rating, Announces Target Price $30.15 - Moomoo",
+            "titulo": "Berenberg Bank Maintains SOLARIA ENERGIA Y MEDIO AMBIENTE SA(SEYMF.US) With Hold Rating, Raises Target Price to $28.45 - Moomoo",
             "fuente": "Moomoo",
             "sentimiento": 1
           },
@@ -8529,17 +8676,17 @@
         "sentimiento_total": 0,
         "titulares": [
           {
-            "titulo": "Precio de acciones, noticias, cotización e historial de UPM-Kymmene Oyj (RPL1.F) - Yahoo",
+            "titulo": "Datos y precios históricos de acciones de UPM-Kymmene Oyj (RPL1.SG) - Yahoo",
             "fuente": "Yahoo",
             "sentimiento": 0
           },
           {
-            "titulo": "Perfil y datos de empresa de UPM-Kymmene Oyj (RPL1.F) - Yahoo",
+            "titulo": "Cadena de opciones de UPM-Kymmene Oyj (RPL1.DU) - Yahoo",
             "fuente": "Yahoo",
             "sentimiento": 0
           },
           {
-            "titulo": "Medidas de valoración y estadísticas financieras de UPM-Kymmene Oyj (RPL1.SG) - Yahoo",
+            "titulo": "Precio de acciones, noticias, cotización e historial de UPM-Kymmene Oyj (RPL.HM) - Yahoo",
             "fuente": "Yahoo",
             "sentimiento": 0
           }
@@ -8559,7 +8706,7 @@
       "nombre_empresa": "Oracle Corporation",
       "isin": null,
       "precio_actual": 97.52,
-      "score": 11.8,
+      "score": 13.1,
       "consenso": "strong_buy",
       "precio_objetivo_medio": 236.184,
       "dispersion_pct": 263.6,
@@ -8595,7 +8742,7 @@
       },
       "cotiza_en_euros": false,
       "noticias": {
-        "sentimiento_total": -1,
+        "sentimiento_total": 0,
         "titulares": [
           {
             "titulo": "¿Por qué cae hoy la acción de Oracle Corporation? - Investing.com España",
@@ -8608,9 +8755,9 @@
             "sentimiento": 1
           },
           {
-            "titulo": "Oracle Stock Tanks, Larry Ellison Falls Out of Top 10 Richest in World With $10 Billion Loss Friday - Benzinga",
-            "fuente": "Benzinga",
-            "sentimiento": -1
+            "titulo": "Flujo de caja de Oracle Corporation (ORCL.WA) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
           }
         ]
       },
@@ -8628,7 +8775,7 @@
       "nombre_empresa": "Reddit, Inc.",
       "isin": null,
       "precio_actual": 97.39,
-      "score": 9.1,
+      "score": 13.0,
       "consenso": "buy",
       "precio_objetivo_medio": 146.73793,
       "dispersion_pct": 220.0,
@@ -8664,12 +8811,12 @@
       },
       "cotiza_en_euros": false,
       "noticias": {
-        "sentimiento_total": -1,
+        "sentimiento_total": 2,
         "titulares": [
           {
-            "titulo": "¿Por qué caen las acciones de Reddit hoy? - Investing.com España",
-            "fuente": "Investing.com España",
-            "sentimiento": -1
+            "titulo": "Acciones de Reddit se disparan más de 10% tras anuncio de su inclusión en el S&P 500 - Bloomberg Línea",
+            "fuente": "Bloomberg Línea",
+            "sentimiento": 2
           },
           {
             "titulo": "Hoja de balance de Reddit, Inc. (6VO0.F) - Yahoo",
@@ -8741,8 +8888,8 @@
             "sentimiento": 2
           },
           {
-            "titulo": "'La Cartera' compra Grifols y eleva los 'stops' en Amadeus y Puig - El Economista",
-            "fuente": "El Economista",
+            "titulo": "BlackRock supera el 5 % de Grifols con solo un 2,2 % en acciones - Benzinga España",
+            "fuente": "Benzinga España",
             "sentimiento": 1
           },
           {
@@ -8766,7 +8913,7 @@
       "nombre_empresa": "Liontown Limited",
       "isin": null,
       "precio_actual": 0.57,
-      "score": 4.4,
+      "score": 6.9,
       "consenso": "buy",
       "precio_objetivo_medio": 0.91423,
       "dispersion_pct": 130.8,
@@ -8785,8 +8932,8 @@
       "margen_operativo_pct": 7.5,
       "per": 19.0,
       "puntos_fundamentales": 2.57,
-      "horquilla_pct": 0.88,
-      "coste_horquilla_200e": 1.76,
+      "horquilla_pct": null,
+      "coste_horquilla_200e": null,
       "liquidez_dia": 20411349.01745501,
       "volumen_relativo": 1.0,
       "volatilidad_diaria_pct": 4.81,
@@ -8879,8 +9026,8 @@
             "sentimiento": -2
           },
           {
-            "titulo": "JD Sports Cuts Outlook as Shoppers Curb Spending on Sneakers - Bloomberg",
-            "fuente": "Bloomberg",
+            "titulo": "JD Sports Cuts Outlook as Shoppers Curb Spending on Sneakers - Bloomberg.com",
+            "fuente": "Bloomberg.com",
             "sentimiento": -2
           },
           {
@@ -8953,8 +9100,8 @@
             "sentimiento": -2
           },
           {
-            "titulo": "Outokumpu Oyj : Mines look to technology to drive growth and exports for Finland - www.marketscreener.com",
-            "fuente": "www.marketscreener.com",
+            "titulo": "Outokumpu Oyj : Mines look to technology to drive growth and exports for Finland - marketscreener.com",
+            "fuente": "marketscreener.com",
             "sentimiento": 1
           }
         ]
@@ -8969,11 +9116,6 @@
     }
   ],
   "descartados": [
-    {
-      "ticker": "AAI.AX",
-      "descartado": true,
-      "motivo": "Horquilla del 3.51% entre compra y venta - sobre 200 EUR son 7.02 EUR de coste oculto, mas que las dos comisiones juntas"
-    },
     {
       "ticker": "ACX.MC",
       "descartado": true,
@@ -9163,11 +9305,6 @@
       "ticker": "RKLB",
       "descartado": true,
       "motivo": "Margen operativo negativo (-27.6%): el negocio pierde dinero. Si ha subido, es un rebote sin nada debajo"
-    },
-    {
-      "ticker": "SFR.AX",
-      "descartado": true,
-      "motivo": "Horquilla del 2.64% entre compra y venta - sobre 200 EUR son 5.28 EUR de coste oculto, mas que las dos comisiones juntas"
     },
     {
       "ticker": "SHOP",
