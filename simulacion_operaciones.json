@@ -56240,7 +56240,7 @@
     "id": "CCL-2026-11-20",
     "ticker": "CCL",
     "nombre": "Carnival Corporation Ltd.",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-11-20",
     "precio_entrada": 27.57,
     "acciones": 3.627131,
@@ -56329,6 +56329,78 @@
         ]
       },
       "resumen_negocio": "Carnival Corporation Ltd., a cruise company, provides leisure travel services. The company operates through four segments: North America Cruise Operations, Europe Cruise Operations, Cruise Support, and Tour and Other."
+    },
+    "precio_salida": 28.3971,
+    "fecha_salida": "2026-12-07",
+    "sesiones": 10,
+    "motivo_salida": "stop subido",
+    "rentabilidad_bruta_pct": 3.0,
+    "rentabilidad_neta_pct": 1.0,
+    "resultado_neto_eur": 1.0,
+    "indice_pct": 4.38,
+    "vs_indice_pct": -3.38,
+    "rentabilidad_7d_pct": 5.91,
+    "exito": false,
+    "llego_al_objetivo": true,
+    "sesiones_hasta_equilibrio": 6,
+    "precio_equilibrio": 28.1214,
+    "estado_resultado": "flojo",
+    "explicacion": "Acabo en positivo (1.00 EUR) pero sin llegar a los 5 EUR limpios. La escalera protegio la ganancia, aunque fuera pequena.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 10,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 10,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 10,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x4": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 10,
+        "motivo": "stop subido"
+      },
+      "actual (8% / +5% / 5%)": {
+        "neto_eur": 0.96,
+        "neto_pct": 0.96,
+        "sesiones": 10,
+        "motivo": "trailing"
+      },
+      "trailing pegado (3%)": {
+        "neto_eur": 3.13,
+        "neto_pct": 3.13,
+        "sesiones": 7,
+        "motivo": "trailing"
+      },
+      "arranca antes (+3%)": {
+        "neto_eur": 0.96,
+        "neto_pct": 0.96,
+        "sesiones": 10,
+        "motivo": "trailing"
+      },
+      "arranca despues (+8%)": {
+        "neto_eur": 0.96,
+        "neto_pct": 0.96,
+        "sesiones": 10,
+        "motivo": "trailing"
+      },
+      "stop corto (5%)": {
+        "neto_eur": 0.96,
+        "neto_pct": 0.96,
+        "sesiones": 10,
+        "motivo": "trailing"
+      }
     }
   },
   {
@@ -62114,7 +62186,7 @@
     "id": "ZIP.AX-2026-12-07",
     "ticker": "ZIP.AX",
     "nombre": "Zip Co Limited",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-12-07",
     "precio_entrada": 10.04,
     "acciones": 9.960159,
@@ -62187,6 +62259,36 @@
         "titulares_adicionales": []
       },
       "resumen_negocio": "Zip Co Limited engages in the provision of digital retail finance, personal finance, and payments solutions in Australia and the United States. The company offers retail line of credit products and personal loans; retail installment products; and Buy Now Pay Later installment products to consumers."
+    },
+    "precio_salida": 9.4296,
+    "fecha_salida": "2026-12-07",
+    "sesiones": 1,
+    "motivo_salida": "stop inicial",
+    "rentabilidad_bruta_pct": -6.08,
+    "rentabilidad_neta_pct": -8.08,
+    "resultado_neto_eur": -8.08,
+    "indice_pct": null,
+    "vs_indice_pct": null,
+    "rentabilidad_7d_pct": null,
+    "exito": false,
+    "llego_al_objetivo": false,
+    "sesiones_hasta_equilibrio": null,
+    "precio_equilibrio": 10.2408,
+    "estado_resultado": "nefasta",
+    "explicacion": "El stop salto en solo 1 sesion y con perdida (-8.08 EUR). La entrada estaba mal desde el principio: aqui falla la recomendacion, no el mercado.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": -8.08,
+        "neto_pct": -8.08,
+        "sesiones": 1,
+        "motivo": "stop inicial"
+      },
+      "stop corto (5%)": {
+        "neto_eur": -7.0,
+        "neto_pct": -7.0,
+        "sesiones": 1,
+        "motivo": "stop-loss"
+      }
     }
   },
   {
@@ -62260,6 +62362,427 @@
       },
       "profundizacion": null,
       "resumen_negocio": "Veolia Environnement SA designs and provides water, waste, and energy management solutions. It operates through France and Hazardous Waste Europe; Europe; Americas, Asia Pacific, Africa Middle-East; Water Technologies; and Other segments."
+    }
+  },
+  {
+    "id": "SCYR.MC-2026-12-07",
+    "ticker": "SCYR.MC",
+    "nombre": "Sacyr, S.A.",
+    "estado": "abierta",
+    "fecha_entrada": "2026-12-07",
+    "precio_entrada": 4.348,
+    "acciones": 22.99908,
+    "invertido": 100.0,
+    "posicion_ranking": 8,
+    "tramo": "1-10",
+    "score": 53.5,
+    "potencial_pct": 23.0,
+    "tarjeta": {
+      "ticker": "SCYR.MC",
+      "nombre_empresa": "Sacyr, S.A.",
+      "isin": null,
+      "sector": "Industrials",
+      "score": 53.5,
+      "version_scoring": 33,
+      "precio_actual": 4.348,
+      "consenso": "strong_buy",
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 9.1,
+        "pct_strong_buy": 10.0,
+        "pct_vender": 0.0,
+        "total_analistas": 10
+      },
+      "precio_objetivo_medio": 5.349,
+      "dispersion_pct": 19.8,
+      "momentum_30d_pct": 7.5,
+      "momentum_5d_pct": 3.2,
+      "fuerza_relativa_pct": 7.2,
+      "regimen_mercado": "neutro",
+      "indice_referencia": "^STOXX50E",
+      "rsi_14": 54.6,
+      "tendencia_tecnica": "mixta",
+      "sma50": 4.09,
+      "sma200": 4.36,
+      "tendencia_analistas": "estable",
+      "catalizador_resultados": null,
+      "cotiza_en_euros": true,
+      "liquidez_dia": 10135064.528848171,
+      "volumen_relativo": 1.37,
+      "volatilidad_diaria_pct": 1.55,
+      "sesiones_hasta_stop": 65,
+      "distancia_max_52s_pct": -11.7,
+      "metodo_datos": "periodo_220d",
+      "noticias": {
+        "sentimiento_total": 1,
+        "titulares": [
+          {
+            "titulo": "Sacyr v. Panama and the Limits of Recasting Contract Claims as Treaty Claims - Wolters Kluwer",
+            "fuente": "Wolters Kluwer",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "Gráfico de acciones interactivo de Sacyr SA(VHM.HA) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "Últimas notas de prensa y noticias corporativas de Sacyr SA (VHM.HA) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "profundizacion": {
+        "sentimiento_adicional": 0,
+        "puntos_roe_sostenido": 1.64,
+        "verificado": true,
+        "ajuste": 0,
+        "titulares_adicionales": [
+          {
+            "titulo": "Consultorio de análisis técnico : Inditex, Unicaja, Grifols, Credo Technology, Sacyr, Amper, Nvidia... - MarketScreener España",
+            "fuente": "MarketScreener España",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "¿Qué hay detrás del último repunte de las acciones de Sacyr? - Traders Union",
+            "fuente": "Traders Union",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "Acciones de Sacyr: Análisis fundamental y recomendaciones - Bankinter",
+            "fuente": "Bankinter",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "resumen_negocio": "Sacyr, S.A. engages in the development and operation of infrastructure concessions worldwide. It is involved in the infrastructure development, such as transportation, sanitation, water, and waste treatment; development of large-scale civil engineering, industrial transport infrastructure, and building projects; water treatment, purification, desalination, purification, and reuse, as well as operation and..."
+    }
+  },
+  {
+    "id": "ASRNL.AS-2026-12-07",
+    "ticker": "ASRNL.AS",
+    "nombre": "ASR Nederland N.V.",
+    "estado": "abierta",
+    "fecha_entrada": "2026-12-07",
+    "precio_entrada": 82.32,
+    "acciones": 1.214772,
+    "invertido": 100.0,
+    "posicion_ranking": 22,
+    "tramo": "21-30",
+    "score": 46.1,
+    "potencial_pct": 0.7,
+    "tarjeta": {
+      "ticker": "ASRNL.AS",
+      "nombre_empresa": "ASR Nederland N.V.",
+      "isin": null,
+      "sector": "Financial Services",
+      "score": 46.1,
+      "version_scoring": 33,
+      "precio_actual": 82.32,
+      "consenso": "buy",
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 7.7,
+        "pct_strong_buy": 33.3,
+        "pct_vender": 0.0,
+        "total_analistas": 15
+      },
+      "precio_objetivo_medio": 82.87571,
+      "dispersion_pct": 90.5,
+      "momentum_30d_pct": 6.5,
+      "momentum_5d_pct": 4.3,
+      "fuerza_relativa_pct": 6.2,
+      "regimen_mercado": "neutro",
+      "indice_referencia": "^STOXX50E",
+      "rsi_14": 60.6,
+      "tendencia_tecnica": "alcista",
+      "sma50": 76.25,
+      "sma200": 67.47,
+      "tendencia_analistas": "mejorando",
+      "catalizador_resultados": null,
+      "cotiza_en_euros": true,
+      "liquidez_dia": 37027640.877571106,
+      "volumen_relativo": 1.2,
+      "volatilidad_diaria_pct": 1.45,
+      "sesiones_hasta_stop": 74,
+      "distancia_max_52s_pct": -1.2,
+      "metodo_datos": "periodo_220d",
+      "noticias": {
+        "sentimiento_total": 1,
+        "titulares": [
+          {
+            "titulo": "ASR Nederland N.V. : Berenberg Research mantiene una recomendación de compra. - MarketScreener España",
+            "fuente": "MarketScreener España",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "Gráfico de rentabilidades estacionales de ASR Nederland N.V. (ASRNL.AS) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "Perfil y datos de empresa de ASR Nederland NV (A16.HA) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "profundizacion": {
+        "sentimiento_adicional": 1,
+        "puntos_roe_sostenido": 0.0,
+        "verificado": true,
+        "ajuste": 0,
+        "titulares_adicionales": [
+          {
+            "titulo": "ASR Nederland N.V. : Berenberg Research mantiene una recomendación de compra. - MarketScreener España",
+            "fuente": "MarketScreener España",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "Calificaciones, estimaciones y previsiones de analistas de ASR Nederland NV (A16.HA) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "Calificaciones de analistas financieros, estimaciones y pronósticos de ASR Nederland NV (A16.HA) - Yahoo Finanzas",
+            "fuente": "Yahoo Finanzas",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "resumen_negocio": "ASR Nederland N.V. provides insurance, pensions, and mortgages products and services for consumers, businesses, and employers in the Netherlands. The company operates through five segments: Non-Life, Life, Asset Management, Distribution and Services, and Holding and Other."
+    }
+  },
+  {
+    "id": "ITX.MC-2026-12-07",
+    "ticker": "ITX.MC",
+    "nombre": "Industria de Diseño Textil, S.A.",
+    "estado": "abierta",
+    "fecha_entrada": "2026-12-07",
+    "precio_entrada": 59.8,
+    "acciones": 1.672241,
+    "invertido": 100.0,
+    "posicion_ranking": 25,
+    "tramo": "21-30",
+    "score": 44.8,
+    "potencial_pct": 6.0,
+    "tarjeta": {
+      "ticker": "ITX.MC",
+      "nombre_empresa": "Industria de Diseño Textil, S.A.",
+      "isin": null,
+      "sector": "Consumer Cyclical",
+      "score": 44.8,
+      "version_scoring": 33,
+      "precio_actual": 59.8,
+      "consenso": "buy",
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 3.8,
+        "pct_strong_buy": 29.2,
+        "pct_vender": 4.2,
+        "total_analistas": 24
+      },
+      "precio_objetivo_medio": 63.37083,
+      "dispersion_pct": 68.7,
+      "momentum_30d_pct": 1.3,
+      "momentum_5d_pct": 3.4,
+      "fuerza_relativa_pct": 1.0,
+      "regimen_mercado": "neutro",
+      "indice_referencia": "^STOXX50E",
+      "rsi_14": 51.5,
+      "tendencia_tecnica": "alcista",
+      "sma50": 56.65,
+      "sma200": 53.88,
+      "tendencia_analistas": "estable",
+      "catalizador_resultados": null,
+      "cotiza_en_euros": true,
+      "liquidez_dia": 81918262.57781029,
+      "volumen_relativo": 1.09,
+      "volatilidad_diaria_pct": 1.13,
+      "sesiones_hasta_stop": 122,
+      "distancia_max_52s_pct": -0.8,
+      "metodo_datos": "periodo_220d",
+      "noticias": {
+        "sentimiento_total": 4,
+        "titulares": [
+          {
+            "titulo": "Inditex: Strong Top-Line Growth Seems To Be Reflected In Its Valuation (OTCMKTS:IDEXY) - Seeking Alpha",
+            "fuente": "Seeking Alpha",
+            "sentimiento": 2
+          },
+          {
+            "titulo": "HECHOS RELEVANTES.-INDUSTRIA DE DISEÑO TEXTIL, S.A. La sociedad remite presentación sobre los resultados[...] - Bolsamania",
+            "fuente": "Bolsamania",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "HECHOS RELEVANTES.-INDUSTRIA DE DISEÑO TEXTIL, S.A. La Sociedad remite convocatoria de la presentación de resultados[...] - Bolsamania",
+            "fuente": "Bolsamania",
+            "sentimiento": 1
+          }
+        ]
+      },
+      "profundizacion": null,
+      "resumen_negocio": "Industria de Diseño Textil, S.A., together with its subsidiaries, engages in the retail and online distribution of clothing, footwear, accessories, and household products in Spain, rest of Europe, the Americas, Asia, and internationally."
+    }
+  },
+  {
+    "id": "ANET-2026-12-07",
+    "ticker": "ANET",
+    "nombre": "Arista Networks, Inc.",
+    "estado": "abierta",
+    "fecha_entrada": "2026-12-07",
+    "precio_entrada": 191.265,
+    "acciones": 0.522835,
+    "invertido": 100.0,
+    "posicion_ranking": 27,
+    "tramo": "21-30",
+    "score": 44.7,
+    "potencial_pct": 30.0,
+    "tarjeta": {
+      "ticker": "ANET",
+      "nombre_empresa": "Arista Networks, Inc.",
+      "isin": null,
+      "sector": "Technology",
+      "score": 44.7,
+      "version_scoring": 33,
+      "precio_actual": 191.265,
+      "consenso": "strong_buy",
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 11.3,
+        "pct_strong_buy": 30.0,
+        "pct_vender": 0.0,
+        "total_analistas": 30
+      },
+      "precio_objetivo_medio": 248.61214,
+      "dispersion_pct": 51.2,
+      "momentum_30d_pct": 20.2,
+      "momentum_5d_pct": 5.0,
+      "fuerza_relativa_pct": 22.0,
+      "regimen_mercado": "adverso",
+      "indice_referencia": "^GSPC",
+      "rsi_14": 52.0,
+      "tendencia_tecnica": "alcista",
+      "sma50": 188.96,
+      "sma200": 170.87,
+      "tendencia_analistas": "estable",
+      "catalizador_resultados": null,
+      "cotiza_en_euros": false,
+      "liquidez_dia": 1571639219.2970276,
+      "volumen_relativo": 0.88,
+      "volatilidad_diaria_pct": 5.38,
+      "sesiones_hasta_stop": 5,
+      "distancia_max_52s_pct": -11.8,
+      "metodo_datos": "periodo_220d",
+      "noticias": {
+        "sentimiento_total": 3,
+        "titulares": [
+          {
+            "titulo": "(ANET) Arista Networks prevé un beneficio por acción ajustado de entre 1,26 y 1,30 USD para el cuarto trimestre, frente a los 1,15 USD estimados por FactSet - MarketScreener España",
+            "fuente": "MarketScreener España",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "Arista Networks: The Growth Story Keeps Getting Better, And Valuation Is Still Reasonable - Seeking Alpha",
+            "fuente": "Seeking Alpha",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "Arista Expands Portfolio to Broaden Its AI Footprint: Worth a Buy? - Nasdaq",
+            "fuente": "Nasdaq",
+            "sentimiento": 1
+          }
+        ]
+      },
+      "profundizacion": null,
+      "resumen_negocio": "Arista Networks, Inc. engages in the development, marketing, and sale of data-driven, client to cloud networking solutions for AI, data center, campus, and routing environments in the Americas, Europe, the Middle East, Africa, and the Asia-Pacific."
+    }
+  },
+  {
+    "id": "IAG.MC-2026-12-07",
+    "ticker": "IAG.MC",
+    "nombre": "International Consolidated Airlines Group S.A.",
+    "estado": "abierta",
+    "fecha_entrada": "2026-12-07",
+    "precio_entrada": 5.436,
+    "acciones": 18.395879,
+    "invertido": 100.0,
+    "posicion_ranking": 30,
+    "tramo": "21-30",
+    "score": 44.2,
+    "potencial_pct": 16.2,
+    "tarjeta": {
+      "ticker": "IAG.MC",
+      "nombre_empresa": "International Consolidated Airlines Group S.A.",
+      "isin": null,
+      "sector": "Industrials",
+      "score": 44.2,
+      "version_scoring": 33,
+      "precio_actual": 5.436,
+      "consenso": "buy",
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 8.6,
+        "pct_strong_buy": 45.5,
+        "pct_vender": 0.0,
+        "total_analistas": 11
+      },
+      "precio_objetivo_medio": 6.31818,
+      "dispersion_pct": 45.3,
+      "momentum_30d_pct": 5.7,
+      "momentum_5d_pct": 3.1,
+      "fuerza_relativa_pct": 5.4,
+      "regimen_mercado": "neutro",
+      "indice_referencia": "^STOXX50E",
+      "rsi_14": 58.0,
+      "tendencia_tecnica": "alcista",
+      "sma50": 5.1,
+      "sma200": 4.84,
+      "tendencia_analistas": "estable",
+      "catalizador_resultados": null,
+      "cotiza_en_euros": true,
+      "liquidez_dia": 20885662.779408455,
+      "volumen_relativo": 0.81,
+      "volatilidad_diaria_pct": 1.48,
+      "sesiones_hasta_stop": 71,
+      "distancia_max_52s_pct": -3.1,
+      "metodo_datos": "periodo_220d",
+      "noticias": {
+        "sentimiento_total": 1,
+        "titulares": [
+          {
+            "titulo": "International Consolidated Airlines: Stronger Pricing And Lower Debt Support Our Buy Rating - Seeking Alpha",
+            "fuente": "Seeking Alpha",
+            "sentimiento": 2
+          },
+          {
+            "titulo": "International Consolidated Airlines Group, S.A. : UBS mantiene una recomendación de venta - MarketScreener España",
+            "fuente": "MarketScreener España",
+            "sentimiento": -1
+          },
+          {
+            "titulo": "HECHOS RELEVANTES.-INTERNATIONAL CONSOLIDATED AIRLINES GROUP, S.A. La Sociedad remite información sobre las operaciones[...] - Bolsamania",
+            "fuente": "Bolsamania",
+            "sentimiento": 1
+          }
+        ]
+      },
+      "profundizacion": {
+        "sentimiento_adicional": -1,
+        "puntos_roe_sostenido": 3.0,
+        "verificado": false,
+        "ajuste": -4,
+        "titulares_adicionales": [
+          {
+            "titulo": "International Consolidated Airlines Group, S.A. : UBS mantiene una recomendación de venta - MarketScreener España",
+            "fuente": "MarketScreener España",
+            "sentimiento": -1
+          }
+        ]
+      },
+      "resumen_negocio": "International Consolidated Airlines Group S.A., together with its subsidiaries, engages in the provision of passenger and cargo transportation services in the North Atlantic, Latin America, the Caribbean, Europe, Africa, the Middle East, South Asia, the Asia Pacific, and internationally."
     }
   }
 ]
