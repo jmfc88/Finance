@@ -47943,7 +47943,7 @@
     "id": "HEIA.AS-2026-11-09",
     "ticker": "HEIA.AS",
     "nombre": "Heineken N.V.",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-11-09",
     "precio_entrada": 83.58,
     "acciones": 1.196458,
@@ -48032,13 +48032,97 @@
         ]
       },
       "resumen_negocio": "Heineken N.V. brews and sells beer and cider in Europe, the Americas, Africa, the Middle East, and the Asia Pacific. The company also provides soft drinks. It sells its products under the Heineken, Heineken 0.0, Heineken Silver, Amstel, Moretti, Tiger, Desperados, Edelweiss, Lagunitas, Orchard Thieves, Windhoek, Dos Equis, Red Stripe, Kingfisher, Bintang, Gosser, Affligem, Mort Subite, Strongbow, Stassen, Bulmers..."
+    },
+    "precio_salida": 88.3,
+    "fecha_salida": "2026-12-07",
+    "sesiones": 20,
+    "motivo_salida": "plazo maximo",
+    "rentabilidad_bruta_pct": 5.65,
+    "rentabilidad_neta_pct": 3.65,
+    "resultado_neto_eur": 3.65,
+    "indice_pct": -1.33,
+    "vs_indice_pct": 4.98,
+    "rentabilidad_7d_pct": 0.69,
+    "exito": false,
+    "llego_al_objetivo": false,
+    "sesiones_hasta_equilibrio": null,
+    "precio_equilibrio": 85.2516,
+    "estado_resultado": "flojo",
+    "explicacion": "Acabo en positivo (3.65 EUR) pero sin llegar a los 5 EUR limpios. La escalera protegio la ganancia, aunque fuera pequena.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": 3.65,
+        "neto_pct": 3.65,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": -4.04,
+        "neto_pct": -4.04,
+        "sesiones": 10,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": -4.04,
+        "neto_pct": -4.04,
+        "sesiones": 10,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x4": {
+        "neto_eur": 3.65,
+        "neto_pct": 3.65,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "actual (8% / +5% / 5%)": {
+        "neto_eur": 3.65,
+        "neto_pct": 3.65,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "trailing suelto (7%)": {
+        "neto_eur": 3.65,
+        "neto_pct": 3.65,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "trailing pegado (3%)": {
+        "neto_eur": 3.65,
+        "neto_pct": 3.65,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "arranca antes (+3%)": {
+        "neto_eur": 3.65,
+        "neto_pct": 3.65,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "arranca despues (+8%)": {
+        "neto_eur": 3.65,
+        "neto_pct": 3.65,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "stop corto (5%)": {
+        "neto_eur": 3.65,
+        "neto_pct": 3.65,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "sin trailing, solo stop": {
+        "neto_eur": 3.65,
+        "neto_pct": 3.65,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      }
     }
   },
   {
     "id": "ENEL.MI-2026-11-09",
     "ticker": "ENEL.MI",
     "nombre": "Enel SpA",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-11-09",
     "precio_entrada": 9.693,
     "acciones": 10.316723,
@@ -48105,6 +48189,90 @@
       },
       "profundizacion": null,
       "resumen_negocio": "Enel SpA operates as an integrated operator in the electricity and gas industries worldwide. The company operates through the Thermal Generation and Trading, Enel Green Power, Enel Grids, and End-User Markets segments."
+    },
+    "precio_salida": 9.917,
+    "fecha_salida": "2026-12-07",
+    "sesiones": 20,
+    "motivo_salida": "plazo maximo",
+    "rentabilidad_bruta_pct": 2.31,
+    "rentabilidad_neta_pct": 0.31,
+    "resultado_neto_eur": 0.31,
+    "indice_pct": -1.33,
+    "vs_indice_pct": 1.64,
+    "rentabilidad_7d_pct": -1.36,
+    "exito": false,
+    "llego_al_objetivo": false,
+    "sesiones_hasta_equilibrio": null,
+    "precio_equilibrio": 9.8869,
+    "estado_resultado": "flojo",
+    "explicacion": "Acabo en positivo (0.31 EUR) pero sin llegar a los 5 EUR limpios. La escalera protegio la ganancia, aunque fuera pequena.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": 0.31,
+        "neto_pct": 0.31,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": -4.04,
+        "neto_pct": -4.04,
+        "sesiones": 8,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": -4.04,
+        "neto_pct": -4.04,
+        "sesiones": 8,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x4": {
+        "neto_eur": -5.05,
+        "neto_pct": -5.05,
+        "sesiones": 9,
+        "motivo": "stop inicial"
+      },
+      "actual (8% / +5% / 5%)": {
+        "neto_eur": 0.31,
+        "neto_pct": 0.31,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "trailing suelto (7%)": {
+        "neto_eur": 0.31,
+        "neto_pct": 0.31,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "trailing pegado (3%)": {
+        "neto_eur": 0.31,
+        "neto_pct": 0.31,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "arranca antes (+3%)": {
+        "neto_eur": 0.31,
+        "neto_pct": 0.31,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "arranca despues (+8%)": {
+        "neto_eur": 0.31,
+        "neto_pct": 0.31,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "stop corto (5%)": {
+        "neto_eur": 0.31,
+        "neto_pct": 0.31,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "sin trailing, solo stop": {
+        "neto_eur": 0.31,
+        "neto_pct": 0.31,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      }
     }
   },
   {
@@ -48725,7 +48893,7 @@
     "id": "ITX.MC-2026-11-09",
     "ticker": "ITX.MC",
     "nombre": "Industria de Diseño Textil, S.A.",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-11-09",
     "precio_entrada": 59.3,
     "acciones": 1.686341,
@@ -48792,6 +48960,90 @@
       },
       "profundizacion": null,
       "resumen_negocio": "Industria de Diseño Textil, S.A., together with its subsidiaries, engages in the retail and online distribution of clothing, footwear, accessories, and household products in Spain, rest of Europe, the Americas, Asia, and internationally."
+    },
+    "precio_salida": 59.6,
+    "fecha_salida": "2026-12-07",
+    "sesiones": 20,
+    "motivo_salida": "plazo maximo",
+    "rentabilidad_bruta_pct": 0.51,
+    "rentabilidad_neta_pct": -1.49,
+    "resultado_neto_eur": -1.49,
+    "indice_pct": -1.33,
+    "vs_indice_pct": -0.16,
+    "rentabilidad_7d_pct": 0.1,
+    "exito": false,
+    "llego_al_objetivo": false,
+    "sesiones_hasta_equilibrio": null,
+    "precio_equilibrio": 60.486,
+    "estado_resultado": "plano",
+    "explicacion": "Veinte dias sin moverse. Con las comisiones esto es perder, y ademas tuvo bloqueada una posicion todo ese tiempo.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": -1.49,
+        "neto_pct": -1.49,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": -4.14,
+        "neto_pct": -4.14,
+        "sesiones": 9,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": -4.97,
+        "neto_pct": -4.97,
+        "sesiones": 9,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x4": {
+        "neto_eur": -1.49,
+        "neto_pct": -1.49,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "actual (8% / +5% / 5%)": {
+        "neto_eur": -1.49,
+        "neto_pct": -1.49,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "trailing suelto (7%)": {
+        "neto_eur": -1.49,
+        "neto_pct": -1.49,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "trailing pegado (3%)": {
+        "neto_eur": -1.49,
+        "neto_pct": -1.49,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "arranca antes (+3%)": {
+        "neto_eur": -1.49,
+        "neto_pct": -1.49,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "arranca despues (+8%)": {
+        "neto_eur": -1.49,
+        "neto_pct": -1.49,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "stop corto (5%)": {
+        "neto_eur": -1.49,
+        "neto_pct": -1.49,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "sin trailing, solo stop": {
+        "neto_eur": -1.49,
+        "neto_pct": -1.49,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      }
     }
   },
   {
@@ -49080,7 +49332,7 @@
     "id": "ASRNL.AS-2026-11-09",
     "ticker": "ASRNL.AS",
     "nombre": "ASR Nederland N.V.",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-11-09",
     "precio_entrada": 78.14,
     "acciones": 1.279754,
@@ -49159,6 +49411,90 @@
         ]
       },
       "resumen_negocio": "ASR Nederland N.V. provides insurance, pensions, and mortgages products and services for consumers, businesses, and employers in the Netherlands. The company operates through five segments: Non-Life, Life, Asset Management, Distribution and Services, and Holding and Other."
+    },
+    "precio_salida": 82.18,
+    "fecha_salida": "2026-12-07",
+    "sesiones": 20,
+    "motivo_salida": "plazo maximo",
+    "rentabilidad_bruta_pct": 5.17,
+    "rentabilidad_neta_pct": 3.17,
+    "resultado_neto_eur": 3.17,
+    "indice_pct": -1.33,
+    "vs_indice_pct": 4.5,
+    "rentabilidad_7d_pct": -0.1,
+    "exito": false,
+    "llego_al_objetivo": true,
+    "sesiones_hasta_equilibrio": 16,
+    "precio_equilibrio": 79.7028,
+    "estado_resultado": "flojo",
+    "explicacion": "Acabo en positivo (3.17 EUR) pero sin llegar a los 5 EUR limpios. La escalera protegio la ganancia, aunque fuera pequena.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": 3.17,
+        "neto_pct": 3.17,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": -4.04,
+        "neto_pct": -4.04,
+        "sesiones": 9,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": -4.04,
+        "neto_pct": -4.04,
+        "sesiones": 9,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x4": {
+        "neto_eur": 3.17,
+        "neto_pct": 3.17,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "actual (8% / +5% / 5%)": {
+        "neto_eur": 3.17,
+        "neto_pct": 3.17,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "trailing suelto (7%)": {
+        "neto_eur": 3.17,
+        "neto_pct": 3.17,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "trailing pegado (3%)": {
+        "neto_eur": 1.41,
+        "neto_pct": 1.41,
+        "sesiones": 18,
+        "motivo": "trailing"
+      },
+      "arranca antes (+3%)": {
+        "neto_eur": 3.17,
+        "neto_pct": 3.17,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "arranca despues (+8%)": {
+        "neto_eur": 3.17,
+        "neto_pct": 3.17,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "stop corto (5%)": {
+        "neto_eur": 3.17,
+        "neto_pct": 3.17,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "sin trailing, solo stop": {
+        "neto_eur": 3.17,
+        "neto_pct": 3.17,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      }
     }
   },
   {
@@ -50526,7 +50862,7 @@
     "id": "SCYR.MC-2026-11-11",
     "ticker": "SCYR.MC",
     "nombre": "Sacyr, S.A.",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-11-11",
     "precio_entrada": 4.23,
     "acciones": 23.640662,
@@ -50615,6 +50951,54 @@
         ]
       },
       "resumen_negocio": "Sacyr, S.A. engages in the development and operation of infrastructure concessions worldwide. It is involved in the infrastructure development, such as transportation, sanitation, water, and waste treatment; development of large-scale civil engineering, industrial transport infrastructure, and building projects; water treatment, purification, desalination, purification, and reuse, as well as operation and..."
+    },
+    "precio_salida": 4.3569,
+    "fecha_salida": "2026-12-07",
+    "sesiones": 18,
+    "motivo_salida": "stop subido",
+    "rentabilidad_bruta_pct": 3.0,
+    "rentabilidad_neta_pct": 1.0,
+    "resultado_neto_eur": 1.0,
+    "indice_pct": -2.92,
+    "vs_indice_pct": 3.92,
+    "rentabilidad_7d_pct": -4.11,
+    "exito": false,
+    "llego_al_objetivo": false,
+    "sesiones_hasta_equilibrio": null,
+    "precio_equilibrio": 4.3146,
+    "estado_resultado": "flojo",
+    "explicacion": "Acabo en positivo (1.00 EUR) pero sin llegar a los 5 EUR limpios. La escalera protegio la ganancia, aunque fuera pequena.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 18,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": -4.04,
+        "neto_pct": -4.04,
+        "sesiones": 7,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": -4.7,
+        "neto_pct": -4.7,
+        "sesiones": 7,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x4": {
+        "neto_eur": -6.26,
+        "neto_pct": -6.26,
+        "sesiones": 9,
+        "motivo": "stop inicial"
+      },
+      "stop corto (5%)": {
+        "neto_eur": -7.0,
+        "neto_pct": -7.0,
+        "sesiones": 10,
+        "motivo": "stop-loss"
+      }
     }
   },
   {
@@ -57698,7 +58082,7 @@
     "id": "IAG.MC-2026-11-25",
     "ticker": "IAG.MC",
     "nombre": "International Consolidated Airlines Group S.A.",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-11-25",
     "precio_entrada": 5.236,
     "acciones": 19.098549,
@@ -57787,6 +58171,48 @@
         ]
       },
       "resumen_negocio": "International Consolidated Airlines Group S.A., together with its subsidiaries, engages in the provision of passenger and cargo transportation services in the North Atlantic, Latin America, the Caribbean, Europe, Africa, the Middle East, South Asia, the Asia Pacific, and internationally."
+    },
+    "precio_salida": 5.3931,
+    "fecha_salida": "2026-12-07",
+    "sesiones": 8,
+    "motivo_salida": "stop subido",
+    "rentabilidad_bruta_pct": 3.0,
+    "rentabilidad_neta_pct": 1.0,
+    "resultado_neto_eur": 1.0,
+    "indice_pct": 5.29,
+    "vs_indice_pct": -4.29,
+    "rentabilidad_7d_pct": 3.44,
+    "exito": false,
+    "llego_al_objetivo": false,
+    "sesiones_hasta_equilibrio": null,
+    "precio_equilibrio": 5.3407,
+    "estado_resultado": "flojo",
+    "explicacion": "Acabo en positivo (1.00 EUR) pero sin llegar a los 5 EUR limpios. La escalera protegio la ganancia, aunque fuera pequena.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 8,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 8,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 8,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x4": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 8,
+        "motivo": "stop subido"
+      }
     }
   },
   {
@@ -61587,6 +62013,253 @@
       },
       "profundizacion": null,
       "resumen_negocio": "Bouygues SA, together with its subsidiaries, operates in the construction, energies and services, telecom, and media sectors in France and internationally. It operates through Colas, Bouygues Construction, Bouygues Immobilier, Equans, Bouygues Telecom, TF1, and Other segments."
+    }
+  },
+  {
+    "id": "EXO.AS-2026-12-07",
+    "ticker": "EXO.AS",
+    "nombre": "Exor N.V.",
+    "estado": "abierta",
+    "fecha_entrada": "2026-12-07",
+    "precio_entrada": 75.25,
+    "acciones": 1.328904,
+    "invertido": 100.0,
+    "posicion_ranking": 7,
+    "tramo": "1-10",
+    "score": 51.4,
+    "potencial_pct": 37.3,
+    "tarjeta": {
+      "ticker": "EXO.AS",
+      "nombre_empresa": "Exor N.V.",
+      "isin": "CH1159308571",
+      "sector": "Financial Services",
+      "score": 51.4,
+      "version_scoring": 33,
+      "precio_actual": 75.25,
+      "consenso": "strong_buy",
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 4.5,
+        "pct_strong_buy": 14.3,
+        "pct_vender": 0.0,
+        "total_analistas": 7
+      },
+      "precio_objetivo_medio": 103.28571,
+      "dispersion_pct": 34.8,
+      "momentum_30d_pct": 2.8,
+      "momentum_5d_pct": 0.9,
+      "fuerza_relativa_pct": 3.3,
+      "regimen_mercado": "neutro",
+      "indice_referencia": "^STOXX50E",
+      "rsi_14": 60.4,
+      "tendencia_tecnica": "alcista",
+      "sma50": 71.15,
+      "sma200": 69.19,
+      "tendencia_analistas": "estable",
+      "catalizador_resultados": null,
+      "cotiza_en_euros": true,
+      "liquidez_dia": 17279341.75605774,
+      "volumen_relativo": 1.53,
+      "volatilidad_diaria_pct": 1.38,
+      "sesiones_hasta_stop": 82,
+      "distancia_max_52s_pct": 0.0,
+      "metodo_datos": "periodo_220d",
+      "noticias": {
+        "sentimiento_total": 0,
+        "titulares": [
+          {
+            "titulo": "El holding Exor elevará su participación en bioMérieux hasta cerca del 8,5% - MarketScreener España",
+            "fuente": "MarketScreener España",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "Stellantis: el valor de la participación de Exor cae casi 3.000 millones EUR - MarketScreener España",
+            "fuente": "MarketScreener España",
+            "sentimiento": -1
+          },
+          {
+            "titulo": "Gráfico de rentabilidades estacionales de Exor N.V. (EYX.F) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "profundizacion": {
+        "sentimiento_adicional": 0,
+        "puntos_roe_sostenido": 0.0,
+        "verificado": true,
+        "ajuste": 0,
+        "titulares_adicionales": [
+          {
+            "titulo": "Exor NV aumentará su participación en Biomerieux SA al 8,53% - Investing.com España",
+            "fuente": "Investing.com España",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "Precio de acciones, noticias, cotización e historial de Exor N.V. (EXO.AS) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "Buying €2 For €1: Quality Assets, Deductive Discounts, And The Case For Exor N.V. - Seeking Alpha",
+            "fuente": "Seeking Alpha",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "resumen_negocio": "Exor N.V. engages in the automotive, agriculture and construction, sports car, commercial vehicle, health technology, football and powertrain businesses in the Netherlands and internationally."
+    }
+  },
+  {
+    "id": "ZIP.AX-2026-12-07",
+    "ticker": "ZIP.AX",
+    "nombre": "Zip Co Limited",
+    "estado": "abierta",
+    "fecha_entrada": "2026-12-07",
+    "precio_entrada": 10.04,
+    "acciones": 9.960159,
+    "invertido": 100.0,
+    "posicion_ranking": 23,
+    "tramo": "21-30",
+    "score": 46.3,
+    "potencial_pct": 65.2,
+    "tarjeta": {
+      "ticker": "ZIP.AX",
+      "nombre_empresa": "Zip Co Limited",
+      "isin": null,
+      "sector": "Financial Services",
+      "score": 46.3,
+      "version_scoring": 33,
+      "precio_actual": 10.04,
+      "consenso": "strong_buy",
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 11.4,
+        "pct_strong_buy": 30.8,
+        "pct_vender": 0.0,
+        "total_analistas": 13
+      },
+      "precio_objetivo_medio": 16.58385,
+      "dispersion_pct": 84.8,
+      "momentum_30d_pct": -0.6,
+      "momentum_5d_pct": 8.7,
+      "fuerza_relativa_pct": 4.5,
+      "regimen_mercado": "adverso",
+      "indice_referencia": "^GSPC",
+      "rsi_14": 54.2,
+      "tendencia_tecnica": "mixta",
+      "sma50": 9.71,
+      "sma200": 11.35,
+      "tendencia_analistas": "mejorando",
+      "catalizador_resultados": null,
+      "cotiza_en_euros": false,
+      "liquidez_dia": 19782811.125794888,
+      "volumen_relativo": 1.17,
+      "volatilidad_diaria_pct": 5.22,
+      "sesiones_hasta_stop": 5,
+      "distancia_max_52s_pct": -38.0,
+      "metodo_datos": "periodo_220d",
+      "noticias": {
+        "sentimiento_total": 0,
+        "titulares": [
+          {
+            "titulo": "La bolsa australiana cierra a la baja; ALS cae tras sus resultados del primer semestre fiscal - MarketScreener España",
+            "fuente": "MarketScreener España",
+            "sentimiento": -1
+          },
+          {
+            "titulo": "Ord Minnett Keeps Their Buy Rating on Zip Co Ltd. (ZIP) - The Globe and Mail",
+            "fuente": "The Globe and Mail",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "Calificaciones, estimaciones y previsiones de analistas de Zip Co Limited (ZIZTD) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "profundizacion": {
+        "sentimiento_adicional": 0,
+        "puntos_roe_sostenido": 0.0,
+        "verificado": true,
+        "ajuste": 0,
+        "titulares_adicionales": []
+      },
+      "resumen_negocio": "Zip Co Limited engages in the provision of digital retail finance, personal finance, and payments solutions in Australia and the United States. The company offers retail line of credit products and personal loans; retail installment products; and Buy Now Pay Later installment products to consumers."
+    }
+  },
+  {
+    "id": "VIE.PA-2026-12-07",
+    "ticker": "VIE.PA",
+    "nombre": "Veolia Environnement SA",
+    "estado": "abierta",
+    "fecha_entrada": "2026-12-07",
+    "precio_entrada": 35.71,
+    "acciones": 2.800336,
+    "invertido": 100.0,
+    "posicion_ranking": 26,
+    "tramo": "21-30",
+    "score": 42.9,
+    "potencial_pct": 7.3,
+    "tarjeta": {
+      "ticker": "VIE.PA",
+      "nombre_empresa": "Veolia Environnement SA",
+      "isin": null,
+      "sector": "Industrials",
+      "score": 42.9,
+      "version_scoring": 33,
+      "precio_actual": 35.71,
+      "consenso": "buy",
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 3.3,
+        "pct_strong_buy": 16.7,
+        "pct_vender": 0.0,
+        "total_analistas": 18
+      },
+      "precio_objetivo_medio": 38.31667,
+      "dispersion_pct": 51.0,
+      "momentum_30d_pct": 5.8,
+      "momentum_5d_pct": 2.1,
+      "fuerza_relativa_pct": 6.3,
+      "regimen_mercado": "neutro",
+      "indice_referencia": "^STOXX50E",
+      "rsi_14": 60.5,
+      "tendencia_tecnica": "alcista",
+      "sma50": 33.08,
+      "sma200": 33.72,
+      "tendencia_analistas": "estable",
+      "catalizador_resultados": null,
+      "cotiza_en_euros": true,
+      "liquidez_dia": 51277280.065143585,
+      "volumen_relativo": 1.47,
+      "volatilidad_diaria_pct": 1.01,
+      "sesiones_hasta_stop": 153,
+      "distancia_max_52s_pct": -4.8,
+      "metodo_datos": "periodo_220d",
+      "noticias": {
+        "sentimiento_total": 1,
+        "titulares": [
+          {
+            "titulo": "CriteriaCaixa llega al máximo de participación pactado con Veolia, ¿nuevo acuerdo a la vista? - Hispanidad",
+            "fuente": "Hispanidad",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "Gráfico de rentabilidades estacionales de Veolia Environnement SA (VVDH.MU) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "Veolia Environnement presenta una planta de referencia de regeneración de disolventes en Taiwán - MarketScreener España",
+            "fuente": "MarketScreener España",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "profundizacion": null,
+      "resumen_negocio": "Veolia Environnement SA designs and provides water, waste, and energy management solutions. It operates through France and Hazardous Waste Europe; Europe; Americas, Asia Pacific, Africa Middle-East; Water Technologies; and Other segments."
     }
   }
 ]
