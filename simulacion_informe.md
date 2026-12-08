@@ -1,10 +1,10 @@
 # Simulacion en paralelo
 
-Actualizado: 2026-12-08 11:51 · dia 107 de ejecucion
+Actualizado: 2026-12-08 18:10 · dia 107 de ejecucion
 **Revision nº7 disponible.** Pega este informe en el chat para decidir la ponderacion.
 
 - Operaciones cerradas: **436**
-- Operaciones abiertas: 68
+- Operaciones abiertas: 69
 
 ## Como acabaron
 
