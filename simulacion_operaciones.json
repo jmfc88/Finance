@@ -57374,7 +57374,7 @@
     "id": "AAI.AX-2026-11-23",
     "ticker": "AAI.AX",
     "nombre": "Alcoa Corporation",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-11-23",
     "precio_entrada": 52.3,
     "acciones": 1.912046,
@@ -57462,6 +57462,54 @@
         ]
       },
       "resumen_negocio": "Alcoa Corporation, together with its subsidiaries, engages in the bauxite mining, alumina refining, aluminum production, and energy generation business in Australia, Brazil, Canada, Iceland, Norway, Spain, the United States, and internationally."
+    },
+    "precio_salida": 55.1948,
+    "fecha_salida": "2026-12-09",
+    "sesiones": 12,
+    "motivo_salida": "stop subido",
+    "rentabilidad_bruta_pct": 5.53,
+    "rentabilidad_neta_pct": 3.53,
+    "resultado_neto_eur": 3.53,
+    "indice_pct": 0.28,
+    "vs_indice_pct": 3.25,
+    "rentabilidad_7d_pct": 9.14,
+    "exito": false,
+    "llego_al_objetivo": true,
+    "sesiones_hasta_equilibrio": 7,
+    "precio_equilibrio": 53.346,
+    "estado_resultado": "flojo",
+    "explicacion": "Acabo en positivo (3.53 EUR) pero sin llegar a los 5 EUR limpios. La escalera protegio la ganancia, aunque fuera pequena.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": 3.53,
+        "neto_pct": 3.53,
+        "sesiones": 12,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": 3.53,
+        "neto_pct": 3.53,
+        "sesiones": 12,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": 3.53,
+        "neto_pct": 3.53,
+        "sesiones": 12,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x4": {
+        "neto_eur": 3.53,
+        "neto_pct": 3.53,
+        "sesiones": 12,
+        "motivo": "stop subido"
+      },
+      "trailing pegado (3%)": {
+        "neto_eur": 3.9,
+        "neto_pct": 3.9,
+        "sesiones": 9,
+        "motivo": "trailing"
+      }
     }
   },
   {
@@ -63088,6 +63136,152 @@
         ]
       },
       "resumen_negocio": "Sanofi engages in the research, development, manufacture, and marketing of therapeutic solutions in Finland and Germany. It provides immunology and inflammation, rare diseases neurology, oncology, and other vaccines."
+    }
+  },
+  {
+    "id": "TEN.MI-2026-12-09",
+    "ticker": "TEN.MI",
+    "nombre": "Tenaris S.A.",
+    "estado": "abierta",
+    "fecha_entrada": "2026-12-09",
+    "precio_entrada": 26.92,
+    "acciones": 3.71471,
+    "invertido": 100.0,
+    "posicion_ranking": 27,
+    "tramo": "21-30",
+    "score": 40.2,
+    "potencial_pct": 13.1,
+    "tarjeta": {
+      "ticker": "TEN.MI",
+      "nombre_empresa": "Tenaris S.A.",
+      "isin": null,
+      "sector": "Energy",
+      "score": 40.2,
+      "version_scoring": 33,
+      "precio_actual": 26.92,
+      "consenso": "buy",
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 0,
+        "pct_strong_buy": 13.3,
+        "pct_vender": 6.7,
+        "total_analistas": 15
+      },
+      "precio_objetivo_medio": 30.435678,
+      "dispersion_pct": 72.8,
+      "momentum_30d_pct": 3.1,
+      "momentum_5d_pct": -0.3,
+      "fuerza_relativa_pct": 5.0,
+      "regimen_mercado": "neutro",
+      "indice_referencia": "^STOXX50E",
+      "rsi_14": 62.9,
+      "tendencia_tecnica": "alcista",
+      "sma50": 25.65,
+      "sma200": 24.49,
+      "tendencia_analistas": null,
+      "catalizador_resultados": null,
+      "cotiza_en_euros": true,
+      "liquidez_dia": 29017989.277378082,
+      "volumen_relativo": 0.83,
+      "volatilidad_diaria_pct": 1.82,
+      "sesiones_hasta_stop": 47,
+      "distancia_max_52s_pct": -0.5,
+      "metodo_datos": "periodo_220d",
+      "noticias": {
+        "sentimiento_total": 3,
+        "titulares": [
+          {
+            "titulo": "Tenaris supera previsiones de ingresos en el Q3 gracias a Norteamérica; acciones suben un 3% - Investing.com España",
+            "fuente": "Investing.com España",
+            "sentimiento": 2
+          },
+          {
+            "titulo": "Venezuela: Tenaris ganó dos contratos de largo plazo para abastecer a Chevron y Eni y planea triplicar sus equipos en 12 meses - Shale24",
+            "fuente": "Shale24",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "Tenaris completa la adquisición de Artrom Steel Tubes en Rumania - GlobeNewswire",
+            "fuente": "GlobeNewswire",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "profundizacion": null,
+      "resumen_negocio": "Tenaris S.A., together with its subsidiaries, manufactures and supplies steel pipe products and related services for the energy industry and other industrial applications in North America, South America, Europe, the Middle East and Africa, and the Asia Pacific."
+    }
+  },
+  {
+    "id": "SPM.MI-2026-12-09",
+    "ticker": "SPM.MI",
+    "nombre": "Saipem SpA",
+    "estado": "abierta",
+    "fecha_entrada": "2026-12-09",
+    "precio_entrada": 5.1,
+    "acciones": 19.607843,
+    "invertido": 100.0,
+    "posicion_ranking": 29,
+    "tramo": "21-30",
+    "score": 39.7,
+    "potencial_pct": 4.6,
+    "tarjeta": {
+      "ticker": "SPM.MI",
+      "nombre_empresa": "Saipem SpA",
+      "isin": null,
+      "sector": "Energy",
+      "score": 39.7,
+      "version_scoring": 33,
+      "precio_actual": 5.1,
+      "consenso": "buy",
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 3.5,
+        "pct_strong_buy": 22.2,
+        "pct_vender": 5.6,
+        "total_analistas": 18
+      },
+      "precio_objetivo_medio": 5.33333,
+      "dispersion_pct": 86.1,
+      "momentum_30d_pct": 18.2,
+      "momentum_5d_pct": 0.8,
+      "fuerza_relativa_pct": 20.1,
+      "regimen_mercado": "neutro",
+      "indice_referencia": "^STOXX50E",
+      "rsi_14": 85.0,
+      "tendencia_tecnica": "alcista",
+      "sma50": 4.47,
+      "sma200": 4.25,
+      "tendencia_analistas": "estable",
+      "catalizador_resultados": null,
+      "cotiza_en_euros": true,
+      "liquidez_dia": 67415230.66162705,
+      "volumen_relativo": 0.97,
+      "volatilidad_diaria_pct": 2.69,
+      "sesiones_hasta_stop": 21,
+      "distancia_max_52s_pct": -1.0,
+      "metodo_datos": "periodo_220d",
+      "noticias": {
+        "sentimiento_total": 5,
+        "titulares": [
+          {
+            "titulo": "Berenberg reitera la recomendación de compra de Saipem antes del cierre de la fusión con Subsea 7 y eleva su precio objetivo - MarketScreener España",
+            "fuente": "MarketScreener España",
+            "sentimiento": 2
+          },
+          {
+            "titulo": "¿Por qué las acciones de Saipem SpA se disparan hoy? - Investing.com España",
+            "fuente": "Investing.com España",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "La Bolsa de Milán se mantiene al alza con escaso volumen impulsada por la banca, mientras Saipem se dispara - MarketScreener España",
+            "fuente": "MarketScreener España",
+            "sentimiento": 1
+          }
+        ]
+      },
+      "profundizacion": null,
+      "resumen_negocio": "Saipem SpA provides energy and infrastructure solutions worldwide. It operates through Asset Based Services, Offshore Drilling, and Energy Carriers segments. The company offers development of subsea fields and pipelaying; installation and lifting of offshore structures; engages in engineering, implementation, installation, maintenance, modification, and decommissioning activities, as well as offshore engineering and..."
     }
   }
 ]
