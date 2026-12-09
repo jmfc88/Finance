@@ -59609,7 +59609,7 @@
     "id": "BC.MI-2026-11-27",
     "ticker": "BC.MI",
     "nombre": "Brunello Cucinelli S.p.A.",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-11-27",
     "precio_entrada": 88.82,
     "acciones": 1.125873,
@@ -59698,6 +59698,54 @@
         ]
       },
       "resumen_negocio": "Brunello Cucinelli S.p.A., together with its subsidiaries, engages in the production and sale of clothing, accessories, and lifestyle products in Italy, Europe, the United States, and Asia."
+    },
+    "precio_salida": 83.4197,
+    "fecha_salida": "2026-12-09",
+    "sesiones": 8,
+    "motivo_salida": "stop inicial",
+    "rentabilidad_bruta_pct": -6.08,
+    "rentabilidad_neta_pct": -8.08,
+    "resultado_neto_eur": -8.08,
+    "indice_pct": 1.99,
+    "vs_indice_pct": -10.07,
+    "rentabilidad_7d_pct": -5.61,
+    "exito": false,
+    "llego_al_objetivo": false,
+    "sesiones_hasta_equilibrio": null,
+    "precio_equilibrio": 90.5964,
+    "estado_resultado": "perdida",
+    "explicacion": "Aguanto un tiempo y acabo saltando el stop con perdida. La tesis tardo en romperse; puede ser el mercado y no la seleccion.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": -8.08,
+        "neto_pct": -8.08,
+        "sesiones": 8,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": -4.97,
+        "neto_pct": -4.97,
+        "sesiones": 2,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": -5.97,
+        "neto_pct": -5.97,
+        "sesiones": 3,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x4": {
+        "neto_eur": -7.96,
+        "neto_pct": -7.96,
+        "sesiones": 7,
+        "motivo": "stop inicial"
+      },
+      "stop corto (5%)": {
+        "neto_eur": -7.0,
+        "neto_pct": -7.0,
+        "sesiones": 7,
+        "motivo": "stop-loss"
+      }
     }
   },
   {
@@ -61361,7 +61409,7 @@
     "id": "CVNA-2026-12-03",
     "ticker": "CVNA",
     "nombre": "Carvana Co.",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-12-03",
     "precio_entrada": 72.65,
     "acciones": 1.376462,
@@ -61428,6 +61476,54 @@
       },
       "profundizacion": null,
       "resumen_negocio": "Carvana Co., together with its subsidiaries, operates an e-commerce platform for buying and selling used cars. It provides vehicle acquisition, inspection and reconditioning, online search and shopping experience, financing, complementary products, logistics network and distinctive fulfillment experience, and post-sale customer support services."
+    },
+    "precio_salida": 74.8295,
+    "fecha_salida": "2026-12-09",
+    "sesiones": 4,
+    "motivo_salida": "stop subido",
+    "rentabilidad_bruta_pct": 3.0,
+    "rentabilidad_neta_pct": 1.0,
+    "resultado_neto_eur": 1.0,
+    "indice_pct": -2.64,
+    "vs_indice_pct": 3.64,
+    "rentabilidad_7d_pct": null,
+    "exito": false,
+    "llego_al_objetivo": true,
+    "sesiones_hasta_equilibrio": 4,
+    "precio_equilibrio": 74.103,
+    "estado_resultado": "flojo",
+    "explicacion": "Acabo en positivo (1.00 EUR) pero sin llegar a los 5 EUR limpios. La escalera protegio la ganancia, aunque fuera pequena.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 4,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 4,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 4,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x4": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 4,
+        "motivo": "stop subido"
+      },
+      "trailing pegado (3%)": {
+        "neto_eur": 1.48,
+        "neto_pct": 1.48,
+        "sesiones": 4,
+        "motivo": "trailing"
+      }
     }
   },
   {
@@ -63540,6 +63636,243 @@
       },
       "profundizacion": null,
       "resumen_negocio": "Saipem SpA provides energy and infrastructure solutions worldwide. It operates through Asset Based Services, Offshore Drilling, and Energy Carriers segments. The company offers development of subsea fields and pipelaying; installation and lifting of offshore structures; engages in engineering, implementation, installation, maintenance, modification, and decommissioning activities, as well as offshore engineering and..."
+    }
+  },
+  {
+    "id": "GLE.PA-2026-12-09",
+    "ticker": "GLE.PA",
+    "nombre": "Société Générale Société anonyme",
+    "estado": "abierta",
+    "fecha_entrada": "2026-12-09",
+    "precio_entrada": 68.55,
+    "acciones": 1.458789,
+    "invertido": 100.0,
+    "posicion_ranking": 9,
+    "tramo": "1-10",
+    "score": 53.7,
+    "potencial_pct": 28.6,
+    "tarjeta": {
+      "ticker": "GLE.PA",
+      "nombre_empresa": "Société Générale Société anonyme",
+      "isin": null,
+      "sector": "Financial Services",
+      "score": 53.7,
+      "version_scoring": 33,
+      "precio_actual": 68.55,
+      "consenso": "buy",
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 3.6,
+        "pct_strong_buy": 25.0,
+        "pct_vender": 0.0,
+        "total_analistas": 20
+      },
+      "precio_objetivo_medio": 88.15,
+      "dispersion_pct": 35.5,
+      "momentum_30d_pct": 1.6,
+      "momentum_5d_pct": 0.7,
+      "fuerza_relativa_pct": 3.5,
+      "regimen_mercado": "neutro",
+      "indice_referencia": "^STOXX50E",
+      "rsi_14": 61.3,
+      "tendencia_tecnica": "mixta",
+      "sma50": 64.42,
+      "sma200": 69.59,
+      "tendencia_analistas": "mejorando",
+      "catalizador_resultados": null,
+      "cotiza_en_euros": true,
+      "liquidez_dia": 112211678.3752327,
+      "volumen_relativo": 1.36,
+      "volatilidad_diaria_pct": 2.21,
+      "sesiones_hasta_stop": 32,
+      "distancia_max_52s_pct": -17.7,
+      "metodo_datos": "periodo_220d",
+      "noticias": {
+        "sentimiento_total": 1,
+        "titulares": [
+          {
+            "titulo": "Hannon Armstrong Sustainable In (US41068X1000.SG) Gráfico de rendimientos estacionales - Yahoo Finanzas",
+            "fuente": "Yahoo Finanzas",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "Precio de las acciones, noticias, cotización e historial de Société Générale Société anonyme (1GLE.MI) - Yahoo Finanzas",
+            "fuente": "Yahoo Finanzas",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "Balance general de N4 Group S.A. (YO6.F) - Yahoo Finanzas",
+            "fuente": "Yahoo Finanzas",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "profundizacion": {
+        "sentimiento_adicional": 0,
+        "puntos_roe_sostenido": 0.54,
+        "verificado": true,
+        "ajuste": 0,
+        "titulares_adicionales": [
+          {
+            "titulo": "Precio de acciones, noticias, cotización e historial de Société Générale Société anonyme (GLE.PA) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "Société Générale Société Anonyme Stock Price Forecast. Should You Buy GLE.PA? - StockInvest.us",
+            "fuente": "StockInvest.us",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "resumen_negocio": "Société Générale Société anonyme provides banking and financial services to individuals, corporates, and institutional clients in Europe and internationally. It operates through French Retail, Private Banking and Insurance; International Retail, Mobility and Leasing Services; and Global Banking and Investor Solutions."
+    }
+  },
+  {
+    "id": "URW.PA-2026-12-09",
+    "ticker": "URW.PA",
+    "nombre": "Unibail-Rodamco-Westfield SE",
+    "estado": "abierta",
+    "fecha_entrada": "2026-12-09",
+    "precio_entrada": 94.42,
+    "acciones": 1.059098,
+    "invertido": 100.0,
+    "posicion_ranking": 23,
+    "tramo": "21-30",
+    "score": 47.4,
+    "potencial_pct": 16.7,
+    "tarjeta": {
+      "ticker": "URW.PA",
+      "nombre_empresa": "Unibail-Rodamco-Westfield SE",
+      "isin": null,
+      "sector": "Real Estate",
+      "score": 47.4,
+      "version_scoring": 33,
+      "precio_actual": 94.42,
+      "consenso": "buy",
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 7.3,
+        "pct_strong_buy": 26.7,
+        "pct_vender": 0.0,
+        "total_analistas": 15
+      },
+      "precio_objetivo_medio": 110.15333,
+      "dispersion_pct": 20.0,
+      "momentum_30d_pct": -0.8,
+      "momentum_5d_pct": 0.7,
+      "fuerza_relativa_pct": 1.1,
+      "regimen_mercado": "neutro",
+      "indice_referencia": "^STOXX50E",
+      "rsi_14": 67.6,
+      "tendencia_tecnica": "mixta",
+      "sma50": 91.47,
+      "sma200": 96.54,
+      "tendencia_analistas": "estable",
+      "catalizador_resultados": null,
+      "cotiza_en_euros": true,
+      "liquidez_dia": 26418362.648536682,
+      "volumen_relativo": 0.92,
+      "volatilidad_diaria_pct": 0.86,
+      "sesiones_hasta_stop": 212,
+      "distancia_max_52s_pct": -10.8,
+      "metodo_datos": "periodo_220d",
+      "noticias": {
+        "sentimiento_total": 0,
+        "titulares": []
+      },
+      "profundizacion": {
+        "sentimiento_adicional": 0,
+        "puntos_roe_sostenido": 0.0,
+        "verificado": true,
+        "ajuste": 0,
+        "titulares_adicionales": [
+          {
+            "titulo": "Unibail-Rodamco-Westfield: sus grandes centros comerciales sostienen el crecimiento de las rentas y del div... - Estrategias de Inversión",
+            "fuente": "Estrategias de Inversión",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "Las acciones de Unibail-Rodamco-Westfield caen por las previsiones de AREPS - Investing.com México - Finanzas, Bolsa y Forex",
+            "fuente": "Investing.com México - Finanzas, Bolsa y Forex",
+            "sentimiento": -1
+          }
+        ]
+      },
+      "resumen_negocio": "Unibail-Rodamco-Westfield (URW) operates vibrant retail-anchored destinations in many of the world's best cities and urban areas. This powerful network attracts over 900 million customer visits annually, supports the growth of major retailers, and makes a significant social and economic contribution to local communities."
+    }
+  },
+  {
+    "id": "AZM.MI-2026-12-09",
+    "ticker": "AZM.MI",
+    "nombre": "Azimut Holding S.p.A.",
+    "estado": "abierta",
+    "fecha_entrada": "2026-12-09",
+    "precio_entrada": 36.24,
+    "acciones": 2.759382,
+    "invertido": 100.0,
+    "posicion_ranking": 26,
+    "tramo": "21-30",
+    "score": 46.3,
+    "potencial_pct": 17.6,
+    "tarjeta": {
+      "ticker": "AZM.MI",
+      "nombre_empresa": "Azimut Holding S.p.A.",
+      "isin": null,
+      "sector": "Financial Services",
+      "score": 46.3,
+      "version_scoring": 33,
+      "precio_actual": 36.24,
+      "consenso": "buy",
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 2.5,
+        "pct_strong_buy": 12.5,
+        "pct_vender": 0.0,
+        "total_analistas": 8
+      },
+      "precio_objetivo_medio": 42.61429,
+      "dispersion_pct": 37.7,
+      "momentum_30d_pct": -2.3,
+      "momentum_5d_pct": -3.7,
+      "fuerza_relativa_pct": -0.4,
+      "regimen_mercado": "neutro",
+      "indice_referencia": "^STOXX50E",
+      "rsi_14": 48.8,
+      "tendencia_tecnica": "alcista",
+      "sma50": 36.12,
+      "sma200": 35.68,
+      "tendencia_analistas": "estable",
+      "catalizador_resultados": null,
+      "cotiza_en_euros": true,
+      "liquidez_dia": 11215077.332452774,
+      "volumen_relativo": 1.04,
+      "volatilidad_diaria_pct": 1.43,
+      "sesiones_hasta_stop": 76,
+      "distancia_max_52s_pct": -9.4,
+      "metodo_datos": "periodo_220d",
+      "noticias": {
+        "sentimiento_total": 1,
+        "titulares": [
+          {
+            "titulo": "Azimut reaffirms strategic commitment to Sanctuary Wealth with a $250 million financing package to build partnerships in the US wealth management universe - AdvisorHub",
+            "fuente": "AdvisorHub",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "Holdings y propiedad de personas con información privilegiada de Azimut Holding SpA (HDB.HM) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "Azimut registra una captación neta de 21.900 millones EUR en noviembre - MarketScreener España",
+            "fuente": "MarketScreener España",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "profundizacion": null,
+      "resumen_negocio": "Azimut Holding S.p.A. provides asset management and advisory solutions in Italy, Europe, the Middle East, the Americas, and the Asia-Pacific. It offers public and private markets, discretionary portfolio management, and token and digital asset solutions; advisory services; corporate investment banking and fintech solutions; mutual funds harmonized with the UCITS directive; alternative investment funds and open..."
     }
   }
 ]
