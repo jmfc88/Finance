@@ -51108,7 +51108,7 @@
     "id": "URW.PA-2026-11-11",
     "ticker": "URW.PA",
     "nombre": "Unibail-Rodamco-Westfield SE",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-11-11",
     "precio_entrada": 93.52,
     "acciones": 1.06929,
@@ -51175,6 +51175,90 @@
       },
       "profundizacion": null,
       "resumen_negocio": "Unibail-Rodamco-Westfield (URW) operates vibrant retail-anchored destinations in many of the world's best cities and urban areas. This powerful network attracts over 900 million customer visits annually, supports the growth of major retailers, and makes a significant social and economic contribution to local communities."
+    },
+    "precio_salida": 94.1,
+    "fecha_salida": "2026-12-09",
+    "sesiones": 20,
+    "motivo_salida": "plazo maximo",
+    "rentabilidad_bruta_pct": 0.62,
+    "rentabilidad_neta_pct": -1.38,
+    "resultado_neto_eur": -1.38,
+    "indice_pct": -3.37,
+    "vs_indice_pct": 1.99,
+    "rentabilidad_7d_pct": -3.74,
+    "exito": false,
+    "llego_al_objetivo": false,
+    "sesiones_hasta_equilibrio": null,
+    "precio_equilibrio": 95.3904,
+    "estado_resultado": "plano",
+    "explicacion": "Veinte dias sin moverse. Con las comisiones esto es perder, y ademas tuvo bloqueada una posicion todo ese tiempo.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": -1.38,
+        "neto_pct": -1.38,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": -4.04,
+        "neto_pct": -4.04,
+        "sesiones": 6,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": -4.04,
+        "neto_pct": -4.04,
+        "sesiones": 6,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x4": {
+        "neto_eur": -5.05,
+        "neto_pct": -5.05,
+        "sesiones": 7,
+        "motivo": "stop inicial"
+      },
+      "actual (8% / +5% / 5%)": {
+        "neto_eur": -1.38,
+        "neto_pct": -1.38,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "trailing suelto (7%)": {
+        "neto_eur": -1.38,
+        "neto_pct": -1.38,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "trailing pegado (3%)": {
+        "neto_eur": -1.38,
+        "neto_pct": -1.38,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "arranca antes (+3%)": {
+        "neto_eur": -1.38,
+        "neto_pct": -1.38,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "arranca despues (+8%)": {
+        "neto_eur": -1.38,
+        "neto_pct": -1.38,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "stop corto (5%)": {
+        "neto_eur": -1.38,
+        "neto_pct": -1.38,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "sin trailing, solo stop": {
+        "neto_eur": -1.38,
+        "neto_pct": -1.38,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      }
     }
   },
   {
@@ -51318,7 +51402,7 @@
     "id": "AZM.MI-2026-11-11",
     "ticker": "AZM.MI",
     "nombre": "Azimut Holding S.p.A.",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-11-11",
     "precio_entrada": 37.15,
     "acciones": 2.69179,
@@ -51385,6 +51469,90 @@
       },
       "profundizacion": null,
       "resumen_negocio": "Azimut Holding S.p.A. provides asset management and advisory solutions in Italy, Europe, the Middle East, the Americas, and the Asia-Pacific. It offers public and private markets, discretionary portfolio management, and token and digital asset solutions; advisory services; corporate investment banking and fintech solutions; mutual funds harmonized with the UCITS directive; alternative investment funds and open..."
+    },
+    "precio_salida": 36.19,
+    "fecha_salida": "2026-12-09",
+    "sesiones": 20,
+    "motivo_salida": "plazo maximo",
+    "rentabilidad_bruta_pct": -2.58,
+    "rentabilidad_neta_pct": -4.58,
+    "resultado_neto_eur": -4.58,
+    "indice_pct": -3.37,
+    "vs_indice_pct": -1.21,
+    "rentabilidad_7d_pct": -4.93,
+    "exito": false,
+    "llego_al_objetivo": false,
+    "sesiones_hasta_equilibrio": null,
+    "precio_equilibrio": 37.893,
+    "estado_resultado": "perdida",
+    "explicacion": "Aguanto un tiempo y acabo saltando el stop con perdida. La tesis tardo en romperse; puede ser el mercado y no la seleccion.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": -4.58,
+        "neto_pct": -4.58,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": -4.04,
+        "neto_pct": -4.04,
+        "sesiones": 5,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": -4.48,
+        "neto_pct": -4.48,
+        "sesiones": 7,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x4": {
+        "neto_eur": -5.98,
+        "neto_pct": -5.98,
+        "sesiones": 7,
+        "motivo": "stop inicial"
+      },
+      "actual (8% / +5% / 5%)": {
+        "neto_eur": -4.58,
+        "neto_pct": -4.58,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "trailing suelto (7%)": {
+        "neto_eur": -4.58,
+        "neto_pct": -4.58,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "trailing pegado (3%)": {
+        "neto_eur": -4.58,
+        "neto_pct": -4.58,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "arranca antes (+3%)": {
+        "neto_eur": -4.58,
+        "neto_pct": -4.58,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "arranca despues (+8%)": {
+        "neto_eur": -4.58,
+        "neto_pct": -4.58,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "stop corto (5%)": {
+        "neto_eur": -7.0,
+        "neto_pct": -7.0,
+        "sesiones": 7,
+        "motivo": "stop-loss"
+      },
+      "sin trailing, solo stop": {
+        "neto_eur": -4.58,
+        "neto_pct": -4.58,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      }
     }
   },
   {
@@ -55271,7 +55439,7 @@
     "id": "GLE.PA-2026-11-18",
     "ticker": "GLE.PA",
     "nombre": "Société Générale Société anonyme",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-11-18",
     "precio_entrada": 64.09,
     "acciones": 1.560306,
@@ -55360,6 +55528,48 @@
         ]
       },
       "resumen_negocio": "Société Générale Société anonyme provides banking and financial services to individuals, corporates, and institutional clients in Europe and internationally. It operates through French Retail, Private Banking and Insurance; International Retail, Mobility and Leasing Services; and Global Banking and Investor Solutions."
+    },
+    "precio_salida": 69.5793,
+    "fecha_salida": "2026-12-09",
+    "sesiones": 15,
+    "motivo_salida": "stop subido",
+    "rentabilidad_bruta_pct": 8.56,
+    "rentabilidad_neta_pct": 6.56,
+    "resultado_neto_eur": 6.56,
+    "indice_pct": 0.38,
+    "vs_indice_pct": 6.18,
+    "rentabilidad_7d_pct": 0.44,
+    "exito": true,
+    "llego_al_objetivo": true,
+    "sesiones_hasta_equilibrio": 10,
+    "precio_equilibrio": 65.3718,
+    "estado_resultado": "beneficio",
+    "explicacion": "Dejo 6.56 EUR limpios: por encima del liston de los 5 EUR.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": 6.56,
+        "neto_pct": 6.56,
+        "sesiones": 15,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": -4.77,
+        "neto_pct": -4.77,
+        "sesiones": 2,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": -5.73,
+        "neto_pct": -5.73,
+        "sesiones": 5,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x4": {
+        "neto_eur": 6.56,
+        "neto_pct": 6.56,
+        "sesiones": 15,
+        "motivo": "stop subido"
+      }
     }
   },
   {
@@ -56976,7 +57186,7 @@
     "id": "IBE.MC-2026-11-20",
     "ticker": "IBE.MC",
     "nombre": "Iberdrola, S.A.",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-11-20",
     "precio_entrada": 22.67,
     "acciones": 4.411116,
@@ -57065,6 +57275,54 @@
         ]
       },
       "resumen_negocio": "Iberdrola, S.A. engages in the generation, production, transmission, distribution, and supply of electricity in Spain, the United Kingdom, the United States, Mexico, Brazil, Germany, France, and Australia."
+    },
+    "precio_salida": 23.3501,
+    "fecha_salida": "2026-12-09",
+    "sesiones": 13,
+    "motivo_salida": "stop subido",
+    "rentabilidad_bruta_pct": 3.0,
+    "rentabilidad_neta_pct": 1.0,
+    "resultado_neto_eur": 1.0,
+    "indice_pct": 3.97,
+    "vs_indice_pct": -2.97,
+    "rentabilidad_7d_pct": 3.22,
+    "exito": false,
+    "llego_al_objetivo": false,
+    "sesiones_hasta_equilibrio": null,
+    "precio_equilibrio": 23.1234,
+    "estado_resultado": "flojo",
+    "explicacion": "Acabo en positivo (1.00 EUR) pero sin llegar a los 5 EUR limpios. La escalera protegio la ganancia, aunque fuera pequena.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 13,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 13,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 13,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x4": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 13,
+        "motivo": "stop subido"
+      },
+      "trailing pegado (3%)": {
+        "neto_eur": 0.43,
+        "neto_pct": 0.43,
+        "sesiones": 13,
+        "motivo": "trailing"
+      }
     }
   },
   {
