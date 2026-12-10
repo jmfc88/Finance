@@ -60904,7 +60904,7 @@
     "id": "BX-2026-12-03",
     "ticker": "BX",
     "nombre": "Blackstone Inc.",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-12-03",
     "precio_entrada": 122.49,
     "acciones": 0.816393,
@@ -60988,6 +60988,48 @@
         ]
       },
       "resumen_negocio": "Blackstone Inc. is an alternative asset management firm specializing in private equity, venture capital, real estate, hedge fund solutions, credit, secondary funds of funds, public debt and equity and multi-asset class strategies."
+    },
+    "precio_salida": 115.0426,
+    "fecha_salida": "2026-12-10",
+    "sesiones": 5,
+    "motivo_salida": "stop inicial",
+    "rentabilidad_bruta_pct": -6.08,
+    "rentabilidad_neta_pct": -8.08,
+    "resultado_neto_eur": -8.08,
+    "indice_pct": -3.15,
+    "vs_indice_pct": -4.93,
+    "rentabilidad_7d_pct": null,
+    "exito": false,
+    "llego_al_objetivo": false,
+    "sesiones_hasta_equilibrio": null,
+    "precio_equilibrio": 124.9398,
+    "estado_resultado": "nefasta",
+    "explicacion": "El stop salto en solo 5 sesiones y con perdida (-8.08 EUR). La entrada estaba mal desde el principio: aqui falla la recomendacion, no el mercado.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": -8.08,
+        "neto_pct": -8.08,
+        "sesiones": 5,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": -7.15,
+        "neto_pct": -7.15,
+        "sesiones": 5,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": -8.57,
+        "neto_pct": -8.57,
+        "sesiones": 5,
+        "motivo": "stop inicial"
+      },
+      "stop corto (5%)": {
+        "neto_eur": -7.0,
+        "neto_pct": -7.0,
+        "sesiones": 5,
+        "motivo": "stop-loss"
+      }
     }
   },
   {
@@ -63999,6 +64041,101 @@
       },
       "profundizacion": null,
       "resumen_negocio": "Azimut Holding S.p.A. provides asset management and advisory solutions in Italy, Europe, the Middle East, the Americas, and the Asia-Pacific. It offers public and private markets, discretionary portfolio management, and token and digital asset solutions; advisory services; corporate investment banking and fintech solutions; mutual funds harmonized with the UCITS directive; alternative investment funds and open..."
+    }
+  },
+  {
+    "id": "LDO.MI-2026-12-10",
+    "ticker": "LDO.MI",
+    "nombre": "Leonardo S.p.a.",
+    "estado": "abierta",
+    "fecha_entrada": "2026-12-10",
+    "precio_entrada": 56.28,
+    "acciones": 1.77683,
+    "invertido": 100.0,
+    "posicion_ranking": 19,
+    "tramo": "11-20",
+    "score": 49.9,
+    "potencial_pct": 18.6,
+    "tarjeta": {
+      "ticker": "LDO.MI",
+      "nombre_empresa": "Leonardo S.p.a.",
+      "isin": null,
+      "sector": "Industrials",
+      "score": 49.9,
+      "version_scoring": 33,
+      "precio_actual": 56.28,
+      "consenso": "buy",
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 4.0,
+        "pct_strong_buy": 36.8,
+        "pct_vender": 0.0,
+        "total_analistas": 19
+      },
+      "precio_objetivo_medio": 66.75263,
+      "dispersion_pct": 40.0,
+      "momentum_30d_pct": 10.9,
+      "momentum_5d_pct": 6.3,
+      "fuerza_relativa_pct": 12.8,
+      "regimen_mercado": "neutro",
+      "indice_referencia": "^STOXX50E",
+      "rsi_14": 86.9,
+      "tendencia_tecnica": "alcista",
+      "sma50": 49.93,
+      "sma200": 52.8,
+      "tendencia_analistas": "estable",
+      "catalizador_resultados": null,
+      "cotiza_en_euros": true,
+      "liquidez_dia": 83888501.06029129,
+      "volumen_relativo": 1.23,
+      "volatilidad_diaria_pct": 1.86,
+      "sesiones_hasta_stop": 45,
+      "distancia_max_52s_pct": -11.9,
+      "metodo_datos": "periodo_220d",
+      "noticias": {
+        "sentimiento_total": 3,
+        "titulares": [
+          {
+            "titulo": "La Empresa de Defensa Leonardo Sube un 17 % en 2026. ¿Es Recomendable su Compra? - Morningstar",
+            "fuente": "Morningstar",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "Fuerza Aérea del Perú y Leonardo suscriben contrato de cara a renovar el Programa de Soporte Logístico Integral para los C-27J Spartan - Defensa.com",
+            "fuente": "Defensa.com",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "Hanwha Systems partners with Leonardo to expand laser weapon exports - Chosunbiz",
+            "fuente": "Chosunbiz",
+            "sentimiento": 1
+          }
+        ]
+      },
+      "profundizacion": {
+        "sentimiento_adicional": 3,
+        "puntos_roe_sostenido": 1.68,
+        "verificado": true,
+        "ajuste": 0,
+        "titulares_adicionales": [
+          {
+            "titulo": "Leonardo eleva previsión de pedidos para 2026 tras sólido rendimiento - Investing.com España",
+            "fuente": "Investing.com España",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "La Empresa de Defensa Leonardo Sube un 17 % en 2026. ¿Es Recomendable su Compra? - Morningstar",
+            "fuente": "Morningstar",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "LEONARDO: BOARD OF DIRECTORS APPROVES H1 2026 RESULTS. NEW ORDERS € 16 BLN (+45% YOY), REVENUES € 10 BLN (+12%), EBITA € 780 MIL (+34%), FOCF € - 249 MIL (+39%). FY 2026 GUIDANCE UPGRADED ON ORDERS, EBITA AND - Leonardo S.p.A.",
+            "fuente": "Leonardo S.p.A.",
+            "sentimiento": 1
+          }
+        ]
+      },
+      "resumen_negocio": "Leonardo S.p.a., an industrial and technological company, engages in the helicopters, defense electronics and security, cyber security and solutions, aircraft, aerostructures, and space sectors in Italy, the United Kingdom, rest of Europe, the United States of America, and internationally."
     }
   }
 ]
