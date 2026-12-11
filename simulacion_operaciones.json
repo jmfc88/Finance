@@ -52962,7 +52962,7 @@
     "id": "FCT.MI-2026-11-13",
     "ticker": "FCT.MI",
     "nombre": "Fincantieri S.p.A.",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-11-13",
     "precio_entrada": 11.46,
     "acciones": 8.726003,
@@ -53029,13 +53029,97 @@
       },
       "profundizacion": null,
       "resumen_negocio": "Fincantieri S.p.A. operates in the shipbuilding industry worldwide. It operates through four segments: Shipbuilding; Offshore and Specialized Vessels; Underwater; and Equipment, Systems, and Infrastructure."
+    },
+    "precio_salida": 13.315,
+    "fecha_salida": "2026-12-11",
+    "sesiones": 20,
+    "motivo_salida": "plazo maximo",
+    "rentabilidad_bruta_pct": 16.19,
+    "rentabilidad_neta_pct": 14.19,
+    "resultado_neto_eur": 14.19,
+    "indice_pct": -6.44,
+    "vs_indice_pct": 20.63,
+    "rentabilidad_7d_pct": -2.62,
+    "exito": true,
+    "llego_al_objetivo": true,
+    "sesiones_hasta_equilibrio": 11,
+    "precio_equilibrio": 11.6892,
+    "estado_resultado": "beneficio",
+    "explicacion": "Dejo 14.19 EUR limpios: por encima del liston de los 5 EUR.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": 14.19,
+        "neto_pct": 14.19,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": -5.96,
+        "neto_pct": -5.96,
+        "sesiones": 3,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": -7.15,
+        "neto_pct": -7.15,
+        "sesiones": 5,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x4": {
+        "neto_eur": 14.19,
+        "neto_pct": 14.19,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "actual (8% / +5% / 5%)": {
+        "neto_eur": 14.19,
+        "neto_pct": 14.19,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "trailing suelto (7%)": {
+        "neto_eur": 14.19,
+        "neto_pct": 14.19,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "trailing pegado (3%)": {
+        "neto_eur": 14.0,
+        "neto_pct": 14.0,
+        "sesiones": 20,
+        "motivo": "trailing"
+      },
+      "arranca antes (+3%)": {
+        "neto_eur": 14.19,
+        "neto_pct": 14.19,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "arranca despues (+8%)": {
+        "neto_eur": 14.19,
+        "neto_pct": 14.19,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "stop corto (5%)": {
+        "neto_eur": -7.0,
+        "neto_pct": -7.0,
+        "sesiones": 5,
+        "motivo": "stop-loss"
+      },
+      "sin trailing, solo stop": {
+        "neto_eur": 14.19,
+        "neto_pct": 14.19,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      }
     }
   },
   {
     "id": "HUH1V.HE-2026-11-13",
     "ticker": "HUH1V.HE",
     "nombre": "Huhtamäki Oyj",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-11-13",
     "precio_entrada": 26.76,
     "acciones": 3.736921,
@@ -53102,6 +53186,90 @@
       },
       "profundizacion": null,
       "resumen_negocio": "Huhtamäki Oyj provides packaging solutions in the United States, Germany, the United Kingdom, India, Turkey, Australia, Thailand, Poland, South Africa, Spain, Finland, and internationally."
+    },
+    "precio_salida": 26.26,
+    "fecha_salida": "2026-12-11",
+    "sesiones": 20,
+    "motivo_salida": "plazo maximo",
+    "rentabilidad_bruta_pct": -1.87,
+    "rentabilidad_neta_pct": -3.87,
+    "resultado_neto_eur": -3.87,
+    "indice_pct": -6.44,
+    "vs_indice_pct": 2.57,
+    "rentabilidad_7d_pct": -1.64,
+    "exito": false,
+    "llego_al_objetivo": false,
+    "sesiones_hasta_equilibrio": null,
+    "precio_equilibrio": 27.2952,
+    "estado_resultado": "perdida",
+    "explicacion": "Aguanto un tiempo y acabo saltando el stop con perdida. La tesis tardo en romperse; puede ser el mercado y no la seleccion.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": -3.87,
+        "neto_pct": -3.87,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": -4.04,
+        "neto_pct": -4.04,
+        "sesiones": 4,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": -4.45,
+        "neto_pct": -4.45,
+        "sesiones": 4,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x4": {
+        "neto_eur": -3.87,
+        "neto_pct": -3.87,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "actual (8% / +5% / 5%)": {
+        "neto_eur": -3.87,
+        "neto_pct": -3.87,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "trailing suelto (7%)": {
+        "neto_eur": -3.87,
+        "neto_pct": -3.87,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "trailing pegado (3%)": {
+        "neto_eur": -3.87,
+        "neto_pct": -3.87,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "arranca antes (+3%)": {
+        "neto_eur": -3.87,
+        "neto_pct": -3.87,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "arranca despues (+8%)": {
+        "neto_eur": -3.87,
+        "neto_pct": -3.87,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "stop corto (5%)": {
+        "neto_eur": -3.87,
+        "neto_pct": -3.87,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "sin trailing, solo stop": {
+        "neto_eur": -3.87,
+        "neto_pct": -3.87,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      }
     }
   },
   {
@@ -53388,7 +53556,7 @@
     "id": "AVIO.MI-2026-11-13",
     "ticker": "AVIO.MI",
     "nombre": "Avio S.p.A.",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-11-13",
     "precio_entrada": 32.94,
     "acciones": 3.035823,
@@ -53477,6 +53645,90 @@
         ]
       },
       "resumen_negocio": "Avio S.p.A. designs, develops, produces, and integrates space launchers in Italy and internationally. The company involved in the design, development, and production of solid and liquid propulsion systems for launchers; design, development, and production of solid propulsion systems for tactical missiles; development, integration, and supply of complete light space launchers; research and development of new..."
+    },
+    "precio_salida": 41.1,
+    "fecha_salida": "2026-12-11",
+    "sesiones": 20,
+    "motivo_salida": "plazo maximo",
+    "rentabilidad_bruta_pct": 24.77,
+    "rentabilidad_neta_pct": 22.77,
+    "resultado_neto_eur": 22.77,
+    "indice_pct": -6.44,
+    "vs_indice_pct": 29.21,
+    "rentabilidad_7d_pct": 18.55,
+    "exito": true,
+    "llego_al_objetivo": true,
+    "sesiones_hasta_equilibrio": 2,
+    "precio_equilibrio": 33.5988,
+    "estado_resultado": "top",
+    "explicacion": "Ganancia grande. Esta es la que compensa a todas las demas.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": 22.77,
+        "neto_pct": 22.77,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": 22.77,
+        "neto_pct": 22.77,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": 22.77,
+        "neto_pct": 22.77,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "escalera + stop vol x4": {
+        "neto_eur": 22.77,
+        "neto_pct": 22.77,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "actual (8% / +5% / 5%)": {
+        "neto_eur": 22.77,
+        "neto_pct": 22.77,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "trailing suelto (7%)": {
+        "neto_eur": 22.77,
+        "neto_pct": 22.77,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "trailing pegado (3%)": {
+        "neto_eur": 22.77,
+        "neto_pct": 22.77,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "arranca antes (+3%)": {
+        "neto_eur": 22.77,
+        "neto_pct": 22.77,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "arranca despues (+8%)": {
+        "neto_eur": 22.77,
+        "neto_pct": 22.77,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "stop corto (5%)": {
+        "neto_eur": 22.77,
+        "neto_pct": 22.77,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "sin trailing, solo stop": {
+        "neto_eur": 22.77,
+        "neto_pct": 22.77,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      }
     }
   },
   {
@@ -53723,7 +53975,7 @@
     "id": "PUIG.MC-2026-11-16",
     "ticker": "PUIG.MC",
     "nombre": "Puig Brands, S.A.",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-11-16",
     "precio_entrada": 20.42,
     "acciones": 4.89716,
@@ -53790,6 +54042,54 @@
       },
       "profundizacion": null,
       "resumen_negocio": "Puig Brands, S.A. operates in the beauty and fashion industry in Europe, the Middle East, Africa, the Americas, and the Asia-Pacific. The company operates through three segments: Fragrance and Fashion, Makeup, and Skincare."
+    },
+    "precio_salida": 22.169,
+    "fecha_salida": "2026-12-11",
+    "sesiones": 19,
+    "motivo_salida": "stop subido",
+    "rentabilidad_bruta_pct": 8.57,
+    "rentabilidad_neta_pct": 6.57,
+    "resultado_neto_eur": 6.57,
+    "indice_pct": -5.87,
+    "vs_indice_pct": 12.44,
+    "rentabilidad_7d_pct": 0.49,
+    "exito": true,
+    "llego_al_objetivo": true,
+    "sesiones_hasta_equilibrio": 10,
+    "precio_equilibrio": 20.8284,
+    "estado_resultado": "beneficio",
+    "explicacion": "Dejo 6.57 EUR limpios: por encima del liston de los 5 EUR.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": 6.57,
+        "neto_pct": 6.57,
+        "sesiones": 19,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": -4.04,
+        "neto_pct": -4.04,
+        "sesiones": 2,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": -4.04,
+        "neto_pct": -4.04,
+        "sesiones": 2,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x4": {
+        "neto_eur": -5.17,
+        "neto_pct": -5.17,
+        "sesiones": 3,
+        "motivo": "stop inicial"
+      },
+      "trailing pegado (3%)": {
+        "neto_eur": 6.4,
+        "neto_pct": 6.4,
+        "sesiones": 19,
+        "motivo": "trailing"
+      }
     }
   },
   {
@@ -54862,7 +55162,7 @@
     "id": "PUB.PA-2026-11-18",
     "ticker": "PUB.PA",
     "nombre": "Publicis Groupe S.A.",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-11-18",
     "precio_entrada": 102.05,
     "acciones": 0.979912,
@@ -54929,6 +55229,54 @@
       },
       "profundizacion": null,
       "resumen_negocio": "Publicis Groupe S.A., together with its subsidiaries, provides marketing, communications, and digital business transformation services in North America, Europe, the Asia Pacific, Latin America, Africa, and the Middle East, and internationally."
+    },
+    "precio_salida": 105.1115,
+    "fecha_salida": "2026-12-11",
+    "sesiones": 17,
+    "motivo_salida": "stop subido",
+    "rentabilidad_bruta_pct": 3.0,
+    "rentabilidad_neta_pct": 1.0,
+    "resultado_neto_eur": 1.0,
+    "indice_pct": -2.91,
+    "vs_indice_pct": 3.91,
+    "rentabilidad_7d_pct": 0.59,
+    "exito": false,
+    "llego_al_objetivo": true,
+    "sesiones_hasta_equilibrio": 15,
+    "precio_equilibrio": 104.091,
+    "estado_resultado": "flojo",
+    "explicacion": "Acabo en positivo (1.00 EUR) pero sin llegar a los 5 EUR limpios. La escalera protegio la ganancia, aunque fuera pequena.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 17,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": -4.04,
+        "neto_pct": -4.04,
+        "sesiones": 2,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": -4.04,
+        "neto_pct": -4.04,
+        "sesiones": 2,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x4": {
+        "neto_eur": -5.29,
+        "neto_pct": -5.29,
+        "sesiones": 3,
+        "motivo": "stop inicial"
+      },
+      "trailing pegado (3%)": {
+        "neto_eur": 1.51,
+        "neto_pct": 1.51,
+        "sesiones": 16,
+        "motivo": "trailing"
+      }
     }
   },
   {
@@ -56301,7 +56649,7 @@
     "id": "BMED.MI-2026-11-20",
     "ticker": "BMED.MI",
     "nombre": "Banca Mediolanum S.p.A.",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-11-20",
     "precio_entrada": 21.56,
     "acciones": 4.638219,
@@ -56385,6 +56733,54 @@
         ]
       },
       "resumen_negocio": "Banca Mediolanum S.p.A. engages in the provision of various banking products and services in Italy. It offers current accounts; deposits products; and mortgage and personal loans."
+    },
+    "precio_salida": 20.2492,
+    "fecha_salida": "2026-12-11",
+    "sesiones": 15,
+    "motivo_salida": "stop inicial",
+    "rentabilidad_bruta_pct": -6.08,
+    "rentabilidad_neta_pct": -8.08,
+    "resultado_neto_eur": -8.08,
+    "indice_pct": 0.56,
+    "vs_indice_pct": -8.64,
+    "rentabilidad_7d_pct": 1.11,
+    "exito": false,
+    "llego_al_objetivo": false,
+    "sesiones_hasta_equilibrio": null,
+    "precio_equilibrio": 21.9912,
+    "estado_resultado": "perdida",
+    "explicacion": "Aguanto un tiempo y acabo saltando el stop con perdida. La tesis tardo en romperse; puede ser el mercado y no la seleccion.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": -8.08,
+        "neto_pct": -8.08,
+        "sesiones": 15,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": -4.49,
+        "neto_pct": -4.49,
+        "sesiones": 1,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": -5.39,
+        "neto_pct": -5.39,
+        "sesiones": 3,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x4": {
+        "neto_eur": -7.19,
+        "neto_pct": -7.19,
+        "sesiones": 15,
+        "motivo": "stop inicial"
+      },
+      "stop corto (5%)": {
+        "neto_eur": -7.0,
+        "neto_pct": -7.0,
+        "sesiones": 15,
+        "motivo": "stop-loss"
+      }
     }
   },
   {
@@ -56796,7 +57192,7 @@
     "id": "UNI.MI-2026-11-20",
     "ticker": "UNI.MI",
     "nombre": "Unipol Assicurazioni S.p.A.",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-11-20",
     "precio_entrada": 24.53,
     "acciones": 4.076641,
@@ -56869,6 +57265,78 @@
         "titulares_adicionales": []
       },
       "resumen_negocio": "Unipol Assicurazioni S.p.A., together with its subsidiaries, provides insurance products and services primarily in Italy. The company operates through Non-Life Insurance Business, Life Insurance Business, Banking Associates Business, and Other Business segments."
+    },
+    "precio_salida": 25.8877,
+    "fecha_salida": "2026-12-11",
+    "sesiones": 15,
+    "motivo_salida": "stop subido",
+    "rentabilidad_bruta_pct": 5.53,
+    "rentabilidad_neta_pct": 3.53,
+    "resultado_neto_eur": 3.53,
+    "indice_pct": 0.56,
+    "vs_indice_pct": 2.97,
+    "rentabilidad_7d_pct": 5.01,
+    "exito": false,
+    "llego_al_objetivo": true,
+    "sesiones_hasta_equilibrio": 8,
+    "precio_equilibrio": 25.0206,
+    "estado_resultado": "flojo",
+    "explicacion": "Acabo en positivo (3.53 EUR) pero sin llegar a los 5 EUR limpios. La escalera protegio la ganancia, aunque fuera pequena.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": 3.53,
+        "neto_pct": 3.53,
+        "sesiones": 15,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": 3.53,
+        "neto_pct": 3.53,
+        "sesiones": 15,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": 3.53,
+        "neto_pct": 3.53,
+        "sesiones": 15,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x4": {
+        "neto_eur": 3.53,
+        "neto_pct": 3.53,
+        "sesiones": 15,
+        "motivo": "stop subido"
+      },
+      "actual (8% / +5% / 5%)": {
+        "neto_eur": 1.87,
+        "neto_pct": 1.87,
+        "sesiones": 15,
+        "motivo": "trailing"
+      },
+      "trailing pegado (3%)": {
+        "neto_eur": 2.04,
+        "neto_pct": 2.04,
+        "sesiones": 9,
+        "motivo": "trailing"
+      },
+      "arranca antes (+3%)": {
+        "neto_eur": 1.87,
+        "neto_pct": 1.87,
+        "sesiones": 15,
+        "motivo": "trailing"
+      },
+      "arranca despues (+8%)": {
+        "neto_eur": 1.87,
+        "neto_pct": 1.87,
+        "sesiones": 15,
+        "motivo": "trailing"
+      },
+      "stop corto (5%)": {
+        "neto_eur": 1.87,
+        "neto_pct": 1.87,
+        "sesiones": 15,
+        "motivo": "trailing"
+      }
     }
   },
   {
@@ -57528,7 +57996,7 @@
     "id": "AKZA.AS-2026-11-20",
     "ticker": "AKZA.AS",
     "nombre": "Akzo Nobel N.V.",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-11-20",
     "precio_entrada": 60.1,
     "acciones": 1.663894,
@@ -57595,6 +58063,54 @@
       },
       "profundizacion": null,
       "resumen_negocio": "Akzo Nobel N.V. produces and sells paints and coatings worldwide. It operates through Decorative Paints and Performance Coatings segments. The company offers decorative paints, including paints, enamels, varnishes, and surface preparation products; and a range of mixing machines, color concepts and advice, and training for applicators."
+    },
+    "precio_salida": 65.2476,
+    "fecha_salida": "2026-12-11",
+    "sesiones": 15,
+    "motivo_salida": "stop subido",
+    "rentabilidad_bruta_pct": 8.57,
+    "rentabilidad_neta_pct": 6.57,
+    "resultado_neto_eur": 6.57,
+    "indice_pct": 0.56,
+    "vs_indice_pct": 6.01,
+    "rentabilidad_7d_pct": 8.02,
+    "exito": true,
+    "llego_al_objetivo": true,
+    "sesiones_hasta_equilibrio": 6,
+    "precio_equilibrio": 61.302,
+    "estado_resultado": "beneficio",
+    "explicacion": "Dejo 6.57 EUR limpios: por encima del liston de los 5 EUR.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": 6.57,
+        "neto_pct": 6.57,
+        "sesiones": 15,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": 6.57,
+        "neto_pct": 6.57,
+        "sesiones": 15,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": 6.57,
+        "neto_pct": 6.57,
+        "sesiones": 15,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x4": {
+        "neto_eur": 6.57,
+        "neto_pct": 6.57,
+        "sesiones": 15,
+        "motivo": "stop subido"
+      },
+      "trailing pegado (3%)": {
+        "neto_eur": 7.56,
+        "neto_pct": 7.56,
+        "sesiones": 14,
+        "motivo": "trailing"
+      }
     }
   },
   {
@@ -58398,7 +58914,7 @@
     "id": "MT.AS-2026-11-25",
     "ticker": "MT.AS",
     "nombre": "ArcelorMittal S.A.",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-11-25",
     "precio_entrada": 50.26,
     "acciones": 1.989654,
@@ -58465,13 +58981,91 @@
       },
       "profundizacion": null,
       "resumen_negocio": "ArcelorMittal S.A., together with its subsidiaries, operates as integrated steel and mining companies in the Americas, Europe, Asia, and Africa. It offers semi-finished flat products, including slabs; finished flat products comprising plates, hot- and cold-rolled coils and sheets, hot-dipped and electro-galvanized coils and sheets, tinplate, and color coated coils and sheets; semi-finished long products, such as..."
+    },
+    "precio_salida": 55.8338,
+    "fecha_salida": "2026-12-11",
+    "sesiones": 12,
+    "motivo_salida": "stop subido",
+    "rentabilidad_bruta_pct": 11.09,
+    "rentabilidad_neta_pct": 9.09,
+    "resultado_neto_eur": 9.09,
+    "indice_pct": 1.37,
+    "vs_indice_pct": 7.72,
+    "rentabilidad_7d_pct": 12.77,
+    "exito": true,
+    "llego_al_objetivo": true,
+    "sesiones_hasta_equilibrio": 2,
+    "precio_equilibrio": 51.2652,
+    "estado_resultado": "beneficio",
+    "explicacion": "Dejo 9.09 EUR limpios: por encima del liston de los 5 EUR.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": 9.09,
+        "neto_pct": 9.09,
+        "sesiones": 12,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": 9.09,
+        "neto_pct": 9.09,
+        "sesiones": 12,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": 9.09,
+        "neto_pct": 9.09,
+        "sesiones": 12,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x4": {
+        "neto_eur": 9.09,
+        "neto_pct": 9.09,
+        "sesiones": 12,
+        "motivo": "stop subido"
+      },
+      "actual (8% / +5% / 5%)": {
+        "neto_eur": 7.48,
+        "neto_pct": 7.48,
+        "sesiones": 12,
+        "motivo": "trailing"
+      },
+      "trailing suelto (7%)": {
+        "neto_eur": 5.17,
+        "neto_pct": 5.17,
+        "sesiones": 12,
+        "motivo": "trailing"
+      },
+      "trailing pegado (3%)": {
+        "neto_eur": 7.74,
+        "neto_pct": 7.74,
+        "sesiones": 7,
+        "motivo": "trailing"
+      },
+      "arranca antes (+3%)": {
+        "neto_eur": 7.48,
+        "neto_pct": 7.48,
+        "sesiones": 12,
+        "motivo": "trailing"
+      },
+      "arranca despues (+8%)": {
+        "neto_eur": 7.48,
+        "neto_pct": 7.48,
+        "sesiones": 12,
+        "motivo": "trailing"
+      },
+      "stop corto (5%)": {
+        "neto_eur": 7.48,
+        "neto_pct": 7.48,
+        "sesiones": 12,
+        "motivo": "trailing"
+      }
     }
   },
   {
     "id": "VALMT.HE-2026-11-25",
     "ticker": "VALMT.HE",
     "nombre": "Valmet Oyj",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-11-25",
     "precio_entrada": 27.24,
     "acciones": 3.671072,
@@ -58538,6 +59132,54 @@
       },
       "profundizacion": null,
       "resumen_negocio": "Valmet Oyj develops and supplies process technologies, automation, and services for the pulp, paper, and energy industries in North America, Latin America, EMEA, China, and Asia-Pacific."
+    },
+    "precio_salida": 28.0572,
+    "fecha_salida": "2026-12-11",
+    "sesiones": 12,
+    "motivo_salida": "stop subido",
+    "rentabilidad_bruta_pct": 3.0,
+    "rentabilidad_neta_pct": 1.0,
+    "resultado_neto_eur": 1.0,
+    "indice_pct": 1.37,
+    "vs_indice_pct": -0.37,
+    "rentabilidad_7d_pct": 4.7,
+    "exito": false,
+    "llego_al_objetivo": false,
+    "sesiones_hasta_equilibrio": null,
+    "precio_equilibrio": 27.7848,
+    "estado_resultado": "flojo",
+    "explicacion": "Acabo en positivo (1.00 EUR) pero sin llegar a los 5 EUR limpios. La escalera protegio la ganancia, aunque fuera pequena.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 12,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 12,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 12,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x4": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 12,
+        "motivo": "stop subido"
+      },
+      "trailing pegado (3%)": {
+        "neto_eur": 0.27,
+        "neto_pct": 0.27,
+        "sesiones": 12,
+        "motivo": "trailing"
+      }
     }
   },
   {
@@ -59973,7 +60615,7 @@
     "id": "SAN.MC-2026-11-27",
     "ticker": "SAN.MC",
     "nombre": "Banco Santander, S.A.",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-11-27",
     "precio_entrada": 10.902,
     "acciones": 9.172629,
@@ -60040,6 +60682,48 @@
       },
       "profundizacion": null,
       "resumen_negocio": "Banco Santander, S.A. provides various financial products and services to individuals, small and medium-sized enterprises, large corporations, and public entities worldwide. The company operates through five segments: Retail & Commercial Banking, Digital Consumer Bank, Corporate & Investment Banking, Wealth Management & Insurance, and Payments."
+    },
+    "precio_salida": 10.2392,
+    "fecha_salida": "2026-12-11",
+    "sesiones": 10,
+    "motivo_salida": "stop inicial",
+    "rentabilidad_bruta_pct": -6.08,
+    "rentabilidad_neta_pct": -8.08,
+    "resultado_neto_eur": -8.08,
+    "indice_pct": -1.87,
+    "vs_indice_pct": -6.21,
+    "rentabilidad_7d_pct": -2.66,
+    "exito": false,
+    "llego_al_objetivo": false,
+    "sesiones_hasta_equilibrio": null,
+    "precio_equilibrio": 11.12,
+    "estado_resultado": "perdida",
+    "explicacion": "Aguanto un tiempo y acabo saltando el stop con perdida. La tesis tardo en romperse; puede ser el mercado y no la seleccion.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": -8.08,
+        "neto_pct": -8.08,
+        "sesiones": 10,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": -6.41,
+        "neto_pct": -6.41,
+        "sesiones": 10,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": -7.7,
+        "neto_pct": -7.7,
+        "sesiones": 10,
+        "motivo": "stop inicial"
+      },
+      "stop corto (5%)": {
+        "neto_eur": -7.0,
+        "neto_pct": -7.0,
+        "sesiones": 10,
+        "motivo": "stop-loss"
+      }
     }
   },
   {
@@ -60334,7 +61018,7 @@
     "id": "SAMPO.HE-2026-11-30",
     "ticker": "SAMPO.HE",
     "nombre": "Sampo Oyj",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-11-30",
     "precio_entrada": 10.04,
     "acciones": 9.960159,
@@ -60401,6 +61085,48 @@
       },
       "profundizacion": null,
       "resumen_negocio": "Sampo Oyj, together with its subsidiaries, provides non-life insurance products and services in Finland, Sweden, Norway, Denmark, Estonia, Lithuania, Latvia, Spain, Gibraltar, Germany, the Netherlands, France, and the United Kingdom."
+    },
+    "precio_salida": 10.3412,
+    "fecha_salida": "2026-12-10",
+    "sesiones": 8,
+    "motivo_salida": "stop subido",
+    "rentabilidad_bruta_pct": 3.0,
+    "rentabilidad_neta_pct": 1.0,
+    "resultado_neto_eur": 1.0,
+    "indice_pct": 0.47,
+    "vs_indice_pct": 0.53,
+    "rentabilidad_7d_pct": 4.33,
+    "exito": false,
+    "llego_al_objetivo": false,
+    "sesiones_hasta_equilibrio": null,
+    "precio_equilibrio": 10.2408,
+    "estado_resultado": "flojo",
+    "explicacion": "Acabo en positivo (1.00 EUR) pero sin llegar a los 5 EUR limpios. La escalera protegio la ganancia, aunque fuera pequena.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 8,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 8,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 8,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x4": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 8,
+        "motivo": "stop subido"
+      }
     }
   },
   {
@@ -60881,7 +61607,7 @@
     "id": "CAP.PA-2026-12-03",
     "ticker": "CAP.PA",
     "nombre": "Capgemini SE",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-12-03",
     "precio_entrada": 121.4,
     "acciones": 0.823723,
@@ -60970,6 +61696,72 @@
         ]
       },
       "resumen_negocio": "Capgemini SE, together with its subsidiaries, provides consulting, digital transformation, technology, and engineering services primarily in North America, France, the United Kingdom, Ireland, the rest of Europe, the Asia-Pacific, and Latin America."
+    },
+    "precio_salida": 125.042,
+    "fecha_salida": "2026-12-11",
+    "sesiones": 6,
+    "motivo_salida": "stop subido",
+    "rentabilidad_bruta_pct": 3.0,
+    "rentabilidad_neta_pct": 1.0,
+    "resultado_neto_eur": 1.0,
+    "indice_pct": -3.95,
+    "vs_indice_pct": 4.95,
+    "rentabilidad_7d_pct": null,
+    "exito": false,
+    "llego_al_objetivo": true,
+    "sesiones_hasta_equilibrio": 2,
+    "precio_equilibrio": 123.828,
+    "estado_resultado": "flojo",
+    "explicacion": "Acabo en positivo (1.00 EUR) pero sin llegar a los 5 EUR limpios. La escalera protegio la ganancia, aunque fuera pequena.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 6,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 6,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 6,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x4": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 6,
+        "motivo": "stop subido"
+      },
+      "actual (8% / +5% / 5%)": {
+        "neto_eur": -0.19,
+        "neto_pct": -0.19,
+        "sesiones": 6,
+        "motivo": "trailing"
+      },
+      "trailing pegado (3%)": {
+        "neto_eur": 1.95,
+        "neto_pct": 1.95,
+        "sesiones": 5,
+        "motivo": "trailing"
+      },
+      "arranca antes (+3%)": {
+        "neto_eur": -0.19,
+        "neto_pct": -0.19,
+        "sesiones": 6,
+        "motivo": "trailing"
+      },
+      "stop corto (5%)": {
+        "neto_eur": -0.19,
+        "neto_pct": -0.19,
+        "sesiones": 6,
+        "motivo": "trailing"
+      }
     }
   },
   {
@@ -61557,7 +62349,7 @@
     "id": "DSFIR.AS-2026-12-03",
     "ticker": "DSFIR.AS",
     "nombre": "DSM-Firmenich AG",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-12-03",
     "precio_entrada": 110.4,
     "acciones": 0.905797,
@@ -61624,6 +62416,54 @@
       },
       "profundizacion": null,
       "resumen_negocio": "DSM-Firmenich AG provides nutrition, health, and beauty solutions in Switzerland, the Netherlands, rest of Europe, the Middle East and Africa, North America, Latin America, China, and rest of Asia."
+    },
+    "precio_salida": 113.712,
+    "fecha_salida": "2026-12-11",
+    "sesiones": 6,
+    "motivo_salida": "stop subido",
+    "rentabilidad_bruta_pct": 3.0,
+    "rentabilidad_neta_pct": 1.0,
+    "resultado_neto_eur": 1.0,
+    "indice_pct": -3.95,
+    "vs_indice_pct": 4.95,
+    "rentabilidad_7d_pct": null,
+    "exito": false,
+    "llego_al_objetivo": true,
+    "sesiones_hasta_equilibrio": 4,
+    "precio_equilibrio": 112.608,
+    "estado_resultado": "flojo",
+    "explicacion": "Acabo en positivo (1.00 EUR) pero sin llegar a los 5 EUR limpios. La escalera protegio la ganancia, aunque fuera pequena.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 6,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 6,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 6,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x4": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 6,
+        "motivo": "stop subido"
+      },
+      "trailing pegado (3%)": {
+        "neto_eur": 1.37,
+        "neto_pct": 1.37,
+        "sesiones": 6,
+        "motivo": "trailing"
+      }
     }
   },
   {
@@ -63898,7 +64738,7 @@
     "id": "TEN.MI-2026-12-09",
     "ticker": "TEN.MI",
     "nombre": "Tenaris S.A.",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-12-09",
     "precio_entrada": 26.92,
     "acciones": 3.71471,
@@ -63965,6 +64805,48 @@
       },
       "profundizacion": null,
       "resumen_negocio": "Tenaris S.A., together with its subsidiaries, manufactures and supplies steel pipe products and related services for the energy industry and other industrial applications in North America, South America, Europe, the Middle East and Africa, and the Asia Pacific."
+    },
+    "precio_salida": 27.7276,
+    "fecha_salida": "2026-12-11",
+    "sesiones": 2,
+    "motivo_salida": "stop subido",
+    "rentabilidad_bruta_pct": 3.0,
+    "rentabilidad_neta_pct": 1.0,
+    "resultado_neto_eur": 1.0,
+    "indice_pct": -3.78,
+    "vs_indice_pct": 4.78,
+    "rentabilidad_7d_pct": null,
+    "exito": false,
+    "llego_al_objetivo": false,
+    "sesiones_hasta_equilibrio": null,
+    "precio_equilibrio": 27.4584,
+    "estado_resultado": "flojo",
+    "explicacion": "Acabo en positivo (1.00 EUR) pero sin llegar a los 5 EUR limpios. La escalera protegio la ganancia, aunque fuera pequena.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 2,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 2,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 2,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x4": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 2,
+        "motivo": "stop subido"
+      }
     }
   },
   {
@@ -64700,6 +65582,79 @@
         ]
       },
       "resumen_negocio": "Genesis Minerals Limited engages in the gold mining, project development, and exploration activities in Western Australia. Its flagship project is the Tower Hill project located in Leonora district."
+    }
+  },
+  {
+    "id": "NTGY.MC-2026-12-11",
+    "ticker": "NTGY.MC",
+    "nombre": "Naturgy Energy Group, S.A.",
+    "estado": "abierta",
+    "fecha_entrada": "2026-12-11",
+    "precio_entrada": 31.92,
+    "acciones": 3.132832,
+    "invertido": 100.0,
+    "posicion_ranking": 28,
+    "tramo": "21-30",
+    "score": 40.7,
+    "potencial_pct": -0.2,
+    "tarjeta": {
+      "ticker": "NTGY.MC",
+      "nombre_empresa": "Naturgy Energy Group, S.A.",
+      "isin": null,
+      "sector": "Utilities",
+      "score": 40.7,
+      "version_scoring": 33,
+      "precio_actual": 31.92,
+      "consenso": "buy",
+      "consenso_real": {
+        "excluida": false,
+        "empujon": -5.2,
+        "pct_strong_buy": 22.2,
+        "pct_vender": 11.1,
+        "total_analistas": 18
+      },
+      "precio_objetivo_medio": 31.84333,
+      "dispersion_pct": 46.1,
+      "momentum_30d_pct": 4.1,
+      "momentum_5d_pct": 0.6,
+      "fuerza_relativa_pct": 10.5,
+      "regimen_mercado": "adverso",
+      "indice_referencia": "^STOXX50E",
+      "rsi_14": 78.6,
+      "tendencia_tecnica": "alcista",
+      "sma50": 30.17,
+      "sma200": 27.84,
+      "tendencia_analistas": "estable",
+      "catalizador_resultados": null,
+      "cotiza_en_euros": true,
+      "liquidez_dia": 34843354.618927,
+      "volumen_relativo": 0.93,
+      "volatilidad_diaria_pct": 0.97,
+      "sesiones_hasta_stop": 166,
+      "distancia_max_52s_pct": -1.2,
+      "metodo_datos": "periodo_220d",
+      "noticias": {
+        "sentimiento_total": 5,
+        "titulares": [
+          {
+            "titulo": "Las acciones de Naturgy suben tras elevar su objetivo anual - XTB.com",
+            "fuente": "XTB.com",
+            "sentimiento": 2
+          },
+          {
+            "titulo": "Naturgy planea una inversión de 300 millones de euros para expandir y modernizar la red de gas en un estado mexicano. - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "Naturgy Energy S A : UFD mejora la calidad del suministro eléctrico en Castro de Beiro, en el Concello de Ourense, con una inversión de 100.000 euros - MarketScreener España",
+            "fuente": "MarketScreener España",
+            "sentimiento": 1
+          }
+        ]
+      },
+      "profundizacion": null,
+      "resumen_negocio": "Naturgy Energy Group, S.A., together with its subsidiaries, engages in the supply, liquefaction, regasification, transport, storage, distribution, and sale of gas. It operates through Distribution Networks and Energy Markets segments."
     }
   }
 ]
