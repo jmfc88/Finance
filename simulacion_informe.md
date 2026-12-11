@@ -1,10 +1,10 @@
 # Simulacion en paralelo
 
-Actualizado: 2026-12-11 09:15 · dia 110 de ejecucion
+Actualizado: 2026-12-11 10:56 · dia 110 de ejecucion
 Proxima revision de ponderacion en 10 dias.
 
-- Operaciones cerradas: **465**
-- Operaciones abiertas: 51
+- Operaciones cerradas: **468**
+- Operaciones abiertas: 53
 
 ## Como acabaron
 
@@ -14,16 +14,16 @@ Proxima revision de ponderacion en 10 dias.
 | beneficio | 24 | 5% | +8.67 EUR |
 | flojo | 210 | 45% | +1.36 EUR |
 | plano | 24 | 5% | -1.72 EUR |
-| perdida | 110 | 24% | -7.27 EUR |
-| nefasta | 91 | 20% | -7.48 EUR |
+| perdida | 113 | 24% | -7.29 EUR |
+| nefasta | 91 | 19% | -7.48 EUR |
 
 ## Por tramo del ranking
 
 | Franja | Ops | Media neta | Con 5 EUR+ | Llegaron al suelo | Sesiones |
 |---|---|---|---|---|---|---|
 | 1-10 | 88 | -2.08% | 5/88 (6%) | 17/88 | 9 |
-| 11-20 | 117 | -2.12% | 9/117 (8%) | 22/117 | 9 |
-| 21-30 | 260 | -1.89% | 16/260 (6%) | 51/260 | 9 |
+| 11-20 | 118 | -2.17% | 9/118 (8%) | 22/118 | 9 |
+| 21-30 | 262 | -1.94% | 16/262 (6%) | 51/262 | 9 |
 
 ## Contra el indice
 
@@ -34,10 +34,10 @@ un 3% es un desastre. El numero suelto no significa nada.
 | Franja | Ops | Operacion | Indice | Diferencia | Ganan al indice |
 |---|---|---|---|---|---|
 | 1-10 | 43 | -1.58% | -0.33% | **-1.24%** | 15/43 (35%) |
-| 11-20 | 67 | -0.97% | -0.61% | **-0.37%** | 35/67 (52%) |
-| 21-30 | 168 | -0.39% | -0.58% | **+0.19%** | 88/168 (52%) |
+| 11-20 | 68 | -1.08% | -0.63% | **-0.45%** | 35/68 (51%) |
+| 21-30 | 170 | -0.48% | -0.60% | **+0.12%** | 88/170 (52%) |
 
-**En conjunto:** -0.71% de media frente a -0.55% del indice, una diferencia de **-0.17%**. 138 de 278 operaciones (50%) batieron a su indice.
+**En conjunto:** -0.79% de media frente a -0.57% del indice, una diferencia de **-0.23%**. 138 de 281 operaciones (49%) batieron a su indice.
 
 La seleccion NO esta aportando: habria salido mejor comprar el
 indice. Aqui si toca revisar la ponderacion del scoring.
@@ -56,17 +56,17 @@ Todas sobre las MISMAS operaciones y los mismos dias.
 
 | Regla | Media | Ops | Total | Aciertos | Peor |
 |---|---|---|---|---|---|
-| escalera + stop vol x4 | -0.45% | 251 | -113.98 EUR | 23/251 | -10.91 EUR |
+| escalera + stop vol x4 | -0.53% | 254 | -134.46 EUR | 23/254 | -10.91 EUR |
 | trailing pegado (3%) | -0.62% | 187 | -115.19 EUR | 27/187 | -10.00 EUR |
-| escalera + stop vol x2.5 | -1.43% | 285 | -406.20 EUR | 18/285 | -10.63 EUR |
-| escalera + stop vol x3 | -1.54% | 280 | -430.62 EUR | 18/280 | -12.76 EUR |
+| escalera + stop vol x2.5 | -1.46% | 288 | -419.69 EUR | 18/288 | -10.63 EUR |
+| escalera + stop vol x3 | -1.58% | 283 | -445.99 EUR | 18/283 | -12.76 EUR |
 | actual (8% / +5% / 5%) | -1.96% | 140 | -274.89 EUR | 20/140 | -10.00 EUR |
-| LA REAL (escalera 25/08) | -1.98% | 465 | -922.33 EUR | 30/465 | -8.08 EUR |
+| LA REAL (escalera 25/08) | -2.02% | 468 | -946.57 EUR | 30/468 | -8.08 EUR |
 | arranca despues (+8%) | -2.05% | 128 | -262.97 EUR | 20/128 | -10.00 EUR |
 | arranca antes (+3%) | -2.08% | 151 | -313.65 EUR | 20/151 | -10.00 EUR |
 | trailing suelto (7%) | -2.61% | 124 | -323.56 EUR | 18/124 | -10.00 EUR |
 | sin trailing, solo stop | -2.94% | 116 | -340.93 EUR | 15/116 | -10.00 EUR |
-| stop corto (5%) | -4.45% | 284 | -1262.99 EUR | 17/284 | -7.00 EUR |
+| stop corto (5%) | -4.47% | 287 | -1283.99 EUR | 17/287 | -7.00 EUR |
 
 **Como leerlo:** se ordena por MEDIA por operacion, que es lo unico
 comparable: cada regla cierra un numero distinto de operaciones, asi
@@ -77,9 +77,9 @@ compensar.
 
 ## Conjunto
 
-- Media neta: **-1.98%**
-- Aciertos (>= 5 EUR limpios): 30/465 (6%)
-- Resultado acumulado ficticio: -922.33 EUR sobre 465 x 100 EUR
+- Media neta: **-2.02%**
+- Aciertos (>= 5 EUR limpios): 30/468 (6%)
+- Resultado acumulado ficticio: -946.57 EUR sobre 468 x 100 EUR
 
 ## Analisis por factor
 
@@ -89,55 +89,55 @@ predice; si va peor, esta restando.
 
 | Factor | Grupo | Ops | Media | Buenas | Malas |
 |---|---|---|---|---|---|---|
-| nota global | bajo | 155 | -1.15 EUR | 6% | 31% |
-| nota global | medio | 155 | -2.39 EUR | 6% | 47% |
-| nota global | alto | 155 | -2.41 EUR | 6% | 52% |
-| puesto en el ranking | bajo | 155 | -2.25 EUR | 6% | 49% |
-| puesto en el ranking | medio | 155 | -1.83 EUR | 7% | 42% |
-| puesto en el ranking | alto | 155 | -1.87 EUR | 6% | 39% |
-| potencial hasta objetivo | bajo | 155 | -2.39 EUR | 6% | 43% |
-| potencial hasta objetivo | medio | 155 | -2.37 EUR | 4% | 46% |
-| potencial hasta objetivo | alto | 155 | -1.19 EUR | 10% | 40% |
-| dispersion | bajo | 155 | -2.09 EUR | 6% | 46% |
-| dispersion | medio | 155 | -2.11 EUR | 7% | 45% |
-| dispersion | alto | 155 | -1.75 EUR | 6% | 39% |
-| % compra fuerte | bajo | 146 | -1.83 EUR | 5% | 40% |
-| % compra fuerte | medio | 146 | -1.89 EUR | 8% | 45% |
-| % compra fuerte | alto | 147 | -2.20 EUR | 5% | 43% |
-| momentum 30d | bajo | 155 | -1.95 EUR | 6% | 43% |
-| momentum 30d | medio | 155 | -1.87 EUR | 10% | 44% |
-| momentum 30d | alto | 155 | -2.13 EUR | 3% | 43% |
-| fuerza relativa | bajo | 155 | -2.44 EUR | 6% | 50% |
-| fuerza relativa | medio | 155 | -1.72 EUR | 9% | 41% |
-| fuerza relativa | alto | 155 | -1.79 EUR | 4% | 38% |
-| RSI | bajo | 155 | -1.85 EUR | 8% | 45% |
-| RSI | medio | 155 | -2.08 EUR | 8% | 46% |
-| RSI | alto | 155 | -2.03 EUR | 3% | 39% |
-| volumen relativo | bajo | 149 | -1.61 EUR | 10% | 43% |
-| volumen relativo | medio | 149 | -2.09 EUR | 3% | 40% |
-| volumen relativo | alto | 150 | -2.12 EUR | 6% | 43% |
-| volatilidad | bajo | 149 | -1.33 EUR | 7% | 34% |
-| volatilidad | medio | 149 | -2.27 EUR | 6% | 44% |
-| volatilidad | alto | 150 | -2.22 EUR | 6% | 47% |
-| liquidez | bajo | 149 | -2.30 EUR | 6% | 46% |
-| liquidez | medio | 149 | -1.39 EUR | 7% | 38% |
-| liquidez | alto | 150 | -2.14 EUR | 6% | 42% |
-| distancia max 52s | bajo | 149 | -1.15 EUR | 9% | 38% |
-| distancia max 52s | medio | 149 | -2.04 EUR | 5% | 43% |
-| distancia max 52s | alto | 150 | -2.63 EUR | 5% | 45% |
-| consenso | buy | 332 | -2.10 EUR | 6% | 42% |
+| nota global | bajo | 156 | -1.19 EUR | 6% | 31% |
+| nota global | medio | 156 | -2.49 EUR | 6% | 48% |
+| nota global | alto | 156 | -2.39 EUR | 6% | 51% |
+| puesto en el ranking | bajo | 156 | -2.29 EUR | 6% | 49% |
+| puesto en el ranking | medio | 156 | -1.87 EUR | 7% | 42% |
+| puesto en el ranking | alto | 156 | -1.91 EUR | 6% | 39% |
+| potencial hasta objetivo | bajo | 156 | -2.37 EUR | 6% | 43% |
+| potencial hasta objetivo | medio | 156 | -2.47 EUR | 4% | 47% |
+| potencial hasta objetivo | alto | 156 | -1.23 EUR | 10% | 40% |
+| dispersion | bajo | 156 | -2.18 EUR | 6% | 47% |
+| dispersion | medio | 156 | -2.10 EUR | 7% | 44% |
+| dispersion | alto | 156 | -1.79 EUR | 6% | 39% |
+| % compra fuerte | bajo | 147 | -1.88 EUR | 5% | 41% |
+| % compra fuerte | medio | 147 | -2.00 EUR | 8% | 46% |
+| % compra fuerte | alto | 148 | -2.18 EUR | 5% | 43% |
+| momentum 30d | bajo | 156 | -1.99 EUR | 6% | 44% |
+| momentum 30d | medio | 156 | -2.00 EUR | 9% | 45% |
+| momentum 30d | alto | 156 | -2.07 EUR | 4% | 42% |
+| fuerza relativa | bajo | 156 | -2.43 EUR | 6% | 50% |
+| fuerza relativa | medio | 156 | -1.87 EUR | 9% | 43% |
+| fuerza relativa | alto | 156 | -1.77 EUR | 4% | 38% |
+| RSI | bajo | 156 | -1.83 EUR | 8% | 45% |
+| RSI | medio | 156 | -2.23 EUR | 8% | 47% |
+| RSI | alto | 156 | -2.01 EUR | 3% | 38% |
+| volumen relativo | bajo | 150 | -1.65 EUR | 10% | 43% |
+| volumen relativo | medio | 150 | -2.19 EUR | 3% | 41% |
+| volumen relativo | alto | 151 | -2.10 EUR | 6% | 42% |
+| volatilidad | bajo | 150 | -1.38 EUR | 7% | 35% |
+| volatilidad | medio | 150 | -2.31 EUR | 6% | 45% |
+| volatilidad | alto | 151 | -2.26 EUR | 6% | 48% |
+| liquidez | bajo | 150 | -2.34 EUR | 6% | 46% |
+| liquidez | medio | 150 | -1.37 EUR | 7% | 38% |
+| liquidez | alto | 151 | -2.23 EUR | 6% | 43% |
+| distancia max 52s | bajo | 150 | -1.20 EUR | 9% | 39% |
+| distancia max 52s | medio | 150 | -2.08 EUR | 5% | 43% |
+| distancia max 52s | alto | 151 | -2.66 EUR | 5% | 45% |
+| consenso | buy | 335 | -2.16 EUR | 6% | 43% |
 | consenso | strong_buy | 133 | -1.68 EUR | 8% | 46% |
-| tendencia tecnica | alcista | 233 | -2.29 EUR | 6% | 44% |
-| tendencia tecnica | mixta | 130 | -2.18 EUR | 5% | 46% |
+| tendencia tecnica | alcista | 234 | -2.31 EUR | 6% | 44% |
+| tendencia tecnica | mixta | 132 | -2.27 EUR | 5% | 47% |
 | tendencia tecnica | bajista | 102 | -1.03 EUR | 10% | 37% |
 | tendencia analistas | mejorando | 206 | -1.98 EUR | 7% | 44% |
-| tendencia analistas | estable | 158 | -2.44 EUR | 7% | 48% |
+| tendencia analistas | estable | 160 | -2.52 EUR | 7% | 49% |
 | tendencia analistas | empeorando | 18 | -2.35 EUR | 6% | 50% |
-| regimen de mercado | neutro | 191 | -1.93 EUR | 8% | 43% |
-| regimen de mercado | adverso | 159 | -1.05 EUR | 7% | 32% |
+| regimen de mercado | neutro | 192 | -1.96 EUR | 8% | 43% |
+| regimen de mercado | adverso | 161 | -1.14 EUR | 7% | 33% |
 | regimen de mercado | favorable | 115 | -3.36 EUR | 3% | 59% |
 | catalizador | con catalizador | 17 | -1.74 EUR | 6% | 35% |
-| catalizador | sin catalizador | 448 | -1.99 EUR | 6% | 44% |
+| catalizador | sin catalizador | 451 | -2.03 EUR | 6% | 44% |
 
 ### Que factor separa mas
 
@@ -146,17 +146,17 @@ es mejor. Negativo = el factor esta al reves y penaliza acertar.
 
 | Factor | Bajo | Alto | Diferencia |
 |---|---|---|---|
-| potencial hasta objetivo | -2.39 | -1.19 | **+1.21 EUR** |
-| fuerza relativa | -2.44 | -1.79 | **+0.65 EUR** |
-| puesto en el ranking | -2.25 | -1.87 | **+0.38 EUR** |
-| dispersion | -2.09 | -1.75 | **+0.34 EUR** |
-| liquidez | -2.30 | -2.14 | **+0.17 EUR** |
-| momentum 30d | -1.95 | -2.13 | **-0.18 EUR** |
-| RSI | -1.85 | -2.03 | **-0.18 EUR** |
-| % compra fuerte | -1.83 | -2.20 | **-0.37 EUR** |
-| volumen relativo | -1.61 | -2.12 | **-0.51 EUR** |
-| volatilidad | -1.33 | -2.22 | **-0.89 EUR** |
-| nota global | -1.15 | -2.41 | **-1.26 EUR** |
-| distancia max 52s | -1.15 | -2.63 | **-1.48 EUR** |
+| potencial hasta objetivo | -2.37 | -1.23 | **+1.14 EUR** |
+| fuerza relativa | -2.43 | -1.77 | **+0.66 EUR** |
+| dispersion | -2.18 | -1.79 | **+0.39 EUR** |
+| puesto en el ranking | -2.29 | -1.91 | **+0.38 EUR** |
+| liquidez | -2.34 | -2.23 | **+0.10 EUR** |
+| momentum 30d | -1.99 | -2.07 | **-0.08 EUR** |
+| RSI | -1.83 | -2.01 | **-0.18 EUR** |
+| % compra fuerte | -1.88 | -2.18 | **-0.30 EUR** |
+| volumen relativo | -1.65 | -2.10 | **-0.45 EUR** |
+| volatilidad | -1.38 | -2.26 | **-0.89 EUR** |
+| nota global | -1.19 | -2.39 | **-1.20 EUR** |
+| distancia max 52s | -1.20 | -2.66 | **-1.47 EUR** |
 
 Los de arriba merecen MAS peso; los de abajo, menos o al reves.
