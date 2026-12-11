@@ -60046,7 +60046,7 @@
     "id": "GMD.AX-2026-11-30",
     "ticker": "GMD.AX",
     "nombre": "Genesis Minerals Limited",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-11-30",
     "precio_entrada": 6.82,
     "acciones": 14.662757,
@@ -60113,6 +60113,78 @@
       },
       "profundizacion": null,
       "resumen_negocio": "Genesis Minerals Limited engages in the gold mining, project development, and exploration activities in Western Australia. Its flagship project is the Tower Hill project located in Leonora district."
+    },
+    "precio_salida": 8.093,
+    "fecha_salida": "2026-12-11",
+    "sesiones": 9,
+    "motivo_salida": "stop subido",
+    "rentabilidad_bruta_pct": 18.67,
+    "rentabilidad_neta_pct": 16.67,
+    "resultado_neto_eur": 16.67,
+    "indice_pct": -4.06,
+    "vs_indice_pct": 20.73,
+    "rentabilidad_7d_pct": 15.69,
+    "exito": true,
+    "llego_al_objetivo": true,
+    "sesiones_hasta_equilibrio": 1,
+    "precio_equilibrio": 6.9564,
+    "estado_resultado": "top",
+    "explicacion": "Ganancia grande. Esta es la que compensa a todas las demas.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": 16.67,
+        "neto_pct": 16.67,
+        "sesiones": 9,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": 16.67,
+        "neto_pct": 16.67,
+        "sesiones": 9,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": 16.67,
+        "neto_pct": 16.67,
+        "sesiones": 9,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x4": {
+        "neto_eur": 16.67,
+        "neto_pct": 16.67,
+        "sesiones": 9,
+        "motivo": "stop subido"
+      },
+      "actual (8% / +5% / 5%)": {
+        "neto_eur": 11.25,
+        "neto_pct": 11.25,
+        "sesiones": 9,
+        "motivo": "trailing"
+      },
+      "trailing pegado (3%)": {
+        "neto_eur": 10.65,
+        "neto_pct": 10.65,
+        "sesiones": 7,
+        "motivo": "trailing"
+      },
+      "arranca antes (+3%)": {
+        "neto_eur": 11.25,
+        "neto_pct": 11.25,
+        "sesiones": 9,
+        "motivo": "trailing"
+      },
+      "arranca despues (+8%)": {
+        "neto_eur": 11.25,
+        "neto_pct": 11.25,
+        "sesiones": 9,
+        "motivo": "trailing"
+      },
+      "stop corto (5%)": {
+        "neto_eur": 11.25,
+        "neto_pct": 11.25,
+        "sesiones": 9,
+        "motivo": "trailing"
+      }
     }
   },
   {
@@ -61036,7 +61108,7 @@
     "id": "CSC.AX-2026-12-03",
     "ticker": "CSC.AX",
     "nombre": "Capstone Copper Corp.",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-12-03",
     "precio_entrada": 9.84,
     "acciones": 10.162602,
@@ -61125,6 +61197,60 @@
         ]
       },
       "resumen_negocio": "Capstone Copper Corp., a copper mining company, mines, explores for, and develops mineral properties in the United States, Chile, and Mexico. The company primarily explores copper, silver, gold, molybdenum, zinc, iron, cobalt, and other base metals."
+    },
+    "precio_salida": 10.1352,
+    "fecha_salida": "2026-12-11",
+    "sesiones": 6,
+    "motivo_salida": "stop subido",
+    "rentabilidad_bruta_pct": 3.0,
+    "rentabilidad_neta_pct": 1.0,
+    "resultado_neto_eur": 1.0,
+    "indice_pct": -4.85,
+    "vs_indice_pct": 5.85,
+    "rentabilidad_7d_pct": null,
+    "exito": false,
+    "llego_al_objetivo": false,
+    "sesiones_hasta_equilibrio": null,
+    "precio_equilibrio": 10.0368,
+    "estado_resultado": "flojo",
+    "explicacion": "Acabo en positivo (1.00 EUR) pero sin llegar a los 5 EUR limpios. La escalera protegio la ganancia, aunque fuera pequena.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 6,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 6,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 6,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x4": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 6,
+        "motivo": "stop subido"
+      },
+      "arranca antes (+3%)": {
+        "neto_eur": -3.81,
+        "neto_pct": -3.81,
+        "sesiones": 6,
+        "motivo": "trailing"
+      },
+      "stop corto (5%)": {
+        "neto_eur": -7.0,
+        "neto_pct": -7.0,
+        "sesiones": 6,
+        "motivo": "stop-loss"
+      }
     }
   },
   {
@@ -63538,7 +63664,7 @@
     "id": "ZIP.AX-2026-12-08",
     "ticker": "ZIP.AX",
     "nombre": "Zip Co Limited",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-12-08",
     "precio_entrada": 9.58,
     "acciones": 10.438413,
@@ -63605,6 +63731,72 @@
       },
       "profundizacion": null,
       "resumen_negocio": "Zip Co Limited engages in the provision of digital retail finance, personal finance, and payments solutions in Australia and the United States. The company offers retail line of credit products and personal loans; retail installment products; and Buy Now Pay Later installment products to consumers."
+    },
+    "precio_salida": 9.8674,
+    "fecha_salida": "2026-12-11",
+    "sesiones": 3,
+    "motivo_salida": "stop subido",
+    "rentabilidad_bruta_pct": 3.0,
+    "rentabilidad_neta_pct": 1.0,
+    "resultado_neto_eur": 1.0,
+    "indice_pct": -2.9,
+    "vs_indice_pct": 3.9,
+    "rentabilidad_7d_pct": null,
+    "exito": false,
+    "llego_al_objetivo": true,
+    "sesiones_hasta_equilibrio": 2,
+    "precio_equilibrio": 9.7716,
+    "estado_resultado": "flojo",
+    "explicacion": "Acabo en positivo (1.00 EUR) pero sin llegar a los 5 EUR limpios. La escalera protegio la ganancia, aunque fuera pequena.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 3,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 3,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 3,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x4": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 3,
+        "motivo": "stop subido"
+      },
+      "actual (8% / +5% / 5%)": {
+        "neto_eur": -1.65,
+        "neto_pct": -1.65,
+        "sesiones": 3,
+        "motivo": "trailing"
+      },
+      "trailing pegado (3%)": {
+        "neto_eur": 0.47,
+        "neto_pct": 0.47,
+        "sesiones": 3,
+        "motivo": "trailing"
+      },
+      "arranca antes (+3%)": {
+        "neto_eur": -1.65,
+        "neto_pct": -1.65,
+        "sesiones": 3,
+        "motivo": "trailing"
+      },
+      "stop corto (5%)": {
+        "neto_eur": -1.65,
+        "neto_pct": -1.65,
+        "sesiones": 3,
+        "motivo": "trailing"
+      }
     }
   },
   {
@@ -64178,6 +64370,167 @@
         ]
       },
       "resumen_negocio": "Leonardo S.p.a., an industrial and technological company, engages in the helicopters, defense electronics and security, cyber security and solutions, aircraft, aerostructures, and space sectors in Italy, the United Kingdom, rest of Europe, the United States of America, and internationally."
+    }
+  },
+  {
+    "id": "EGL.LS-2026-12-11",
+    "ticker": "EGL.LS",
+    "nombre": "Mota-Engil, SGPS, S.A.",
+    "estado": "abierta",
+    "fecha_entrada": "2026-12-11",
+    "precio_entrada": 4.904,
+    "acciones": 20.391517,
+    "invertido": 100.0,
+    "posicion_ranking": 3,
+    "tramo": "1-10",
+    "score": 60.7,
+    "potencial_pct": 41.4,
+    "tarjeta": {
+      "ticker": "EGL.LS",
+      "nombre_empresa": "Mota-Engil, SGPS, S.A.",
+      "isin": null,
+      "sector": "Industrials",
+      "score": 60.7,
+      "version_scoring": 33,
+      "precio_actual": 4.904,
+      "consenso": "strong_buy",
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 0,
+        "muestra_insuficiente": true,
+        "total_analistas": 3
+      },
+      "precio_objetivo_medio": 6.93333,
+      "dispersion_pct": 36.8,
+      "momentum_30d_pct": 6.6,
+      "momentum_5d_pct": 2.3,
+      "fuerza_relativa_pct": 8.5,
+      "regimen_mercado": "neutro",
+      "indice_referencia": "^STOXX50E",
+      "rsi_14": 61.8,
+      "tendencia_tecnica": "alcista",
+      "sma50": 4.69,
+      "sma200": 4.65,
+      "tendencia_analistas": null,
+      "catalizador_resultados": null,
+      "cotiza_en_euros": true,
+      "liquidez_dia": 4499052.595664501,
+      "volumen_relativo": 0.72,
+      "volatilidad_diaria_pct": 2.29,
+      "sesiones_hasta_stop": 29,
+      "distancia_max_52s_pct": -7.9,
+      "metodo_datos": "periodo_220d",
+      "noticias": {
+        "sentimiento_total": 6,
+        "titulares": [
+          {
+            "titulo": "La portuguesa Mota-Engil gana un contrato ferroviario de 1.200 millones de dólares en México - MarketScreener España",
+            "fuente": "MarketScreener España",
+            "sentimiento": 2
+          },
+          {
+            "titulo": "Mota-Engil Wins Deal to Operate US-Backed Congo Copper Railway - Bloomberg",
+            "fuente": "Bloomberg",
+            "sentimiento": 2
+          },
+          {
+            "titulo": "Earnings call transcript: Mota-Engil posts stronger H1 2026 profit, lifts outlook - Investing.com",
+            "fuente": "Investing.com",
+            "sentimiento": 2
+          }
+        ]
+      },
+      "profundizacion": {
+        "sentimiento_adicional": 0,
+        "puntos_roe_sostenido": 3.0,
+        "verificado": true,
+        "ajuste": 0,
+        "titulares_adicionales": [
+          {
+            "titulo": "Acciones Mota-Engil, SGPS, S.A. - Cotizacion EGL Euronext Lisbonne - MarketScreener España",
+            "fuente": "MarketScreener España",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "Precio de acciones, noticias, cotización e historial de Mota-Engil, SGPS, S.A. (EGL.LS) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "resumen_negocio": "Mota-Engil, SGPS, S.A. provides public and private construction works and related services in Europe, Africa, and Latin America. The company constructs various infrastructures, such as roads, motorways, airports, ports, dams, railways, and residential and commercial buildings, as well as construction of industry, hospitals, and in specialised areas, such as oil and gas, aggregates, precast, electromechanics..."
+    }
+  },
+  {
+    "id": "KCR.HE-2026-12-11",
+    "ticker": "KCR.HE",
+    "nombre": "Konecranes Plc",
+    "estado": "abierta",
+    "fecha_entrada": "2026-12-11",
+    "precio_entrada": 28.78,
+    "acciones": 3.474635,
+    "invertido": 100.0,
+    "posicion_ranking": 28,
+    "tramo": "21-30",
+    "score": 46.3,
+    "potencial_pct": 23.3,
+    "tarjeta": {
+      "ticker": "KCR.HE",
+      "nombre_empresa": "Konecranes Plc",
+      "isin": null,
+      "sector": "Industrials",
+      "score": 46.3,
+      "version_scoring": 33,
+      "precio_actual": 28.78,
+      "consenso": "strong_buy",
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 0,
+        "muestra_insuficiente": true,
+        "total_analistas": 4
+      },
+      "precio_objetivo_medio": 35.5,
+      "dispersion_pct": 2.9,
+      "momentum_30d_pct": -0.9,
+      "momentum_5d_pct": 2.5,
+      "fuerza_relativa_pct": 1.0,
+      "regimen_mercado": "neutro",
+      "indice_referencia": "^STOXX50E",
+      "rsi_14": 56.3,
+      "tendencia_tecnica": "mixta",
+      "sma50": 28.82,
+      "sma200": 28.39,
+      "tendencia_analistas": "estable",
+      "catalizador_resultados": null,
+      "cotiza_en_euros": true,
+      "liquidez_dia": 8423386.211135864,
+      "volumen_relativo": 0.76,
+      "volatilidad_diaria_pct": 2.26,
+      "sesiones_hasta_stop": 30,
+      "distancia_max_52s_pct": -9.0,
+      "metodo_datos": "periodo_220d",
+      "noticias": {
+        "sentimiento_total": 1,
+        "titulares": [
+          {
+            "titulo": "Konecranes to present Q3 2026 results and growth strategy on October 23 - Data Portuaria",
+            "fuente": "Data Portuaria",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "Konecranes Plc (HLSE:KCR) anuncia una recompra de acciones de hasta 22.500.000 títulos, representativos de aproximadamente el 9,5% de su capital social emitido, al amparo de la autorización aprobada el 26 de marzo de 2026 - MarketScreener España",
+            "fuente": "MarketScreener España",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "Konecranes recompra 209.314 acciones propias en la semana 47 de 2026 - Data Portuaria",
+            "fuente": "Data Portuaria",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "profundizacion": null,
+      "resumen_negocio": "Konecranes Plc manufactures, sells, and services material handling products in Europe, the Middle East, Africa, the Americas, and the Asia-Pacific. It operates through three segments: Industrial Service, Industrial Equipment, and Port Solutions."
     }
   }
 ]
