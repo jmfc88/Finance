@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-13T05:55:30.420123",
+  "generado": "2026-12-13T07:08:28.939622",
   "version_scoring": 33,
   "regimen_mercado": {
     "euro": {
@@ -125,7 +125,7 @@
       "nombre_empresa": "Mota-Engil, SGPS, S.A.",
       "isin": null,
       "precio_actual": 4.902,
-      "score": 52.5,
+      "score": 51.2,
       "consenso": "strong_buy",
       "precio_objetivo_medio": 6.93333,
       "dispersion_pct": 36.8,
@@ -160,7 +160,7 @@
       },
       "cotiza_en_euros": true,
       "noticias": {
-        "sentimiento_total": 2,
+        "sentimiento_total": 1,
         "titulares": [
           {
             "titulo": "Contrato de casi 7 mil millones de pesos para la seguridad del Edomex: Caseoli, bajo la lupa - Edomex Al Día",
@@ -168,13 +168,13 @@
             "sentimiento": 1
           },
           {
-            "titulo": "Mota-Engil secures $207 million contract in Mozambique - Idéal Investisseur",
-            "fuente": "Idéal Investisseur",
-            "sentimiento": 1
-          },
-          {
             "titulo": "Precio de acciones, noticias, cotización e historial de Mota-Engil, SGPS, S.A. (EGL.LS) - Yahoo",
             "fuente": "Yahoo",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "Mota Engil: un negocio muy diversificado, buen precio y calidad fundamental - Estrategias de Inversión",
+            "fuente": "Estrategias de Inversión",
             "sentimiento": 0
           }
         ]
@@ -495,13 +495,13 @@
         "ajuste": 0,
         "titulares_adicionales": [
           {
-            "titulo": "¿Por qué se dispara hoy la acción de Bureau Veritas SA? - Investing.com España",
-            "fuente": "Investing.com España",
+            "titulo": "Bureau Veritas se dispara: la opinión de los analistas sobre los rumores de compra - MarketScreener España",
+            "fuente": "MarketScreener España",
             "sentimiento": 1
           },
           {
-            "titulo": "Bureau Veritas se dispara: la opinión de los analistas sobre los rumores de compra - MarketScreener España",
-            "fuente": "MarketScreener España",
+            "titulo": "¿Por qué se dispara hoy la acción de Bureau Veritas SA? - Investing.com España",
+            "fuente": "Investing.com España",
             "sentimiento": 1
           }
         ]
@@ -613,111 +613,6 @@
       }
     },
     {
-      "ticker": "ORA.PA",
-      "descartado": false,
-      "nombre_empresa": "Orange S.A.",
-      "isin": null,
-      "precio_actual": 15.825,
-      "score": 47.4,
-      "consenso": "buy",
-      "precio_objetivo_medio": 18.74706,
-      "dispersion_pct": 50.7,
-      "momentum_30d_pct": 4.2,
-      "momentum_5d_pct": 4.5,
-      "fuerza_relativa_pct": 9.3,
-      "regimen_mercado": "adverso",
-      "indice_referencia": "^STOXX50E",
-      "version_scoring": 33,
-      "metodo_datos": "periodo_220d",
-      "vwap": 15.836,
-      "vwap_distancia_pct": -0.07,
-      "vwap_anclaje": "resultados",
-      "puntos_vwap": -0.07,
-      "roe_pct": 14.2,
-      "margen_operativo_pct": 14.3,
-      "per": 3.9,
-      "puntos_fundamentales": 4.89,
-      "horquilla_pct": null,
-      "coste_horquilla_200e": null,
-      "liquidez_dia": 63868467.80615902,
-      "volumen_relativo": 0.88,
-      "volatilidad_diaria_pct": 1.2,
-      "sesiones_hasta_stop": 109,
-      "distancia_max_52s_pct": -11.7,
-      "catalizador_resultados": null,
-      "consenso_real": {
-        "excluida": false,
-        "empujon": 6.7,
-        "pct_strong_buy": 18.8,
-        "pct_vender": 6.2,
-        "total_analistas": 16
-      },
-      "cotiza_en_euros": true,
-      "noticias": {
-        "sentimiento_total": 3,
-        "titulares": [
-          {
-            "titulo": "Goldman Sachs supera el 5% del capital de Orange - MarketScreener España",
-            "fuente": "MarketScreener España",
-            "sentimiento": 1
-          },
-          {
-            "titulo": "Berenberg: Orange se prepara para un crecimiento del flujo de caja en medio de una nueva ola de consolidación en Francia. - Yahoo",
-            "fuente": "Yahoo",
-            "sentimiento": 1
-          },
-          {
-            "titulo": "SA Recycling Builds Growth One Scrapyard at a Time - Orange County Business Journal",
-            "fuente": "Orange County Business Journal",
-            "sentimiento": 1
-          }
-        ]
-      },
-      "rsi_14": 80.9,
-      "tendencia_tecnica": "mixta",
-      "sma50": 14.6,
-      "sma200": 15.83,
-      "tendencia_analistas": "mejorando",
-      "sector": "Communication Services",
-      "resumen_negocio": "Orange S.A. operates as a telecommunications operator in France and internationally. The company offers mobile services, such as voice, SMS, and data; and fixed broadband and narrowband services, as well as B2B fixed solutions and network services, including voice and data services.",
-      "roe_sostenido": {
-        "roes": [
-          1.8,
-          7.4,
-          7.7,
-          6.8
-        ],
-        "anos": 4,
-        "media": 5.9,
-        "peor": 1.8,
-        "negativos": 0,
-        "puntos": 0.36
-      },
-      "profundizacion": {
-        "sentimiento_adicional": 3,
-        "puntos_roe_sostenido": 0.36,
-        "verificado": true,
-        "ajuste": 0,
-        "titulares_adicionales": [
-          {
-            "titulo": "Orange gana 3.206 millones y eleva previsiones tras hacerse con el 100% de MasOrange - Bolsamania",
-            "fuente": "Bolsamania",
-            "sentimiento": 2
-          },
-          {
-            "titulo": "Orange factura un 11% más hasta septiembre y mejora previsiones - Europa Press",
-            "fuente": "Europa Press",
-            "sentimiento": 1
-          },
-          {
-            "titulo": "Bank of America destaca el posible aumento de las previsiones para el ejercicio fiscal 2026 en los próximos resultados del tercer trimestre de Orange SA. - Yahoo",
-            "fuente": "Yahoo",
-            "sentimiento": 0
-          }
-        ]
-      }
-    },
-    {
       "ticker": "BN.PA",
       "descartado": false,
       "nombre_empresa": "Danone S.A.",
@@ -804,6 +699,11 @@
         "verificado": true,
         "ajuste": 0,
         "titulares_adicionales": [
+          {
+            "titulo": "Fórmula contaminada: las acciones de Danone y Nestlé siguen perdiendo valor en bolsa - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          },
           {
             "titulo": "Here’s Why Danone Stock Could Jump 20% in 2026 - TIKR.com",
             "fuente": "TIKR.com",
@@ -1177,13 +1077,13 @@
             "sentimiento": 2
           },
           {
-            "titulo": "Precio de acciones, noticias, cotización e historial de FinecoBank Banca Fineco S.p.A. (FBK.MI) - Yahoo",
-            "fuente": "Yahoo",
+            "titulo": "FinecoBank Banca Fineco S.p.A. (0QVF.L) Seasonal returns chart - Yahoo Finance - Yahoo Finance Singapore",
+            "fuente": "Yahoo Finance Singapore",
             "sentimiento": 0
           },
           {
-            "titulo": "Cambios de rating de Finecobank Banca Fineco Spa - Bolsamania",
-            "fuente": "Bolsamania",
+            "titulo": "Italy's Fineco sales jump 35% in first half, boosting full-year view - Reuters",
+            "fuente": "Reuters",
             "sentimiento": 0
           }
         ]
@@ -1512,6 +1412,111 @@
       }
     },
     {
+      "ticker": "ORA.PA",
+      "descartado": false,
+      "nombre_empresa": "Orange S.A.",
+      "isin": null,
+      "precio_actual": 15.825,
+      "score": 46.1,
+      "consenso": "buy",
+      "precio_objetivo_medio": 18.74706,
+      "dispersion_pct": 50.7,
+      "momentum_30d_pct": 4.2,
+      "momentum_5d_pct": 4.5,
+      "fuerza_relativa_pct": 9.3,
+      "regimen_mercado": "adverso",
+      "indice_referencia": "^STOXX50E",
+      "version_scoring": 33,
+      "metodo_datos": "periodo_220d",
+      "vwap": 15.836,
+      "vwap_distancia_pct": -0.07,
+      "vwap_anclaje": "resultados",
+      "puntos_vwap": -0.07,
+      "roe_pct": 14.2,
+      "margen_operativo_pct": 14.3,
+      "per": 3.9,
+      "puntos_fundamentales": 4.89,
+      "horquilla_pct": null,
+      "coste_horquilla_200e": null,
+      "liquidez_dia": 63868467.80615902,
+      "volumen_relativo": 0.88,
+      "volatilidad_diaria_pct": 1.2,
+      "sesiones_hasta_stop": 109,
+      "distancia_max_52s_pct": -11.7,
+      "catalizador_resultados": null,
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 6.7,
+        "pct_strong_buy": 18.8,
+        "pct_vender": 6.2,
+        "total_analistas": 16
+      },
+      "cotiza_en_euros": true,
+      "noticias": {
+        "sentimiento_total": 2,
+        "titulares": [
+          {
+            "titulo": "Goldman Sachs supera el 5% del capital de Orange - MarketScreener España",
+            "fuente": "MarketScreener España",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "SA Recycling Builds Growth One Scrapyard at a Time - Orange County Business Journal",
+            "fuente": "Orange County Business Journal",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "Orange SA (FTE1.SG) Gráfico de rendimientos estacionales - Yahoo Finanzas",
+            "fuente": "Yahoo Finanzas",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "rsi_14": 80.9,
+      "tendencia_tecnica": "mixta",
+      "sma50": 14.6,
+      "sma200": 15.83,
+      "tendencia_analistas": "mejorando",
+      "sector": "Communication Services",
+      "resumen_negocio": "Orange S.A. operates as a telecommunications operator in France and internationally. The company offers mobile services, such as voice, SMS, and data; and fixed broadband and narrowband services, as well as B2B fixed solutions and network services, including voice and data services.",
+      "roe_sostenido": {
+        "roes": [
+          1.8,
+          7.4,
+          7.7,
+          6.8
+        ],
+        "anos": 4,
+        "media": 5.9,
+        "peor": 1.8,
+        "negativos": 0,
+        "puntos": 0.36
+      },
+      "profundizacion": {
+        "sentimiento_adicional": 3,
+        "puntos_roe_sostenido": 0.36,
+        "verificado": true,
+        "ajuste": 0,
+        "titulares_adicionales": [
+          {
+            "titulo": "Orange gana 3.206 millones y eleva previsiones tras hacerse con el 100% de MasOrange - Bolsamania",
+            "fuente": "Bolsamania",
+            "sentimiento": 2
+          },
+          {
+            "titulo": "Orange factura un 11% más hasta septiembre y mejora previsiones - Europa Press",
+            "fuente": "Europa Press",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "Bank of America destaca el posible aumento de las previsiones para el ejercicio fiscal 2026 en los próximos resultados del tercer trimestre de Orange SA. - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          }
+        ]
+      }
+    },
+    {
       "ticker": "UNA.AS",
       "descartado": false,
       "nombre_empresa": "Unilever PLC",
@@ -1611,111 +1616,6 @@
           {
             "titulo": "Resultados de Unilever: Crecimiento del Volumen y Expansión de Márgenes - Morningstar",
             "fuente": "Morningstar",
-            "sentimiento": 1
-          }
-        ]
-      }
-    },
-    {
-      "ticker": "ENGI.PA",
-      "descartado": false,
-      "nombre_empresa": "Engie SA",
-      "isin": null,
-      "precio_actual": 25.94,
-      "score": 43.1,
-      "consenso": "buy",
-      "precio_objetivo_medio": 30.66111,
-      "dispersion_pct": 49.0,
-      "momentum_30d_pct": 3.2,
-      "momentum_5d_pct": -1.4,
-      "fuerza_relativa_pct": 8.3,
-      "regimen_mercado": "adverso",
-      "indice_referencia": "^STOXX50E",
-      "version_scoring": 33,
-      "metodo_datos": "periodo_220d",
-      "vwap": 25.5186,
-      "vwap_distancia_pct": 1.65,
-      "vwap_anclaje": "resultados",
-      "puntos_vwap": 1.65,
-      "roe_pct": 12.2,
-      "margen_operativo_pct": 12.7,
-      "per": 15.9,
-      "puntos_fundamentales": 4.0,
-      "horquilla_pct": null,
-      "coste_horquilla_200e": null,
-      "liquidez_dia": 91770554.12899017,
-      "volumen_relativo": 0.97,
-      "volatilidad_diaria_pct": 1.13,
-      "sesiones_hasta_stop": 122,
-      "distancia_max_52s_pct": -7.7,
-      "catalizador_resultados": null,
-      "consenso_real": {
-        "excluida": false,
-        "empujon": 7.6,
-        "pct_strong_buy": 31.6,
-        "pct_vender": 0.0,
-        "total_analistas": 19
-      },
-      "cotiza_en_euros": true,
-      "noticias": {
-        "sentimiento_total": 1,
-        "titulares": [
-          {
-            "titulo": "Engie presenta resultados de 9 meses y mejora su previsión anual - Investing.com España",
-            "fuente": "Investing.com España",
-            "sentimiento": 1
-          },
-          {
-            "titulo": "Holdings y propiedad de personas con información privilegiada de Engie SA (GZFB.DU) - Yahoo",
-            "fuente": "Yahoo",
-            "sentimiento": 0
-          },
-          {
-            "titulo": "Datos y precios históricos de acciones de Engie SA (GZFB.DU) - Yahoo",
-            "fuente": "Yahoo",
-            "sentimiento": 0
-          }
-        ]
-      },
-      "rsi_14": 72.5,
-      "tendencia_tecnica": "alcista",
-      "sma50": 24.26,
-      "sma200": 25.7,
-      "tendencia_analistas": "estable",
-      "sector": "Utilities",
-      "resumen_negocio": "Engie SA engages in renewables and decentralized and low-carbon energy networks in France, Europe, North America, Asia, the Middle East, Oceania, South America, Africa, and internationally.",
-      "roe_sostenido": {
-        "roes": [
-          11.6,
-          11.9,
-          7.3,
-          0.6
-        ],
-        "anos": 4,
-        "media": 7.9,
-        "peor": 0.6,
-        "negativos": 0,
-        "puntos": 0.12
-      },
-      "profundizacion": {
-        "sentimiento_adicional": 2,
-        "puntos_roe_sostenido": 0.12,
-        "verificado": true,
-        "ajuste": 0,
-        "titulares_adicionales": [
-          {
-            "titulo": "La energética francesa Engie multiplica por diez sus beneficios en 2023 y gana 2.208 millones de euros - El Español",
-            "fuente": "El Español",
-            "sentimiento": 2
-          },
-          {
-            "titulo": "Recomendaciones de analistas del día: JPMorgan Chase deja de recomendar comprar Engie; Goldman Sachs recorta Renault y Valneva - MarketScreener España",
-            "fuente": "MarketScreener España",
-            "sentimiento": -1
-          },
-          {
-            "titulo": "Engie presenta resultados de 9 meses y mejora su previsión anual - Investing.com España",
-            "fuente": "Investing.com España",
             "sentimiento": 1
           }
         ]
@@ -2111,6 +2011,111 @@
             "titulo": "Precio de acciones, noticias, cotización e historial de Konecranes Plc (KCR.HE) - Yahoo",
             "fuente": "Yahoo",
             "sentimiento": 0
+          }
+        ]
+      }
+    },
+    {
+      "ticker": "ENGI.PA",
+      "descartado": false,
+      "nombre_empresa": "Engie SA",
+      "isin": null,
+      "precio_actual": 25.94,
+      "score": 41.8,
+      "consenso": "buy",
+      "precio_objetivo_medio": 30.66111,
+      "dispersion_pct": 49.0,
+      "momentum_30d_pct": 3.2,
+      "momentum_5d_pct": -1.4,
+      "fuerza_relativa_pct": 8.3,
+      "regimen_mercado": "adverso",
+      "indice_referencia": "^STOXX50E",
+      "version_scoring": 33,
+      "metodo_datos": "periodo_220d",
+      "vwap": 25.5186,
+      "vwap_distancia_pct": 1.65,
+      "vwap_anclaje": "resultados",
+      "puntos_vwap": 1.65,
+      "roe_pct": 12.2,
+      "margen_operativo_pct": 12.7,
+      "per": 15.9,
+      "puntos_fundamentales": 4.0,
+      "horquilla_pct": null,
+      "coste_horquilla_200e": null,
+      "liquidez_dia": 91770554.12899017,
+      "volumen_relativo": 0.97,
+      "volatilidad_diaria_pct": 1.13,
+      "sesiones_hasta_stop": 122,
+      "distancia_max_52s_pct": -7.7,
+      "catalizador_resultados": null,
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 7.6,
+        "pct_strong_buy": 31.6,
+        "pct_vender": 0.0,
+        "total_analistas": 19
+      },
+      "cotiza_en_euros": true,
+      "noticias": {
+        "sentimiento_total": 0,
+        "titulares": [
+          {
+            "titulo": "Engie SA (ENGI.PA) stock price, news, quote and history - Yahoo Finance Singapore",
+            "fuente": "Yahoo Finance Singapore",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "ENGIE SA ORD (ENGQF) Stock Price and Data - Business Insider",
+            "fuente": "Business Insider",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "Engie fails to clinch deal with Belgium over nuclear assets, talks to continue - Reuters",
+            "fuente": "Reuters",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "rsi_14": 72.5,
+      "tendencia_tecnica": "alcista",
+      "sma50": 24.26,
+      "sma200": 25.7,
+      "tendencia_analistas": "estable",
+      "sector": "Utilities",
+      "resumen_negocio": "Engie SA engages in renewables and decentralized and low-carbon energy networks in France, Europe, North America, Asia, the Middle East, Oceania, South America, Africa, and internationally.",
+      "roe_sostenido": {
+        "roes": [
+          11.6,
+          11.9,
+          7.3,
+          0.6
+        ],
+        "anos": 4,
+        "media": 7.9,
+        "peor": 0.6,
+        "negativos": 0,
+        "puntos": 0.12
+      },
+      "profundizacion": {
+        "sentimiento_adicional": 2,
+        "puntos_roe_sostenido": 0.12,
+        "verificado": true,
+        "ajuste": 0,
+        "titulares_adicionales": [
+          {
+            "titulo": "La energética francesa Engie multiplica por diez sus beneficios en 2023 y gana 2.208 millones de euros - El Español",
+            "fuente": "El Español",
+            "sentimiento": 2
+          },
+          {
+            "titulo": "Recomendaciones de analistas del día: JPMorgan Chase deja de recomendar comprar Engie; Goldman Sachs recorta Renault y Valneva - MarketScreener España",
+            "fuente": "MarketScreener España",
+            "sentimiento": -1
+          },
+          {
+            "titulo": "Engie presenta resultados de 9 meses y mejora su previsión anual - Investing.com España",
+            "fuente": "Investing.com España",
+            "sentimiento": 1
           }
         ]
       }
@@ -2713,14 +2718,14 @@
         "sentimiento_total": 2,
         "titulares": [
           {
-            "titulo": "ACS se adjudica un contrato de tuberías submarinas en India - Empresa Exterior",
-            "fuente": "Empresa Exterior",
-            "sentimiento": 1
-          },
-          {
             "titulo": "Bernstein recorta su precio objetivo para ACS, que suma recomendaciones de compra - Benzinga España",
             "fuente": "Benzinga España",
             "sentimiento": -1
+          },
+          {
+            "titulo": "ACS se adjudica un contrato de tuberías submarinas en India - Empresa Exterior",
+            "fuente": "Empresa Exterior",
+            "sentimiento": 1
           },
           {
             "titulo": "HECHOS RELEVANTES.-ACS, ACTIVIDADES DE CONSTRUCCION Y SERVICIOS, S.A. La Sociedad remite Presentación de Resultados[...] - Bolsamania",
@@ -2736,6 +2741,75 @@
       "tendencia_analistas": "mejorando",
       "sector": "Industrials",
       "resumen_negocio": "ACS, Actividades de Construcción y Servicios, S.A. provides construction and related services in Spain, the United States, Australia, Canada, Germany, the rest of Europe, and internationally."
+    },
+    {
+      "ticker": "NN.AS",
+      "descartado": false,
+      "nombre_empresa": "NN Group N.V.",
+      "isin": null,
+      "precio_actual": 77.88,
+      "score": 38.2,
+      "consenso": "buy",
+      "precio_objetivo_medio": 85.32071,
+      "dispersion_pct": 38.9,
+      "momentum_30d_pct": -4.2,
+      "momentum_5d_pct": -3.1,
+      "fuerza_relativa_pct": 0.9,
+      "regimen_mercado": "adverso",
+      "indice_referencia": "^STOXX50E",
+      "version_scoring": 33,
+      "metodo_datos": "periodo_220d",
+      "vwap": 72.9433,
+      "vwap_distancia_pct": 6.77,
+      "vwap_anclaje": "resultados",
+      "puntos_vwap": 5.0,
+      "roe_pct": 8.8,
+      "margen_operativo_pct": 35.4,
+      "per": 11.5,
+      "puntos_fundamentales": 4.97,
+      "horquilla_pct": null,
+      "coste_horquilla_200e": null,
+      "liquidez_dia": 42714337.969329834,
+      "volumen_relativo": 0.95,
+      "volatilidad_diaria_pct": 1.46,
+      "sesiones_hasta_stop": 73,
+      "distancia_max_52s_pct": -5.5,
+      "catalizador_resultados": null,
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 0,
+        "pct_strong_buy": 21.4,
+        "pct_vender": 0.0,
+        "total_analistas": 14
+      },
+      "cotiza_en_euros": true,
+      "noticias": {
+        "sentimiento_total": 3,
+        "titulares": [
+          {
+            "titulo": "Continued strong commercial performance in the first half of 2026, resulting in 5% growth in operating capital generation - NN Group",
+            "fuente": "NN Group",
+            "sentimiento": 2
+          },
+          {
+            "titulo": "Fitch Maintains NN Group's Rating on 'Very' Strong Capitalization, Company Profile - www.marketscreener.com",
+            "fuente": "www.marketscreener.com",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "Gráfico de rentabilidades estacionales de NN Group NV (2NN.HA) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "rsi_14": 49.6,
+      "tendencia_tecnica": "mixta",
+      "sma50": 78.49,
+      "sma200": 74.38,
+      "tendencia_analistas": "estable",
+      "sector": "Financial Services",
+      "resumen_negocio": "NN Group N.V., a financial services company, provides life and non-life insurance products in the Netherlands and internationally. It operates through the Netherlands Life, the Netherlands Non-Life, Insurance Europe, Japan Life, and NN Bank segments."
     },
     {
       "ticker": "LR.PA",
@@ -2994,13 +3068,13 @@
             "sentimiento": 2
           },
           {
-            "titulo": "Gráfico de rentabilidades estacionales de EDP Renewables, S.A. (EDW.F) - Yahoo",
-            "fuente": "Yahoo",
+            "titulo": "EDP.HM Interactive Stock Chart | EDP S.A. A Stock - Yahoo Finance",
+            "fuente": "Yahoo Finance",
             "sentimiento": 0
           },
           {
-            "titulo": "Acciones EDP Renewables, S.A. - Cotizacion EDPR Euronext Lisbonne - MarketScreener España",
-            "fuente": "MarketScreener España",
+            "titulo": "EDP Renováveis, S.A. Approves Dividend for the Year 2021, Payable on April 29, 2022 - www.marketscreener.com",
+            "fuente": "www.marketscreener.com",
             "sentimiento": 0
           }
         ]
@@ -3152,75 +3226,6 @@
       "resumen_negocio": "TotalEnergies SE, an integrated energy company, produces and markets oil and biofuels, natural gas, biogas and low-carbon hydrogen, renewables, and electricity in France, the United States, Europe, Africa, and internationally."
     },
     {
-      "ticker": "FGR.PA",
-      "descartado": false,
-      "nombre_empresa": "Eiffage SA",
-      "isin": null,
-      "precio_actual": 111.1,
-      "score": 37.0,
-      "consenso": "buy",
-      "precio_objetivo_medio": 148.05556,
-      "dispersion_pct": 70.0,
-      "momentum_30d_pct": 1.6,
-      "momentum_5d_pct": 0.1,
-      "fuerza_relativa_pct": 6.7,
-      "regimen_mercado": "adverso",
-      "indice_referencia": "^STOXX50E",
-      "version_scoring": 33,
-      "metodo_datos": "periodo_220d",
-      "vwap": 104.4507,
-      "vwap_distancia_pct": 6.37,
-      "vwap_anclaje": "50 sesiones",
-      "puntos_vwap": 5.0,
-      "roe_pct": 17.7,
-      "margen_operativo_pct": 9.9,
-      "per": 10.1,
-      "puntos_fundamentales": 4.74,
-      "horquilla_pct": null,
-      "coste_horquilla_200e": null,
-      "liquidez_dia": 21217888.308055878,
-      "volumen_relativo": 1.07,
-      "volatilidad_diaria_pct": 1.34,
-      "sesiones_hasta_stop": 87,
-      "distancia_max_52s_pct": -21.2,
-      "catalizador_resultados": null,
-      "consenso_real": {
-        "excluida": false,
-        "empujon": 3.5,
-        "pct_strong_buy": 22.2,
-        "pct_vender": 0.0,
-        "total_analistas": 18
-      },
-      "cotiza_en_euros": true,
-      "noticias": {
-        "sentimiento_total": 3,
-        "titulares": [
-          {
-            "titulo": "Eiffage S A : wins in consortium two contracts worth €354 million ( share) with Groupe ADP at Paris-Charles de Gaulle - www.marketscreener.com",
-            "fuente": "www.marketscreener.com",
-            "sentimiento": 2
-          },
-          {
-            "titulo": "Eiffage se adjudica dos contratos en Roissy por casi 354 millones EUR - MarketScreener España",
-            "fuente": "MarketScreener España",
-            "sentimiento": 1
-          },
-          {
-            "titulo": "Hoja de balance de Eiffage SA (EF3.HM) - Yahoo",
-            "fuente": "Yahoo",
-            "sentimiento": 0
-          }
-        ]
-      },
-      "rsi_14": 62.6,
-      "tendencia_tecnica": "mixta",
-      "sma50": 104.93,
-      "sma200": 118.6,
-      "tendencia_analistas": "empeorando",
-      "sector": "Industrials",
-      "resumen_negocio": "Eiffage SA, together with its subsidiaries, engages in the construction and concessions businesses in France, Germany, Europe, and internationally. It operates through five segments: Construction, Infrastructure, Energy Systems, Concessions, and Holding."
-    },
-    {
       "ticker": "WKL.AS",
       "descartado": false,
       "nombre_empresa": "Wolters Kluwer N.V.",
@@ -3359,73 +3364,73 @@
       "resumen_negocio": "Redeia Corporación, S.A., through with its subsidiaries, engages in the management of the Spanish electricity transport network in Spain and internationally. The company operates through three segments: Management and Operation of Domestic Electricity Infrastructure; Management and Operation of International Electricity Infrastructure; and Telecommunications."
     },
     {
-      "ticker": "NN.AS",
+      "ticker": "FGR.PA",
       "descartado": false,
-      "nombre_empresa": "NN Group N.V.",
+      "nombre_empresa": "Eiffage SA",
       "isin": null,
-      "precio_actual": 77.88,
-      "score": 35.6,
+      "precio_actual": 111.1,
+      "score": 35.7,
       "consenso": "buy",
-      "precio_objetivo_medio": 85.32071,
-      "dispersion_pct": 38.9,
-      "momentum_30d_pct": -4.2,
-      "momentum_5d_pct": -3.1,
-      "fuerza_relativa_pct": 0.9,
+      "precio_objetivo_medio": 148.05556,
+      "dispersion_pct": 70.0,
+      "momentum_30d_pct": 1.6,
+      "momentum_5d_pct": 0.1,
+      "fuerza_relativa_pct": 6.7,
       "regimen_mercado": "adverso",
       "indice_referencia": "^STOXX50E",
       "version_scoring": 33,
       "metodo_datos": "periodo_220d",
-      "vwap": 72.9433,
-      "vwap_distancia_pct": 6.77,
-      "vwap_anclaje": "resultados",
+      "vwap": 104.4507,
+      "vwap_distancia_pct": 6.37,
+      "vwap_anclaje": "50 sesiones",
       "puntos_vwap": 5.0,
-      "roe_pct": 8.8,
-      "margen_operativo_pct": 35.4,
-      "per": 11.5,
-      "puntos_fundamentales": 4.97,
+      "roe_pct": 17.7,
+      "margen_operativo_pct": 9.9,
+      "per": 10.1,
+      "puntos_fundamentales": 4.74,
       "horquilla_pct": null,
       "coste_horquilla_200e": null,
-      "liquidez_dia": 42714337.969329834,
-      "volumen_relativo": 0.95,
-      "volatilidad_diaria_pct": 1.46,
-      "sesiones_hasta_stop": 73,
-      "distancia_max_52s_pct": -5.5,
+      "liquidez_dia": 21217888.308055878,
+      "volumen_relativo": 1.07,
+      "volatilidad_diaria_pct": 1.34,
+      "sesiones_hasta_stop": 87,
+      "distancia_max_52s_pct": -21.2,
       "catalizador_resultados": null,
       "consenso_real": {
         "excluida": false,
-        "empujon": 0,
-        "pct_strong_buy": 21.4,
+        "empujon": 3.5,
+        "pct_strong_buy": 22.2,
         "pct_vender": 0.0,
-        "total_analistas": 14
+        "total_analistas": 18
       },
       "cotiza_en_euros": true,
       "noticias": {
-        "sentimiento_total": 1,
+        "sentimiento_total": 2,
         "titulares": [
           {
-            "titulo": "Continued strong commercial performance in the first half of 2026, resulting in 5% growth in operating capital generation - NN Group",
-            "fuente": "NN Group",
+            "titulo": "Eiffage S A : wins in consortium two contracts worth €354 million ( share) with Groupe ADP at Paris-Charles de Gaulle - www.marketscreener.com",
+            "fuente": "www.marketscreener.com",
             "sentimiento": 2
           },
           {
-            "titulo": "¿Por qué caen hoy las acciones de NN Group? - Investing.com España",
-            "fuente": "Investing.com España",
-            "sentimiento": -1
+            "titulo": "Eiffage SA (EF3.HM) stock price, news, quote and history - Yahoo Finance UK",
+            "fuente": "Yahoo Finance UK",
+            "sentimiento": 0
           },
           {
-            "titulo": "Fitch mantiene la calificación de NN Group por su 'muy sólida' capitalización y su perfil de negocio - MarketScreener España",
-            "fuente": "MarketScreener España",
+            "titulo": "Eiffage SA 2026 Q2 - Results - Earnings Call Presentation (OTCMKTS:EFGSY) 2026-08-26 - Seeking Alpha",
+            "fuente": "Seeking Alpha",
             "sentimiento": 0
           }
         ]
       },
-      "rsi_14": 49.6,
+      "rsi_14": 62.6,
       "tendencia_tecnica": "mixta",
-      "sma50": 78.49,
-      "sma200": 74.38,
-      "tendencia_analistas": "estable",
-      "sector": "Financial Services",
-      "resumen_negocio": "NN Group N.V., a financial services company, provides life and non-life insurance products in the Netherlands and internationally. It operates through the Netherlands Life, the Netherlands Non-Life, Insurance Europe, Japan Life, and NN Bank segments."
+      "sma50": 104.93,
+      "sma200": 118.6,
+      "tendencia_analistas": "empeorando",
+      "sector": "Industrials",
+      "resumen_negocio": "Eiffage SA, together with its subsidiaries, engages in the construction and concessions businesses in France, Germany, Europe, and internationally. It operates through five segments: Construction, Infrastructure, Energy Systems, Concessions, and Holding."
     },
     {
       "ticker": "VALMT.HE",
@@ -3615,13 +3620,13 @@
             "sentimiento": 1
           },
           {
-            "titulo": "Intesa's MPS bid set to redraw Italian banking landscape - Reuters",
-            "fuente": "Reuters",
+            "titulo": "Intesa Sanpaolo ya mira más allá de la OPA de canje sobre Montepaschi - MarketScreener España",
+            "fuente": "MarketScreener España",
             "sentimiento": 0
           },
           {
-            "titulo": "Intesa’s Monte Paschi Bid Gets Antitrust Nod With Conditions - Bloomberg.com",
-            "fuente": "Bloomberg.com",
+            "titulo": "Intesa's MPS bid set to redraw Italian banking landscape - Reuters",
+            "fuente": "Reuters",
             "sentimiento": 0
           }
         ]
@@ -5128,8 +5133,8 @@
         "sentimiento_total": 7,
         "titulares": [
           {
-            "titulo": "Oracle’s Ellison Defends Costly US Contract for Health Records - Bloomberg",
-            "fuente": "Bloomberg",
+            "titulo": "Oracle’s Ellison Defends Costly US Contract for Health Records - Bloomberg.com",
+            "fuente": "Bloomberg.com",
             "sentimiento": 4
           },
           {
@@ -5219,75 +5224,6 @@
       "tendencia_analistas": null,
       "sector": "Technology",
       "resumen_negocio": "Qt Group Oyj offers cross-platform solutions for the software development lifecycle in Finland, rest of Europe, the Asia Pacific, and North America. The company offers Qt Design Studio, which turns design visions into production-ready UIs; Qt Creator IDE, a cross-platform integrated development environment for software development; Qt Framework, a comprehensive set of libraries and APIs; Qt AI Assistant that..."
-    },
-    {
-      "ticker": "SGO.PA",
-      "descartado": false,
-      "nombre_empresa": "Compagnie de Saint-Gobain S.A.",
-      "isin": null,
-      "precio_actual": 74.56,
-      "score": 27.5,
-      "consenso": "buy",
-      "precio_objetivo_medio": 93.02353,
-      "dispersion_pct": 91.5,
-      "momentum_30d_pct": -1.8,
-      "momentum_5d_pct": -1.2,
-      "fuerza_relativa_pct": 3.3,
-      "regimen_mercado": "adverso",
-      "indice_referencia": "^STOXX50E",
-      "version_scoring": 33,
-      "metodo_datos": "periodo_220d",
-      "vwap": 74.6947,
-      "vwap_distancia_pct": -0.18,
-      "vwap_anclaje": "resultados",
-      "puntos_vwap": -0.18,
-      "roe_pct": 11.0,
-      "margen_operativo_pct": 10.8,
-      "per": 13.8,
-      "puntos_fundamentales": 3.82,
-      "horquilla_pct": null,
-      "coste_horquilla_200e": null,
-      "liquidez_dia": 75269389.0,
-      "volumen_relativo": 0.96,
-      "volatilidad_diaria_pct": 1.45,
-      "sesiones_hasta_stop": 74,
-      "distancia_max_52s_pct": -15.4,
-      "catalizador_resultados": null,
-      "consenso_real": {
-        "excluida": false,
-        "empujon": 3.3,
-        "pct_strong_buy": 17.6,
-        "pct_vender": 5.9,
-        "total_analistas": 17
-      },
-      "cotiza_en_euros": true,
-      "noticias": {
-        "sentimiento_total": 3,
-        "titulares": [
-          {
-            "titulo": "Short-Term Headwinds Facing the Construction Sector Overshadow Saint-Gobain's Growth Prospects - Morningstar",
-            "fuente": "Morningstar",
-            "sentimiento": 2
-          },
-          {
-            "titulo": "¿Por qué se dispara hoy la acción de Saint-Gobain? - Investing.com España",
-            "fuente": "Investing.com España",
-            "sentimiento": 1
-          },
-          {
-            "titulo": "Precio de acciones, noticias, cotización e historial de Compagnie de Saint-Gobain S.A. (SGO.PA) - Yahoo",
-            "fuente": "Yahoo",
-            "sentimiento": 0
-          }
-        ]
-      },
-      "rsi_14": 56.0,
-      "tendencia_tecnica": "alcista",
-      "sma50": 70.96,
-      "sma200": 73.99,
-      "tendencia_analistas": "empeorando",
-      "sector": "Industrials",
-      "resumen_negocio": "Compagnie de Saint-Gobain S.A., together with its subsidiaries, designs, manufactures, and distributes materials and solutions for the construction and industrial markets worldwide."
     },
     {
       "ticker": "IG.MI",
@@ -5426,6 +5362,75 @@
       "tendencia_analistas": "estable",
       "sector": "Industrials",
       "resumen_negocio": "CTT - Correios De Portugal, S.A., together with its subsidiaries, engages in reference postal business in Portugal and internationally. The company operates through three segments: E-Commerce Solutions, Mail and Services, and Banco CTT."
+    },
+    {
+      "ticker": "PRY.MI",
+      "descartado": false,
+      "nombre_empresa": "Prysmian S.p.A.",
+      "isin": null,
+      "precio_actual": 101.65,
+      "score": 27.1,
+      "consenso": "buy",
+      "precio_objetivo_medio": 150.4762,
+      "dispersion_pct": 95.8,
+      "momentum_30d_pct": -8.0,
+      "momentum_5d_pct": -4.9,
+      "fuerza_relativa_pct": -2.9,
+      "regimen_mercado": "adverso",
+      "indice_referencia": "^STOXX50E",
+      "version_scoring": 33,
+      "metodo_datos": "periodo_220d",
+      "vwap": 104.5852,
+      "vwap_distancia_pct": -2.81,
+      "vwap_anclaje": "resultados",
+      "puntos_vwap": -2.81,
+      "roe_pct": 16.8,
+      "margen_operativo_pct": 6.7,
+      "per": 25.3,
+      "puntos_fundamentales": 2.77,
+      "horquilla_pct": 0.98,
+      "coste_horquilla_200e": 1.96,
+      "liquidez_dia": 119099658.50772858,
+      "volumen_relativo": 0.76,
+      "volatilidad_diaria_pct": 3.86,
+      "sesiones_hasta_stop": 10,
+      "distancia_max_52s_pct": -35.2,
+      "catalizador_resultados": null,
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 6.7,
+        "pct_strong_buy": 19.0,
+        "pct_vender": 9.5,
+        "total_analistas": 21
+      },
+      "cotiza_en_euros": true,
+      "noticias": {
+        "sentimiento_total": 2,
+        "titulares": [
+          {
+            "titulo": "Prysmian obtiene un beneficio neto histórico de 1.270 millones en 2025 - El Periódico de la Energía",
+            "fuente": "El Periódico de la Energía",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "Prysmian raises guidance after its best quarter yet - Prysmian",
+            "fuente": "Prysmian",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "Precio de la acción de Prysmian (PRYMF), gráfico y análisis - www.debelegger.nl",
+            "fuente": "www.debelegger.nl",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "rsi_14": 43.6,
+      "tendencia_tecnica": "bajista",
+      "sma50": 108.38,
+      "sma200": 122.55,
+      "tendencia_analistas": "mejorando",
+      "sector": "Industrials",
+      "resumen_negocio": "Prysmian S.p.A., together with its subsidiaries, produces, distributes, and sells power and telecom cables and systems, and related accessories under the Prysmian, Draka, and General Cable brands worldwide."
     },
     {
       "ticker": "SEM.LS",
@@ -5634,75 +5639,6 @@
       "resumen_negocio": "Pernod Ricard SA produces and sells wines and spirits worldwide. The company offers whiskey, vodka, gin, rum, liqueur and bitters, champagne, tequila and mezcal, and aperitif under the brands Ricard, Mumm, Perrier-Jouët, Martell, Malibu, Ballantine's, Chivas, Beefeater, Jameson, Havana Club, Royal Salute, The Glenlivet, Absolut, KI NO BI, The Chuan, Midleton Very Rare, Rabbit Hole, Royal Salute, Secret Speyside..."
     },
     {
-      "ticker": "PRY.MI",
-      "descartado": false,
-      "nombre_empresa": "Prysmian S.p.A.",
-      "isin": null,
-      "precio_actual": 101.65,
-      "score": 25.8,
-      "consenso": "buy",
-      "precio_objetivo_medio": 150.4762,
-      "dispersion_pct": 95.8,
-      "momentum_30d_pct": -8.0,
-      "momentum_5d_pct": -4.9,
-      "fuerza_relativa_pct": -2.9,
-      "regimen_mercado": "adverso",
-      "indice_referencia": "^STOXX50E",
-      "version_scoring": 33,
-      "metodo_datos": "periodo_220d",
-      "vwap": 104.5852,
-      "vwap_distancia_pct": -2.81,
-      "vwap_anclaje": "resultados",
-      "puntos_vwap": -2.81,
-      "roe_pct": 16.8,
-      "margen_operativo_pct": 6.7,
-      "per": 25.3,
-      "puntos_fundamentales": 2.77,
-      "horquilla_pct": 0.98,
-      "coste_horquilla_200e": 1.96,
-      "liquidez_dia": 119099658.50772858,
-      "volumen_relativo": 0.76,
-      "volatilidad_diaria_pct": 3.86,
-      "sesiones_hasta_stop": 10,
-      "distancia_max_52s_pct": -35.2,
-      "catalizador_resultados": null,
-      "consenso_real": {
-        "excluida": false,
-        "empujon": 6.7,
-        "pct_strong_buy": 19.0,
-        "pct_vender": 9.5,
-        "total_analistas": 21
-      },
-      "cotiza_en_euros": true,
-      "noticias": {
-        "sentimiento_total": 1,
-        "titulares": [
-          {
-            "titulo": "Prysmian obtiene un beneficio neto histórico de 1.270 millones en 2025 - El Periódico de la Energía",
-            "fuente": "El Periódico de la Energía",
-            "sentimiento": 1
-          },
-          {
-            "titulo": "Precio de la acción de Prysmian (PRYMF), gráfico y análisis - www.debelegger.nl",
-            "fuente": "www.debelegger.nl",
-            "sentimiento": 0
-          },
-          {
-            "titulo": "Prysmian S.p.A. (PRYN.MX) Perspectivas de analistas, precios objetivo y recomendaciones - Yahoo",
-            "fuente": "Yahoo",
-            "sentimiento": 0
-          }
-        ]
-      },
-      "rsi_14": 43.6,
-      "tendencia_tecnica": "bajista",
-      "sma50": 108.38,
-      "sma200": 122.55,
-      "tendencia_analistas": "mejorando",
-      "sector": "Industrials",
-      "resumen_negocio": "Prysmian S.p.A., together with its subsidiaries, produces, distributes, and sells power and telecom cables and systems, and related accessories under the Prysmian, Draka, and General Cable brands worldwide."
-    },
-    {
       "ticker": "MG.TO",
       "descartado": false,
       "nombre_empresa": "Magna International Inc.",
@@ -5770,6 +5706,75 @@
       "tendencia_analistas": "estable",
       "sector": "Consumer Cyclical",
       "resumen_negocio": "Magna International Inc. operates as an automotive supplier in North America, Europe, the Asia Pacific, and internationally. It operates through four segments: Body Exteriors & Structures, Power & Vision, Seating Systems, and Complete Vehicles."
+    },
+    {
+      "ticker": "SGO.PA",
+      "descartado": false,
+      "nombre_empresa": "Compagnie de Saint-Gobain S.A.",
+      "isin": null,
+      "precio_actual": 74.56,
+      "score": 24.9,
+      "consenso": "buy",
+      "precio_objetivo_medio": 93.02353,
+      "dispersion_pct": 91.5,
+      "momentum_30d_pct": -1.8,
+      "momentum_5d_pct": -1.2,
+      "fuerza_relativa_pct": 3.3,
+      "regimen_mercado": "adverso",
+      "indice_referencia": "^STOXX50E",
+      "version_scoring": 33,
+      "metodo_datos": "periodo_220d",
+      "vwap": 74.6947,
+      "vwap_distancia_pct": -0.18,
+      "vwap_anclaje": "resultados",
+      "puntos_vwap": -0.18,
+      "roe_pct": 11.0,
+      "margen_operativo_pct": 10.8,
+      "per": 13.8,
+      "puntos_fundamentales": 3.82,
+      "horquilla_pct": null,
+      "coste_horquilla_200e": null,
+      "liquidez_dia": 75269389.0,
+      "volumen_relativo": 0.96,
+      "volatilidad_diaria_pct": 1.45,
+      "sesiones_hasta_stop": 74,
+      "distancia_max_52s_pct": -15.4,
+      "catalizador_resultados": null,
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 3.3,
+        "pct_strong_buy": 17.6,
+        "pct_vender": 5.9,
+        "total_analistas": 17
+      },
+      "cotiza_en_euros": true,
+      "noticias": {
+        "sentimiento_total": 1,
+        "titulares": [
+          {
+            "titulo": "¿Por qué se dispara hoy la acción de Saint-Gobain? - Investing.com España",
+            "fuente": "Investing.com España",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "Precio de acciones, noticias, cotización e historial de Compagnie de Saint-Gobain S.A. (SGO.PA) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "Saint-Gobain confirma perspectivas de margen tras subir ventas un 2,5% - Investing.com España",
+            "fuente": "Investing.com España",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "rsi_14": 56.0,
+      "tendencia_tecnica": "alcista",
+      "sma50": 70.96,
+      "sma200": 73.99,
+      "tendencia_analistas": "empeorando",
+      "sector": "Industrials",
+      "resumen_negocio": "Compagnie de Saint-Gobain S.A., together with its subsidiaries, designs, manufactures, and distributes materials and solutions for the construction and industrial markets worldwide."
     },
     {
       "ticker": "XYZ",
@@ -6322,75 +6327,6 @@
       "resumen_negocio": "Ibersol, S.G.P.S., S.A., through its subsidiaries, operates a network of restaurants in Portugal, Spain, and Angola. The company operates through Restaurants; Counters; Concessions, Travel, and Catering; and Other segments."
     },
     {
-      "ticker": "KESKOB.HE",
-      "descartado": false,
-      "nombre_empresa": "Kesko Oyj",
-      "isin": null,
-      "precio_actual": 25.76,
-      "score": 23.8,
-      "consenso": "buy",
-      "precio_objetivo_medio": 25.58333,
-      "dispersion_pct": 21.7,
-      "momentum_30d_pct": 3.5,
-      "momentum_5d_pct": 1.8,
-      "fuerza_relativa_pct": 8.6,
-      "regimen_mercado": "adverso",
-      "indice_referencia": "^STOXX50E",
-      "version_scoring": 33,
-      "metodo_datos": "periodo_220d",
-      "vwap": 25.2712,
-      "vwap_distancia_pct": 1.93,
-      "vwap_anclaje": "resultados",
-      "puntos_vwap": 1.93,
-      "roe_pct": 15.9,
-      "margen_operativo_pct": 5.1,
-      "per": 23.9,
-      "puntos_fundamentales": 2.58,
-      "horquilla_pct": 0.16,
-      "coste_horquilla_200e": 0.32,
-      "liquidez_dia": 18311265.655239105,
-      "volumen_relativo": 0.77,
-      "volatilidad_diaria_pct": 1.36,
-      "sesiones_hasta_stop": 84,
-      "distancia_max_52s_pct": -1.5,
-      "catalizador_resultados": null,
-      "consenso_real": {
-        "excluida": false,
-        "empujon": -9.7,
-        "pct_strong_buy": 0.0,
-        "pct_vender": 20.0,
-        "total_analistas": 5
-      },
-      "cotiza_en_euros": true,
-      "noticias": {
-        "sentimiento_total": 2,
-        "titulares": [
-          {
-            "titulo": "Nordea reanuda la cobertura de Kesko con recomendación de compra y un precio objetivo de 28 EUR - MarketScreener España",
-            "fuente": "MarketScreener España",
-            "sentimiento": 1
-          },
-          {
-            "titulo": "Hackean supermercados de Europa: Le suben temperatura a refrigeradores y pierden millones en comida - El Financiero",
-            "fuente": "El Financiero",
-            "sentimiento": 1
-          },
-          {
-            "titulo": "Las ventas comparables de Kesko cayeron un 0,8% en octubre - MarketScreener España",
-            "fuente": "MarketScreener España",
-            "sentimiento": 0
-          }
-        ]
-      },
-      "rsi_14": 58.5,
-      "tendencia_tecnica": "alcista",
-      "sma50": 24.78,
-      "sma200": 21.49,
-      "tendencia_analistas": "empeorando",
-      "sector": "Consumer Defensive",
-      "resumen_negocio": "Kesko Oyj engages in the chain operations in Finland, Sweden, Norway, Estonia, Latvia, Lithuania, Denmark, and Poland. The company operates through Grocery Trade, Building and Technical Trade, and Car Trade divisions."
-    },
-    {
       "ticker": "CSC.AX",
       "descartado": false,
       "nombre_empresa": "Capstone Copper Corp.",
@@ -6736,6 +6672,75 @@
       "resumen_negocio": "Norwegian Cruise Line Holdings Ltd., together with its subsidiaries, operates as a cruise company in North America, Europe, the Asia-Pacific, and internationally. It offers itineraries to destinations, such as Europe, Asia, Australia, New Zealand, South America, Africa, Canada, Bermuda, the Caribbean, and Alaska; and inter-island itinerary in Hawaii."
     },
     {
+      "ticker": "KESKOB.HE",
+      "descartado": false,
+      "nombre_empresa": "Kesko Oyj",
+      "isin": null,
+      "precio_actual": 25.76,
+      "score": 22.5,
+      "consenso": "buy",
+      "precio_objetivo_medio": 25.58333,
+      "dispersion_pct": 21.7,
+      "momentum_30d_pct": 3.5,
+      "momentum_5d_pct": 1.8,
+      "fuerza_relativa_pct": 8.6,
+      "regimen_mercado": "adverso",
+      "indice_referencia": "^STOXX50E",
+      "version_scoring": 33,
+      "metodo_datos": "periodo_220d",
+      "vwap": 25.2712,
+      "vwap_distancia_pct": 1.93,
+      "vwap_anclaje": "resultados",
+      "puntos_vwap": 1.93,
+      "roe_pct": 15.9,
+      "margen_operativo_pct": 5.1,
+      "per": 23.9,
+      "puntos_fundamentales": 2.58,
+      "horquilla_pct": 0.16,
+      "coste_horquilla_200e": 0.32,
+      "liquidez_dia": 18311265.655239105,
+      "volumen_relativo": 0.77,
+      "volatilidad_diaria_pct": 1.36,
+      "sesiones_hasta_stop": 84,
+      "distancia_max_52s_pct": -1.5,
+      "catalizador_resultados": null,
+      "consenso_real": {
+        "excluida": false,
+        "empujon": -9.7,
+        "pct_strong_buy": 0.0,
+        "pct_vender": 20.0,
+        "total_analistas": 5
+      },
+      "cotiza_en_euros": true,
+      "noticias": {
+        "sentimiento_total": 1,
+        "titulares": [
+          {
+            "titulo": "Nordea reanuda la cobertura de Kesko con recomendación de compra y un precio objetivo de 28 EUR - MarketScreener España",
+            "fuente": "MarketScreener España",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "Las ventas comparables de Kesko cayeron un 0,8% en octubre - MarketScreener España",
+            "fuente": "MarketScreener España",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "Precio de acciones, noticias, cotización e historial de Kesko Oyj (KESKOB.HE) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "rsi_14": 58.5,
+      "tendencia_tecnica": "alcista",
+      "sma50": 24.78,
+      "sma200": 21.49,
+      "tendencia_analistas": "empeorando",
+      "sector": "Consumer Defensive",
+      "resumen_negocio": "Kesko Oyj engages in the chain operations in Finland, Sweden, Norway, Estonia, Latvia, Lithuania, Denmark, and Poland. The company operates through Grocery Trade, Building and Technical Trade, and Car Trade divisions."
+    },
+    {
       "ticker": "ML.PA",
       "descartado": false,
       "nombre_empresa": "Compagnie Générale des Établissements Michelin Société en commandite par actions",
@@ -6872,75 +6877,6 @@
       "tendencia_analistas": "mejorando",
       "sector": "Basic Materials",
       "resumen_negocio": "Sandfire Resources Limited engages in the exploration, evaluation, and development of mineral tenements and projects. The company primarily explores for copper, gold, silver, lead, and zinc deposits."
-    },
-    {
-      "ticker": "REP.MC",
-      "descartado": false,
-      "nombre_empresa": "Repsol, S.A.",
-      "isin": null,
-      "precio_actual": 26.37,
-      "score": 21.7,
-      "consenso": "buy",
-      "precio_objetivo_medio": 31.40565,
-      "dispersion_pct": 60.3,
-      "momentum_30d_pct": -11.8,
-      "momentum_5d_pct": -8.3,
-      "fuerza_relativa_pct": -6.7,
-      "regimen_mercado": "adverso",
-      "indice_referencia": "^STOXX50E",
-      "version_scoring": 33,
-      "metodo_datos": "periodo_220d",
-      "vwap": 28.9638,
-      "vwap_distancia_pct": -8.96,
-      "vwap_anclaje": "resultados",
-      "puntos_vwap": -5.0,
-      "roe_pct": 21.1,
-      "margen_operativo_pct": 14.9,
-      "per": 4.7,
-      "puntos_fundamentales": 5.83,
-      "horquilla_pct": 0.38,
-      "coste_horquilla_200e": 0.76,
-      "liquidez_dia": 102260095.25409508,
-      "volumen_relativo": 1.28,
-      "volatilidad_diaria_pct": 2.14,
-      "sesiones_hasta_stop": 33,
-      "distancia_max_52s_pct": -16.4,
-      "catalizador_resultados": null,
-      "consenso_real": {
-        "excluida": false,
-        "empujon": -5.2,
-        "pct_strong_buy": 13.0,
-        "pct_vender": 13.0,
-        "total_analistas": 23
-      },
-      "cotiza_en_euros": true,
-      "noticias": {
-        "sentimiento_total": 3,
-        "titulares": [
-          {
-            "titulo": "HECHOS RELEVANTES.-REPSOL, S.A. Operaciones realizadas por Repsol, S.A. al amparo de su Programa de Recompra de acciones[...] - Bolsamania",
-            "fuente": "Bolsamania",
-            "sentimiento": 1
-          },
-          {
-            "titulo": "Repsol supera los 515 millones de litros de Diésel Nexa vendidos en sus dos primeros años - Interempresas Media",
-            "fuente": "Interempresas Media",
-            "sentimiento": 1
-          },
-          {
-            "titulo": "Repsol: Refining Profits Are Peaking, And So Is The Valuation (OTCMKTS:REPYY) - Seeking Alpha",
-            "fuente": "Seeking Alpha",
-            "sentimiento": 1
-          }
-        ]
-      },
-      "rsi_14": 37.4,
-      "tendencia_tecnica": "mixta",
-      "sma50": 29.08,
-      "sma200": 25.28,
-      "tendencia_analistas": "estable",
-      "sector": "Energy",
-      "resumen_negocio": "Repsol, S.A. operates as a multi-energy company in Spain, Peru, the United States, Portugal, and internationally. The Upstream segment engages in the exploration, development, and production of crude oil and natural gas reserves; and development of low-carbon geological solutions."
     },
     {
       "ticker": "METSO.HE",
@@ -7424,6 +7360,75 @@
       "tendencia_analistas": "mejorando",
       "sector": "Consumer Cyclical",
       "resumen_negocio": "Ford Motor Company develops, delivers, and services Ford trucks, sport utility vehicles, commercial vans and cars, and Lincoln luxury vehicles in the United States, Canada, the United Kingdom, Mexico, and internationally."
+    },
+    {
+      "ticker": "REP.MC",
+      "descartado": false,
+      "nombre_empresa": "Repsol, S.A.",
+      "isin": null,
+      "precio_actual": 26.37,
+      "score": 20.4,
+      "consenso": "buy",
+      "precio_objetivo_medio": 31.40565,
+      "dispersion_pct": 60.3,
+      "momentum_30d_pct": -11.8,
+      "momentum_5d_pct": -8.3,
+      "fuerza_relativa_pct": -6.7,
+      "regimen_mercado": "adverso",
+      "indice_referencia": "^STOXX50E",
+      "version_scoring": 33,
+      "metodo_datos": "periodo_220d",
+      "vwap": 28.9638,
+      "vwap_distancia_pct": -8.96,
+      "vwap_anclaje": "resultados",
+      "puntos_vwap": -5.0,
+      "roe_pct": 21.1,
+      "margen_operativo_pct": 14.9,
+      "per": 4.7,
+      "puntos_fundamentales": 5.83,
+      "horquilla_pct": 0.38,
+      "coste_horquilla_200e": 0.76,
+      "liquidez_dia": 102260095.25409508,
+      "volumen_relativo": 1.28,
+      "volatilidad_diaria_pct": 2.14,
+      "sesiones_hasta_stop": 33,
+      "distancia_max_52s_pct": -16.4,
+      "catalizador_resultados": null,
+      "consenso_real": {
+        "excluida": false,
+        "empujon": -5.2,
+        "pct_strong_buy": 13.0,
+        "pct_vender": 13.0,
+        "total_analistas": 23
+      },
+      "cotiza_en_euros": true,
+      "noticias": {
+        "sentimiento_total": 2,
+        "titulares": [
+          {
+            "titulo": "Repsol supera los 515 millones de litros de Diésel Nexa vendidos en sus dos primeros años - Interempresas Media",
+            "fuente": "Interempresas Media",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "Repsol: Refining Profits Are Peaking, And So Is The Valuation (OTCMKTS:REPYY) - Seeking Alpha",
+            "fuente": "Seeking Alpha",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "Gráfico de rentabilidades estacionales de Repsol SA (REP.SG) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "rsi_14": 37.4,
+      "tendencia_tecnica": "mixta",
+      "sma50": 29.08,
+      "sma200": 25.28,
+      "tendencia_analistas": "estable",
+      "sector": "Energy",
+      "resumen_negocio": "Repsol, S.A. operates as a multi-energy company in Spain, Peru, the United States, Portugal, and internationally. The Upstream segment engages in the exploration, development, and production of crude oil and natural gas reserves; and development of low-carbon geological solutions."
     },
     {
       "ticker": "STMPA.PA",
@@ -8116,75 +8121,6 @@
       "resumen_negocio": "A2A S.p.A. engages in the production, sale, and distribution of gas and electricity, and district heating in Italy and internationally. It generates electricity through hydroelectric, thermoelectric, photovoltaic, and wind plants; and sells and distributes gas."
     },
     {
-      "ticker": "FM.TO",
-      "descartado": false,
-      "nombre_empresa": "First Quantum Minerals Ltd.",
-      "isin": null,
-      "precio_actual": 27.78,
-      "score": 15.1,
-      "consenso": "buy",
-      "precio_objetivo_medio": 50.253063,
-      "dispersion_pct": 138.9,
-      "momentum_30d_pct": -16.1,
-      "momentum_5d_pct": 1.1,
-      "fuerza_relativa_pct": -8.8,
-      "regimen_mercado": "adverso",
-      "indice_referencia": "^GSPC",
-      "version_scoring": 33,
-      "metodo_datos": "periodo_220d",
-      "vwap": 29.7972,
-      "vwap_distancia_pct": -6.77,
-      "vwap_anclaje": "resultados",
-      "puntos_vwap": -5.0,
-      "roe_pct": 0.9,
-      "margen_operativo_pct": 18.2,
-      "per": 95.8,
-      "puntos_fundamentales": 1.75,
-      "horquilla_pct": 1.01,
-      "coste_horquilla_200e": 2.02,
-      "liquidez_dia": 79034497.26409912,
-      "volumen_relativo": 0.74,
-      "volatilidad_diaria_pct": 4.72,
-      "sesiones_hasta_stop": 6,
-      "distancia_max_52s_pct": -42.9,
-      "catalizador_resultados": null,
-      "consenso_real": {
-        "excluida": false,
-        "empujon": 7.9,
-        "pct_strong_buy": 36.4,
-        "pct_vender": 0.0,
-        "total_analistas": 22
-      },
-      "cotiza_en_euros": false,
-      "noticias": {
-        "sentimiento_total": 1,
-        "titulares": [
-          {
-            "titulo": "¿Por qué sube hoy la acción de First Quantum Minerals? - Investing.com España",
-            "fuente": "Investing.com España",
-            "sentimiento": 1
-          },
-          {
-            "titulo": "Panamá afirma que First Quantum acepta las condiciones para negociar la reapertura de la mina Cobre Panamá - MarketScreener España",
-            "fuente": "MarketScreener España",
-            "sentimiento": 0
-          },
-          {
-            "titulo": "Conversaciones sobre posible reapertura de la mina de cobre de Minera Panamá deben contemplar la participación ciudadana, reclama el sector privado - Infobae",
-            "fuente": "Infobae",
-            "sentimiento": 0
-          }
-        ]
-      },
-      "rsi_14": 52.5,
-      "tendencia_tecnica": "bajista",
-      "sma50": 32.39,
-      "sma200": 37.53,
-      "tendencia_analistas": "mejorando",
-      "sector": "Basic Materials",
-      "resumen_negocio": "First Quantum Minerals Ltd., together with its subsidiaries, engages in the exploration, development, and production of mineral properties. It primarily explores for copper, gold, nickel, silver, and zinc products."
-    },
-    {
       "ticker": "ENI.MI",
       "descartado": false,
       "nombre_empresa": "Eni S.p.A.",
@@ -8229,18 +8165,18 @@
         "sentimiento_total": 0,
         "titulares": [
           {
-            "titulo": "Eni adquiere acciones propias por un importe de 31 millones EUR - MarketScreener España",
-            "fuente": "MarketScreener España",
+            "titulo": "Eni S.p.A. (0TD2.L) stock price, news, quote and history - Yahoo Finance UK",
+            "fuente": "Yahoo Finance UK",
             "sentimiento": 0
           },
           {
-            "titulo": "Eni, interesada en evaluar el potencial en alta mar de Argelia; Descalzi se reúne con Tebboune - MarketScreener España",
-            "fuente": "MarketScreener España",
+            "titulo": "Eni: report on the purchase of treasury shares on 30 November 2026 - Nasdaq",
+            "fuente": "Nasdaq",
             "sentimiento": 0
           },
           {
-            "titulo": "La primera fase del proyecto de GNL de Eni en Argentina cubrirá el 9% de la demanda de gas de Italia y subirá al 14-15%, según su consejero delegado - MarketScreener España",
-            "fuente": "MarketScreener España",
+            "titulo": "Oil trader Mazzagatti sentenced in Milan for self-laundering - Reuters",
+            "fuente": "Reuters",
             "sentimiento": 0
           }
         ]
@@ -8390,6 +8326,75 @@
       "tendencia_analistas": "mejorando",
       "sector": "Technology",
       "resumen_negocio": "Hewlett Packard Enterprise Company, together with its subsidiaries, develops intelligent solutions in the United States, the Americas, Europe, the Middle East, Africa, the Asia Pacific, Japan, and internationally."
+    },
+    {
+      "ticker": "FM.TO",
+      "descartado": false,
+      "nombre_empresa": "First Quantum Minerals Ltd.",
+      "isin": null,
+      "precio_actual": 27.78,
+      "score": 13.8,
+      "consenso": "buy",
+      "precio_objetivo_medio": 50.253063,
+      "dispersion_pct": 138.9,
+      "momentum_30d_pct": -16.1,
+      "momentum_5d_pct": 1.1,
+      "fuerza_relativa_pct": -8.8,
+      "regimen_mercado": "adverso",
+      "indice_referencia": "^GSPC",
+      "version_scoring": 33,
+      "metodo_datos": "periodo_220d",
+      "vwap": 29.7972,
+      "vwap_distancia_pct": -6.77,
+      "vwap_anclaje": "resultados",
+      "puntos_vwap": -5.0,
+      "roe_pct": 0.9,
+      "margen_operativo_pct": 18.2,
+      "per": 95.8,
+      "puntos_fundamentales": 1.75,
+      "horquilla_pct": 1.01,
+      "coste_horquilla_200e": 2.02,
+      "liquidez_dia": 79034497.26409912,
+      "volumen_relativo": 0.74,
+      "volatilidad_diaria_pct": 4.72,
+      "sesiones_hasta_stop": 6,
+      "distancia_max_52s_pct": -42.9,
+      "catalizador_resultados": null,
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 7.9,
+        "pct_strong_buy": 36.4,
+        "pct_vender": 0.0,
+        "total_analistas": 22
+      },
+      "cotiza_en_euros": false,
+      "noticias": {
+        "sentimiento_total": 0,
+        "titulares": [
+          {
+            "titulo": "First Quantum Minerals Ltd. stock falls Thursday, underperforms market - MarketWatch",
+            "fuente": "MarketWatch",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "US in talks with Glencore, First Quantum to build copper smelter, FT reports - Reuters",
+            "fuente": "Reuters",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "First Quantum Minerals Ltd. stock rises Wednesday, outperforms market - MarketWatch",
+            "fuente": "MarketWatch",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "rsi_14": 52.5,
+      "tendencia_tecnica": "bajista",
+      "sma50": 32.39,
+      "sma200": 37.53,
+      "tendencia_analistas": "mejorando",
+      "sector": "Basic Materials",
+      "resumen_negocio": "First Quantum Minerals Ltd., together with its subsidiaries, engages in the exploration, development, and production of mineral properties. It primarily explores for copper, gold, nickel, silver, and zinc products."
     },
     {
       "ticker": "PDN.AX",
@@ -8668,75 +8673,6 @@
       "resumen_negocio": "Reddit, Inc. operates a digital community in the United States and internationally. The company's platform enables user to engage in conversations, explore passions, research new hobbies, exchange goods and services, create new communities and experiences, share laughs, and find belonging."
     },
     {
-      "ticker": "STERV.HE",
-      "descartado": false,
-      "nombre_empresa": "Stora Enso Oyj",
-      "isin": null,
-      "precio_actual": 8.798,
-      "score": 10.8,
-      "consenso": "buy",
-      "precio_objetivo_medio": 11.27692,
-      "dispersion_pct": 58.8,
-      "momentum_30d_pct": -8.8,
-      "momentum_5d_pct": -2.5,
-      "fuerza_relativa_pct": -3.7,
-      "regimen_mercado": "adverso",
-      "indice_referencia": "^STOXX50E",
-      "version_scoring": 33,
-      "metodo_datos": "periodo_220d",
-      "vwap": 9.2322,
-      "vwap_distancia_pct": -4.7,
-      "vwap_anclaje": "resultados",
-      "puntos_vwap": -4.7,
-      "roe_pct": 3.7,
-      "margen_operativo_pct": 2.1,
-      "per": 18.3,
-      "puntos_fundamentales": 1.81,
-      "horquilla_pct": 0.09,
-      "coste_horquilla_200e": 0.18,
-      "liquidez_dia": 16349406.223973751,
-      "volumen_relativo": 1.02,
-      "volatilidad_diaria_pct": 1.12,
-      "sesiones_hasta_stop": 124,
-      "distancia_max_52s_pct": -25.0,
-      "catalizador_resultados": null,
-      "consenso_real": {
-        "excluida": false,
-        "empujon": -5.2,
-        "pct_strong_buy": 0.0,
-        "pct_vender": 14.3,
-        "total_analistas": 14
-      },
-      "cotiza_en_euros": true,
-      "noticias": {
-        "sentimiento_total": 2,
-        "titulares": [
-          {
-            "titulo": "Stora Enso: beneficio operativo ajustado del Q3 sube un 28% - Investing.com España",
-            "fuente": "Investing.com España",
-            "sentimiento": 2
-          },
-          {
-            "titulo": "El cierre de una planta de madera de Stora Enso en Suecia afectará a 60 empleados - MarketScreener España",
-            "fuente": "MarketScreener España",
-            "sentimiento": 0
-          },
-          {
-            "titulo": "Stora Enso vende el complejo de su antigua fábrica en Kemi - MarketScreener España",
-            "fuente": "MarketScreener España",
-            "sentimiento": 0
-          }
-        ]
-      },
-      "rsi_14": 43.0,
-      "tendencia_tecnica": "bajista",
-      "sma50": 9.49,
-      "sma200": 9.73,
-      "tendencia_analistas": "empeorando",
-      "sector": "Consumer Cyclical",
-      "resumen_negocio": "Stora Enso Oyj provides renewable solutions for the packaging, biomaterials, wooden constructions, and paper industries in Finland and internationally. It operates through Packaging Materials, Packaging Solutions, Biomaterials, Wood Products, Forest, and Other segments."
-    },
-    {
       "ticker": "BESI.AS",
       "descartado": false,
       "nombre_empresa": "BE Semiconductor Industries N.V.",
@@ -8875,6 +8811,75 @@
       "resumen_negocio": "UPM-Kymmene Oyj, together with its subsidiaries, engages in the forest-based bioindustry worldwide. The company offers softwood, birch, and eucalyptus pulp for tissue, specialty papers, packaging papers, graphic papers, and board; sawn timber for joinery, packaging, furniture, planning, and construction industries; and wood-based renewable diesel and renewable naphtha for transport and petrochemical industry."
     },
     {
+      "ticker": "STERV.HE",
+      "descartado": false,
+      "nombre_empresa": "Stora Enso Oyj",
+      "isin": null,
+      "precio_actual": 8.798,
+      "score": 8.2,
+      "consenso": "buy",
+      "precio_objetivo_medio": 11.27692,
+      "dispersion_pct": 58.8,
+      "momentum_30d_pct": -8.8,
+      "momentum_5d_pct": -2.5,
+      "fuerza_relativa_pct": -3.7,
+      "regimen_mercado": "adverso",
+      "indice_referencia": "^STOXX50E",
+      "version_scoring": 33,
+      "metodo_datos": "periodo_220d",
+      "vwap": 9.2322,
+      "vwap_distancia_pct": -4.7,
+      "vwap_anclaje": "resultados",
+      "puntos_vwap": -4.7,
+      "roe_pct": 3.7,
+      "margen_operativo_pct": 2.1,
+      "per": 18.3,
+      "puntos_fundamentales": 1.81,
+      "horquilla_pct": 0.09,
+      "coste_horquilla_200e": 0.18,
+      "liquidez_dia": 16349406.223973751,
+      "volumen_relativo": 1.02,
+      "volatilidad_diaria_pct": 1.12,
+      "sesiones_hasta_stop": 124,
+      "distancia_max_52s_pct": -25.0,
+      "catalizador_resultados": null,
+      "consenso_real": {
+        "excluida": false,
+        "empujon": -5.2,
+        "pct_strong_buy": 0.0,
+        "pct_vender": 14.3,
+        "total_analistas": 14
+      },
+      "cotiza_en_euros": true,
+      "noticias": {
+        "sentimiento_total": 0,
+        "titulares": [
+          {
+            "titulo": "Stora Enso Oyj (STERV.HE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+            "fuente": "Yahoo! Finance Canada",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "Stora Enso completes negotiations on personnel impact at Gruvön sawmill - Cision News",
+            "fuente": "Cision News",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "White & Case advises Stora Enso Oyj on separation and listing of Bergslagets Skogar AB - White & Case LLP",
+            "fuente": "White & Case LLP",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "rsi_14": 43.0,
+      "tendencia_tecnica": "bajista",
+      "sma50": 9.49,
+      "sma200": 9.73,
+      "tendencia_analistas": "empeorando",
+      "sector": "Consumer Cyclical",
+      "resumen_negocio": "Stora Enso Oyj provides renewable solutions for the packaging, biomaterials, wooden constructions, and paper industries in Finland and internationally. It operates through Packaging Materials, Packaging Solutions, Biomaterials, Wood Products, Forest, and Other segments."
+    },
+    {
       "ticker": "NOKIA.HE",
       "descartado": false,
       "nombre_empresa": "Nokia Oyj",
@@ -8944,75 +8949,6 @@
       "resumen_negocio": "Nokia Oyj, together with its subsidiaries, provides mobile, fixed, and cloud network solutions in North and Latin America, Greater China, India, Asia Pacific, Europe, the Middle East, and Africa."
     },
     {
-      "ticker": "OUT1V.HE",
-      "descartado": false,
-      "nombre_empresa": "Outokumpu Oyj",
-      "isin": null,
-      "precio_actual": 3.244,
-      "score": 5.8,
-      "consenso": "buy",
-      "precio_objetivo_medio": 4.7,
-      "dispersion_pct": 75.8,
-      "momentum_30d_pct": -13.3,
-      "momentum_5d_pct": -4.1,
-      "fuerza_relativa_pct": -8.2,
-      "regimen_mercado": "adverso",
-      "indice_referencia": "^STOXX50E",
-      "version_scoring": 33,
-      "metodo_datos": "periodo_220d",
-      "vwap": 3.4676,
-      "vwap_distancia_pct": -6.45,
-      "vwap_anclaje": "resultados",
-      "puntos_vwap": -5.0,
-      "roe_pct": -0.7,
-      "margen_operativo_pct": 0.0,
-      "per": null,
-      "puntos_fundamentales": 0.0,
-      "horquilla_pct": 0.25,
-      "coste_horquilla_200e": 0.5,
-      "liquidez_dia": 4770868.016727686,
-      "volumen_relativo": 0.78,
-      "volatilidad_diaria_pct": 2.41,
-      "sesiones_hasta_stop": 26,
-      "distancia_max_52s_pct": -46.9,
-      "catalizador_resultados": null,
-      "consenso_real": {
-        "excluida": false,
-        "empujon": -5.2,
-        "pct_strong_buy": 0.0,
-        "pct_vender": 16.7,
-        "total_analistas": 12
-      },
-      "cotiza_en_euros": true,
-      "noticias": {
-        "sentimiento_total": 0,
-        "titulares": [
-          {
-            "titulo": "Las acciones de Outokumpu caen un 5% tras la rebaja de JPMorgan - Investing.com España",
-            "fuente": "Investing.com España",
-            "sentimiento": -2
-          },
-          {
-            "titulo": "Outokumpu invests to expand higher-value ferrochrome offering to drive earnings growth and strengthen resilience - Cision News",
-            "fuente": "Cision News",
-            "sentimiento": 2
-          },
-          {
-            "titulo": "Outokumpu paraliza una inversión de 200 millones EUR - MarketScreener España",
-            "fuente": "MarketScreener España",
-            "sentimiento": 0
-          }
-        ]
-      },
-      "rsi_14": 41.2,
-      "tendencia_tecnica": "bajista",
-      "sma50": 4.09,
-      "sma200": 5.02,
-      "tendencia_analistas": "empeorando",
-      "sector": "Basic Materials",
-      "resumen_negocio": "Outokumpu Oyj produces and sells various stainless-steel products in Finland, Germany, Italy, the United Kingdom, other European countries, North America, the Asia-Pacific, and internationally."
-    },
-    {
       "ticker": "BE",
       "descartado": false,
       "nombre_empresa": "Bloom Energy Corporation",
@@ -9080,6 +9016,75 @@
       "tendencia_analistas": "mejorando",
       "sector": "Industrials",
       "resumen_negocio": "Bloom Energy Corporation designs, manufactures, sells, and installs solid oxide fuel cell systems for on-site power generation in the United States and internationally. It offers Bloom Energy Server, an energy server platform to convert fuel, such as natural gas, biogas, hydrogen, or a blend of these fuels, into electricity through a non-combustion electrochemical process."
+    },
+    {
+      "ticker": "OUT1V.HE",
+      "descartado": false,
+      "nombre_empresa": "Outokumpu Oyj",
+      "isin": null,
+      "precio_actual": 3.244,
+      "score": 3.2,
+      "consenso": "buy",
+      "precio_objetivo_medio": 4.7,
+      "dispersion_pct": 75.8,
+      "momentum_30d_pct": -13.3,
+      "momentum_5d_pct": -4.1,
+      "fuerza_relativa_pct": -8.2,
+      "regimen_mercado": "adverso",
+      "indice_referencia": "^STOXX50E",
+      "version_scoring": 33,
+      "metodo_datos": "periodo_220d",
+      "vwap": 3.4676,
+      "vwap_distancia_pct": -6.45,
+      "vwap_anclaje": "resultados",
+      "puntos_vwap": -5.0,
+      "roe_pct": -0.7,
+      "margen_operativo_pct": 0.0,
+      "per": null,
+      "puntos_fundamentales": 0.0,
+      "horquilla_pct": 0.25,
+      "coste_horquilla_200e": 0.5,
+      "liquidez_dia": 4770868.016727686,
+      "volumen_relativo": 0.78,
+      "volatilidad_diaria_pct": 2.41,
+      "sesiones_hasta_stop": 26,
+      "distancia_max_52s_pct": -46.9,
+      "catalizador_resultados": null,
+      "consenso_real": {
+        "excluida": false,
+        "empujon": -5.2,
+        "pct_strong_buy": 0.0,
+        "pct_vender": 16.7,
+        "total_analistas": 12
+      },
+      "cotiza_en_euros": true,
+      "noticias": {
+        "sentimiento_total": -2,
+        "titulares": [
+          {
+            "titulo": "Las acciones de Outokumpu caen un 5% tras la rebaja de JPMorgan - Investing.com España",
+            "fuente": "Investing.com España",
+            "sentimiento": -2
+          },
+          {
+            "titulo": "Outokumpu invests to expand higher-value ferrochrome offering to drive earnings growth and strengthen resilience - Cision News",
+            "fuente": "Cision News",
+            "sentimiento": 2
+          },
+          {
+            "titulo": "Earnings Miss: Outokumpu Oyj Missed EPS By 15% And Analysts Are Revising Their Forecasts - Webull",
+            "fuente": "Webull",
+            "sentimiento": -2
+          }
+        ]
+      },
+      "rsi_14": 41.2,
+      "tendencia_tecnica": "bajista",
+      "sma50": 4.09,
+      "sma200": 5.02,
+      "tendencia_analistas": "empeorando",
+      "sector": "Basic Materials",
+      "resumen_negocio": "Outokumpu Oyj produces and sells various stainless-steel products in Finland, Germany, Italy, the United Kingdom, other European countries, North America, the Asia-Pacific, and internationally."
     },
     {
       "ticker": "RNO.PA",
@@ -9156,7 +9161,7 @@
       "nombre_empresa": "NVIDIA Corporation",
       "isin": null,
       "precio_actual": 127.53,
-      "score": 0.4,
+      "score": 1.7,
       "consenso": "buy",
       "precio_objetivo_medio": 233.15932,
       "dispersion_pct": 159.3,
@@ -9192,7 +9197,7 @@
       },
       "cotiza_en_euros": false,
       "noticias": {
-        "sentimiento_total": 1,
+        "sentimiento_total": 2,
         "titulares": [
           {
             "titulo": "NVIDIA Corporation : UBS da una recomendación de compra - MarketScreener España",
@@ -9205,9 +9210,9 @@
             "sentimiento": 1
           },
           {
-            "titulo": "I’m a Marine veteran responsible for my defense company’s security clearance, and the Nvidia story revealed what every tech board is missing - Fortune",
-            "fuente": "Fortune",
-            "sentimiento": -1
+            "titulo": "Las acciones de Nvidia se mantienen cerca de su mínimo de 2026 antes de la cuarta audiencia en el Congreso de Jensen Huang - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
           }
         ]
       },
