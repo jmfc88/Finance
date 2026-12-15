@@ -62540,7 +62540,7 @@
     "id": "BCP.LS-2026-12-03",
     "ticker": "BCP.LS",
     "nombre": "Banco Comercial Português, S.A.",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-12-03",
     "precio_entrada": 1.093,
     "acciones": 91.491308,
@@ -62607,6 +62607,48 @@
       },
       "profundizacion": null,
       "resumen_negocio": "Banco Comercial Português, S.A. engages in the provision of various banking and financial products and services in Portugal and internationally. The company operates through Retail Banking; Companies and Corporate; Private Banking; International Business, and Other segments."
+    },
+    "precio_salida": 1.0265,
+    "fecha_salida": "2026-12-15",
+    "sesiones": 8,
+    "motivo_salida": "stop inicial",
+    "rentabilidad_bruta_pct": -6.08,
+    "rentabilidad_neta_pct": -8.08,
+    "resultado_neto_eur": -8.08,
+    "indice_pct": -3.31,
+    "vs_indice_pct": -4.77,
+    "rentabilidad_7d_pct": -4.3,
+    "exito": false,
+    "llego_al_objetivo": false,
+    "sesiones_hasta_equilibrio": null,
+    "precio_equilibrio": 1.1149,
+    "estado_resultado": "perdida",
+    "explicacion": "Aguanto un tiempo y acabo saltando el stop con perdida. La tesis tardo en romperse; puede ser el mercado y no la seleccion.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": -8.08,
+        "neto_pct": -8.08,
+        "sesiones": 8,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": -5.66,
+        "neto_pct": -5.66,
+        "sesiones": 6,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": -6.78,
+        "neto_pct": -6.78,
+        "sesiones": 6,
+        "motivo": "stop inicial"
+      },
+      "stop corto (5%)": {
+        "neto_eur": -7.0,
+        "neto_pct": -7.0,
+        "sesiones": 8,
+        "motivo": "stop-loss"
+      }
     }
   },
   {
@@ -62734,7 +62776,7 @@
     "id": "BZU.MI-2026-12-03",
     "ticker": "BZU.MI",
     "nombre": "Buzzi S.p.A.",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-12-03",
     "precio_entrada": 45.09,
     "acciones": 2.217787,
@@ -62801,6 +62843,54 @@
       },
       "profundizacion": null,
       "resumen_negocio": "Buzzi S.p.A., together with its subsidiaries, manufactures, distributes, and sells cement, ready-mix concrete, and natural aggregates. It has operations primarily in Italy, United States of America, Germany, Luxembourg, Netherlands, United Arab Emirates, Poland, Czech Republic and Slovakia, Brazil, Russia, Algeria, Slovenia, and Mexico."
+    },
+    "precio_salida": 42.3485,
+    "fecha_salida": "2026-12-15",
+    "sesiones": 8,
+    "motivo_salida": "stop inicial",
+    "rentabilidad_bruta_pct": -6.08,
+    "rentabilidad_neta_pct": -8.08,
+    "resultado_neto_eur": -8.08,
+    "indice_pct": -3.31,
+    "vs_indice_pct": -4.77,
+    "rentabilidad_7d_pct": -3.99,
+    "exito": false,
+    "llego_al_objetivo": false,
+    "sesiones_hasta_equilibrio": null,
+    "precio_equilibrio": 45.9918,
+    "estado_resultado": "perdida",
+    "explicacion": "Aguanto un tiempo y acabo saltando el stop con perdida. La tesis tardo en romperse; puede ser el mercado y no la seleccion.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": -8.08,
+        "neto_pct": -8.08,
+        "sesiones": 8,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": -5.48,
+        "neto_pct": -5.48,
+        "sesiones": 5,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": -6.58,
+        "neto_pct": -6.58,
+        "sesiones": 6,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x4": {
+        "neto_eur": -8.77,
+        "neto_pct": -8.77,
+        "sesiones": 8,
+        "motivo": "stop inicial"
+      },
+      "stop corto (5%)": {
+        "neto_eur": -7.0,
+        "neto_pct": -7.0,
+        "sesiones": 6,
+        "motivo": "stop-loss"
+      }
     }
   },
   {
@@ -67246,6 +67336,243 @@
         ]
       },
       "resumen_negocio": "Genesis Minerals Limited engages in the gold mining, project development, and exploration activities in Western Australia. Its flagship project is the Tower Hill project located in Leonora district."
+    }
+  },
+  {
+    "id": "AI.PA-2026-12-15",
+    "ticker": "AI.PA",
+    "nombre": "L'Air Liquide S.A.",
+    "estado": "abierta",
+    "fecha_entrada": "2026-12-15",
+    "precio_entrada": 185.56,
+    "acciones": 0.538909,
+    "invertido": 100.0,
+    "posicion_ranking": 5,
+    "tramo": "1-10",
+    "score": 52.5,
+    "potencial_pct": 10.4,
+    "tarjeta": {
+      "ticker": "AI.PA",
+      "nombre_empresa": "L'Air Liquide S.A.",
+      "isin": null,
+      "sector": "Basic Materials",
+      "score": 52.5,
+      "version_scoring": 33,
+      "precio_actual": 185.56,
+      "consenso": "strong_buy",
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 6.8,
+        "pct_strong_buy": 20.0,
+        "pct_vender": 0.0,
+        "total_analistas": 20
+      },
+      "precio_objetivo_medio": 204.775,
+      "dispersion_pct": 32.0,
+      "momentum_30d_pct": -4.0,
+      "momentum_5d_pct": -4.3,
+      "fuerza_relativa_pct": 0.9,
+      "regimen_mercado": "adverso",
+      "indice_referencia": "^STOXX50E",
+      "rsi_14": 42.3,
+      "tendencia_tecnica": "alcista",
+      "sma50": 183.71,
+      "sma200": 170.4,
+      "tendencia_analistas": "estable",
+      "catalizador_resultados": null,
+      "cotiza_en_euros": true,
+      "liquidez_dia": 172671390.02015686,
+      "volumen_relativo": 1.07,
+      "volatilidad_diaria_pct": 0.92,
+      "sesiones_hasta_stop": 183,
+      "distancia_max_52s_pct": -4.8,
+      "metodo_datos": "periodo_220d",
+      "noticias": {
+        "sentimiento_total": 4,
+        "titulares": [
+          {
+            "titulo": "Air Liquide sube tras conocerse que Elliott ha tomado posición y presiona por mejoras de márgenes - Investing.com España",
+            "fuente": "Investing.com España",
+            "sentimiento": 2
+          },
+          {
+            "titulo": "Air Liquide : Obtiene una recomendación de compra de Jefferies - MarketScreener España",
+            "fuente": "MarketScreener España",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "Air Liquide Stock: Raising Fair Value on Stronger Outlook - Morningstar",
+            "fuente": "Morningstar",
+            "sentimiento": 1
+          }
+        ]
+      },
+      "profundizacion": {
+        "sentimiento_adicional": 0,
+        "puntos_roe_sostenido": 2.32,
+        "verificado": true,
+        "ajuste": 0,
+        "titulares_adicionales": []
+      },
+      "resumen_negocio": "L'Air Liquide S.A. provides gases, technologies, and services for the industrial and health sectors in Europe, the Americas, the Asia Pacific, the Middle East, and Africa. It operates in Gas & Services, and Engineering & Construction segments."
+    }
+  },
+  {
+    "id": "IAG.MC-2026-12-15",
+    "ticker": "IAG.MC",
+    "nombre": "International Consolidated Airlines Group S.A.",
+    "estado": "abierta",
+    "fecha_entrada": "2026-12-15",
+    "precio_entrada": 5.544,
+    "acciones": 18.037518,
+    "invertido": 100.0,
+    "posicion_ranking": 13,
+    "tramo": "11-20",
+    "score": 48.9,
+    "potencial_pct": 13.7,
+    "tarjeta": {
+      "ticker": "IAG.MC",
+      "nombre_empresa": "International Consolidated Airlines Group S.A.",
+      "isin": null,
+      "sector": "Industrials",
+      "score": 48.9,
+      "version_scoring": 33,
+      "precio_actual": 5.544,
+      "consenso": "buy",
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 8.6,
+        "pct_strong_buy": 45.5,
+        "pct_vender": 0.0,
+        "total_analistas": 11
+      },
+      "precio_objetivo_medio": 6.30455,
+      "dispersion_pct": 45.3,
+      "momentum_30d_pct": 2.9,
+      "momentum_5d_pct": 2.4,
+      "fuerza_relativa_pct": 7.8,
+      "regimen_mercado": "adverso",
+      "indice_referencia": "^STOXX50E",
+      "rsi_14": 78.3,
+      "tendencia_tecnica": "alcista",
+      "sma50": 5.16,
+      "sma200": 4.87,
+      "tendencia_analistas": "estable",
+      "catalizador_resultados": null,
+      "cotiza_en_euros": true,
+      "liquidez_dia": 20154868.30175495,
+      "volumen_relativo": 1.28,
+      "volatilidad_diaria_pct": 1.54,
+      "sesiones_hasta_stop": 65,
+      "distancia_max_52s_pct": -1.5,
+      "metodo_datos": "periodo_220d",
+      "noticias": {
+        "sentimiento_total": 2,
+        "titulares": [
+          {
+            "titulo": "International Consolidated Airlines Group, S.A. : Bernstein mantiene una recomendación de compra. - MarketScreener España",
+            "fuente": "MarketScreener España",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "HECHOS RELEVANTES.-INTERNATIONAL CONSOLIDATED AIRLINES GROUP, S.A. La Sociedad remite información sobre las operaciones[...] - Bolsamania",
+            "fuente": "Bolsamania",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "Precio de acciones, noticias, cotización e historial de International Consolidated Airlines Group S.A. (ICAGY) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "profundizacion": {
+        "sentimiento_adicional": 1,
+        "puntos_roe_sostenido": 3.0,
+        "verificado": true,
+        "ajuste": 0,
+        "titulares_adicionales": [
+          {
+            "titulo": "International Consolidated Airlines Group, S.A. : Bernstein mantiene una recomendación de compra. - MarketScreener España",
+            "fuente": "MarketScreener España",
+            "sentimiento": 1
+          }
+        ]
+      },
+      "resumen_negocio": "International Consolidated Airlines Group S.A., together with its subsidiaries, engages in the provision of passenger and cargo transportation services in the North Atlantic, Latin America, the Caribbean, Europe, Africa, the Middle East, South Asia, the Asia Pacific, and internationally."
+    }
+  },
+  {
+    "id": "IDR.MC-2026-12-15",
+    "ticker": "IDR.MC",
+    "nombre": "Indra Sistemas, S.A.",
+    "estado": "abierta",
+    "fecha_entrada": "2026-12-15",
+    "precio_entrada": 67.54,
+    "acciones": 1.480604,
+    "invertido": 100.0,
+    "posicion_ranking": 29,
+    "tramo": "21-30",
+    "score": 40.1,
+    "potencial_pct": 9.3,
+    "tarjeta": {
+      "ticker": "IDR.MC",
+      "nombre_empresa": "Indra Sistemas, S.A.",
+      "isin": null,
+      "sector": "Technology",
+      "score": 40.1,
+      "version_scoring": 33,
+      "precio_actual": 67.54,
+      "consenso": "buy",
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 3.2,
+        "pct_strong_buy": 12.5,
+        "pct_vender": 0.0,
+        "total_analistas": 16
+      },
+      "precio_objetivo_medio": 73.825,
+      "dispersion_pct": 83.0,
+      "momentum_30d_pct": 17.1,
+      "momentum_5d_pct": 1.4,
+      "fuerza_relativa_pct": 22.0,
+      "regimen_mercado": "adverso",
+      "indice_referencia": "^STOXX50E",
+      "rsi_14": 90.3,
+      "tendencia_tecnica": "alcista",
+      "sma50": 60.66,
+      "sma200": 56.34,
+      "tendencia_analistas": "estable",
+      "catalizador_resultados": null,
+      "cotiza_en_euros": true,
+      "liquidez_dia": 51443077.03296089,
+      "volumen_relativo": 0.74,
+      "volatilidad_diaria_pct": 2.42,
+      "sesiones_hasta_stop": 26,
+      "distancia_max_52s_pct": -1.2,
+      "metodo_datos": "periodo_220d",
+      "noticias": {
+        "sentimiento_total": 11,
+        "titulares": [
+          {
+            "titulo": "Berenberg actualiza el modelo de Indra Sistemas en medio de una mejora en sus objetivos a mediano plazo; mantiene la recomendación de compra. - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 2
+          },
+          {
+            "titulo": "Berenberg actualiza su modelo de Indra tras la mejora de sus objetivos a medio plazo y mantiene la recomendación de compra - MarketScreener España",
+            "fuente": "MarketScreener España",
+            "sentimiento": 2
+          },
+          {
+            "titulo": "Berenberg Updates Indra Sistemas Model Amid Upgraded Medium-term Targets; Buy Rating Kept - www.marketscreener.com",
+            "fuente": "www.marketscreener.com",
+            "sentimiento": 2
+          }
+        ]
+      },
+      "profundizacion": null,
+      "resumen_negocio": "Indra Sistemas, S.A., together with its subsidiaries, provides technology services for the defense, aerospace, and advanced digital technologies sectors in Spain, Brazil, the rest of America, Italy, the rest of Europe, Asia, the Middle East, and Africa."
     }
   }
 ]
