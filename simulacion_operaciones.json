@@ -56990,7 +56990,7 @@
     "id": "WKL.AS-2026-11-19",
     "ticker": "WKL.AS",
     "nombre": "Wolters Kluwer N.V.",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-11-19",
     "precio_entrada": 86.32,
     "acciones": 1.15848,
@@ -57057,6 +57057,48 @@
       },
       "profundizacion": null,
       "resumen_negocio": "Wolters Kluwer N.V. provides information, software solutions, and services for professionals in the Netherlands, rest of Europe, the United States, Canada, the Asia Pacific, and internationally."
+    },
+    "precio_salida": 93.7133,
+    "fecha_salida": "2026-12-16",
+    "sesiones": 19,
+    "motivo_salida": "stop subido",
+    "rentabilidad_bruta_pct": 8.56,
+    "rentabilidad_neta_pct": 6.56,
+    "resultado_neto_eur": 6.56,
+    "indice_pct": -2.7,
+    "vs_indice_pct": 9.26,
+    "rentabilidad_7d_pct": 1.88,
+    "exito": true,
+    "llego_al_objetivo": true,
+    "sesiones_hasta_equilibrio": 12,
+    "precio_equilibrio": 88.0464,
+    "estado_resultado": "beneficio",
+    "explicacion": "Dejo 6.56 EUR limpios: por encima del liston de los 5 EUR.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": 6.56,
+        "neto_pct": 6.56,
+        "sesiones": 19,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": -5.98,
+        "neto_pct": -5.98,
+        "sesiones": 2,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": 6.56,
+        "neto_pct": 6.56,
+        "sesiones": 19,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x4": {
+        "neto_eur": 6.56,
+        "neto_pct": 6.56,
+        "sesiones": 19,
+        "motivo": "stop subido"
+      }
     }
   },
   {
@@ -62070,7 +62112,7 @@
     "id": "BPE.MI-2026-12-03",
     "ticker": "BPE.MI",
     "nombre": "BPER Banca SpA",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-12-03",
     "precio_entrada": 12.476,
     "acciones": 8.01539,
@@ -62154,6 +62196,48 @@
         ]
       },
       "resumen_negocio": "BPER Banca SpA engages in the provision of banking products and services for individuals, and businesses and professionals in Italy and internationally. It offers current and saving accounts, loans, mortgages, insurance and social security, and digital banking and related services; cards; and investments and savings products and services."
+    },
+    "precio_salida": 11.7175,
+    "fecha_salida": "2026-12-16",
+    "sesiones": 9,
+    "motivo_salida": "stop inicial",
+    "rentabilidad_bruta_pct": -6.08,
+    "rentabilidad_neta_pct": -8.08,
+    "resultado_neto_eur": -8.08,
+    "indice_pct": -4.38,
+    "vs_indice_pct": -3.7,
+    "rentabilidad_7d_pct": -2.79,
+    "exito": false,
+    "llego_al_objetivo": false,
+    "sesiones_hasta_equilibrio": null,
+    "precio_equilibrio": 12.7255,
+    "estado_resultado": "perdida",
+    "explicacion": "Aguanto un tiempo y acabo saltando el stop con perdida. La tesis tardo en romperse; puede ser el mercado y no la seleccion.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": -8.08,
+        "neto_pct": -8.08,
+        "sesiones": 9,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": -5.86,
+        "neto_pct": -5.86,
+        "sesiones": 6,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": -7.03,
+        "neto_pct": -7.03,
+        "sesiones": 6,
+        "motivo": "stop inicial"
+      },
+      "stop corto (5%)": {
+        "neto_eur": -7.0,
+        "neto_pct": -7.0,
+        "sesiones": 6,
+        "motivo": "stop-loss"
+      }
     }
   },
   {
@@ -68625,6 +68709,269 @@
         ]
       },
       "resumen_negocio": "Engie SA engages in renewables and decentralized and low-carbon energy networks in France, Europe, North America, Asia, the Middle East, Oceania, South America, Africa, and internationally."
+    }
+  },
+  {
+    "id": "LTMC.MI-2026-12-16",
+    "ticker": "LTMC.MI",
+    "nombre": "Lottomatica Group S.p.A.",
+    "estado": "abierta",
+    "fecha_entrada": "2026-12-16",
+    "precio_entrada": 29.19,
+    "acciones": 3.425831,
+    "invertido": 100.0,
+    "posicion_ranking": 1,
+    "tramo": "1-10",
+    "score": 63.0,
+    "potencial_pct": 17.4,
+    "tarjeta": {
+      "ticker": "LTMC.MI",
+      "nombre_empresa": "Lottomatica Group S.p.A.",
+      "isin": null,
+      "sector": "Consumer Cyclical",
+      "score": 63.0,
+      "version_scoring": 33,
+      "precio_actual": 29.19,
+      "consenso": "strong_buy",
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 10.6,
+        "pct_strong_buy": 23.5,
+        "pct_vender": 0.0,
+        "total_analistas": 17
+      },
+      "precio_objetivo_medio": 34.27353,
+      "dispersion_pct": 24.6,
+      "momentum_30d_pct": 9.9,
+      "momentum_5d_pct": 0.0,
+      "fuerza_relativa_pct": 14.0,
+      "regimen_mercado": "adverso",
+      "indice_referencia": "^STOXX50E",
+      "rsi_14": 78.2,
+      "tendencia_tecnica": "alcista",
+      "sma50": 26.49,
+      "sma200": 25.64,
+      "tendencia_analistas": "mejorando",
+      "catalizador_resultados": null,
+      "cotiza_en_euros": true,
+      "liquidez_dia": 18294611.209207535,
+      "volumen_relativo": 0.83,
+      "volatilidad_diaria_pct": 1.79,
+      "sesiones_hasta_stop": 48,
+      "distancia_max_52s_pct": 0.0,
+      "metodo_datos": "periodo_220d",
+      "noticias": {
+        "sentimiento_total": 1,
+        "titulares": [
+          {
+            "titulo": "HECHOS RELEVANTES.-CIRSA ENTERPRISES, S.A. La Sociedad remite la presentación sobre la operación de fusión con[...] - Bolsamania",
+            "fuente": "Bolsamania",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "Lottomatica y CIRSA acuerdan su fusión - GI Español",
+            "fuente": "GI Español",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "La italiana Lottomatica comprará la española CIRSA para crear un gigante de las apuestas respaldado por Blackstone - MarketScreener España",
+            "fuente": "MarketScreener España",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "profundizacion": {
+        "sentimiento_adicional": 2,
+        "puntos_roe_sostenido": 2.72,
+        "verificado": true,
+        "ajuste": 0,
+        "titulares_adicionales": [
+          {
+            "titulo": "Las acciones de Lottomatica suben un 7% tras el acuerdo con Cirsa - Investing.com España",
+            "fuente": "Investing.com España",
+            "sentimiento": 2
+          },
+          {
+            "titulo": "Precio de acciones, noticias, cotización e historial de Lottomatica Group S.p.A. (LTMC.MI) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "La italiana Lottomatica comprará la española CIRSA para crear un gigante de las apuestas respaldado por Blackstone - MarketScreener España",
+            "fuente": "MarketScreener España",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "resumen_negocio": "Lottomatica Group S.p.A., together with its subsidiaries, operates in the gaming market in Italy. The company operates through Online, Sports Franchise, and Gaming Franchise segments."
+    }
+  },
+  {
+    "id": "BGN.MI-2026-12-16",
+    "ticker": "BGN.MI",
+    "nombre": "Banca Generali S.p.A.",
+    "estado": "abierta",
+    "fecha_entrada": "2026-12-16",
+    "precio_entrada": 53.65,
+    "acciones": 1.863933,
+    "invertido": 100.0,
+    "posicion_ranking": 17,
+    "tramo": "11-20",
+    "score": 45.0,
+    "potencial_pct": 32.2,
+    "tarjeta": {
+      "ticker": "BGN.MI",
+      "nombre_empresa": "Banca Generali S.p.A.",
+      "isin": null,
+      "sector": "Financial Services",
+      "score": 45.0,
+      "version_scoring": 33,
+      "precio_actual": 53.65,
+      "consenso": "buy",
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 5.2,
+        "pct_strong_buy": 28.6,
+        "pct_vender": 0.0,
+        "total_analistas": 7
+      },
+      "precio_objetivo_medio": 70.9,
+      "dispersion_pct": 20.0,
+      "momentum_30d_pct": -9.5,
+      "momentum_5d_pct": -5.9,
+      "fuerza_relativa_pct": -5.4,
+      "regimen_mercado": "adverso",
+      "indice_referencia": "^STOXX50E",
+      "rsi_14": 30.2,
+      "tendencia_tecnica": "bajista",
+      "sma50": 58.61,
+      "sma200": 59.54,
+      "tendencia_analistas": "mejorando",
+      "catalizador_resultados": null,
+      "cotiza_en_euros": true,
+      "liquidez_dia": 11938497.78560257,
+      "volumen_relativo": 0.76,
+      "volatilidad_diaria_pct": 1.57,
+      "sesiones_hasta_stop": 63,
+      "distancia_max_52s_pct": -21.3,
+      "metodo_datos": "periodo_220d",
+      "noticias": {
+        "sentimiento_total": 2,
+        "titulares": [
+          {
+            "titulo": "Generali says MPS bid for Banca Generali offers 'growth opportunities' - Reuters",
+            "fuente": "Reuters",
+            "sentimiento": 2
+          },
+          {
+            "titulo": "Banca Generali registra una captación neta de 513 millones EUR en noviembre - MarketScreener España",
+            "fuente": "MarketScreener España",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "Monte dei Paschi ofrece comprar Banco BPM y Banca Generali por 34.000 millones para evitar la adquisición de Intesa - El Economista",
+            "fuente": "El Economista",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "profundizacion": {
+        "sentimiento_adicional": 0,
+        "puntos_roe_sostenido": 3.0,
+        "verificado": true,
+        "ajuste": 0,
+        "titulares_adicionales": [
+          {
+            "titulo": "Banca Generali lanza una emisión de bonos AT1 de 125 millones EUR al 6,65% - MarketScreener España",
+            "fuente": "MarketScreener España",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "Banca Generali S.p.A. (BIT:BGN) adquiere una participación del 75% en Investlinx Investment Management Limited - MarketScreener España",
+            "fuente": "MarketScreener España",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "Mediobanca lanza oferta de €6.300 millones por Banca Generali - Bloomberg",
+            "fuente": "Bloomberg",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "resumen_negocio": "Banca Generali S.p.A. distributes financial products and services for high net worth, affluent and private customers through financial advisors in Italy. The company operates through Private Banking CGU (PB CGU) and Senior Partner CGU (SP CGU) segments."
+    }
+  },
+  {
+    "id": "CS.PA-2026-12-16",
+    "ticker": "CS.PA",
+    "nombre": "AXA SA",
+    "estado": "abierta",
+    "fecha_entrada": "2026-12-16",
+    "precio_entrada": 45.91,
+    "acciones": 2.178175,
+    "invertido": 100.0,
+    "posicion_ranking": 30,
+    "tramo": "21-30",
+    "score": 40.0,
+    "potencial_pct": 14.1,
+    "tarjeta": {
+      "ticker": "CS.PA",
+      "nombre_empresa": "AXA SA",
+      "isin": null,
+      "sector": "Financial Services",
+      "score": 40.0,
+      "version_scoring": 33,
+      "precio_actual": 45.91,
+      "consenso": "buy",
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 8.3,
+        "pct_strong_buy": 41.2,
+        "pct_vender": 0.0,
+        "total_analistas": 17
+      },
+      "precio_objetivo_medio": 52.37412,
+      "dispersion_pct": 83.3,
+      "momentum_30d_pct": -0.4,
+      "momentum_5d_pct": -3.4,
+      "fuerza_relativa_pct": 3.7,
+      "regimen_mercado": "adverso",
+      "indice_referencia": "^STOXX50E",
+      "rsi_14": 51.7,
+      "tendencia_tecnica": "alcista",
+      "sma50": 44.68,
+      "sma200": 42.3,
+      "tendencia_analistas": "estable",
+      "catalizador_resultados": null,
+      "cotiza_en_euros": true,
+      "liquidez_dia": 127575885.19836426,
+      "volumen_relativo": 0.83,
+      "volatilidad_diaria_pct": 1.09,
+      "sesiones_hasta_stop": 132,
+      "distancia_max_52s_pct": -3.5,
+      "metodo_datos": "periodo_220d",
+      "noticias": {
+        "sentimiento_total": 1,
+        "titulares": [
+          {
+            "titulo": "AXA : recomendación de compra de RBC - MarketScreener España",
+            "fuente": "MarketScreener España",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "Gráfico de acciones interactivo de AXA World Funds - Europe Real Estate(AW4A.MU) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "La filial de AXA en Hong Kong y Macao revela un acceso no autorizado a datos de clientes y asesores - CEO Economy",
+            "fuente": "CEO Economy",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "profundizacion": null,
+      "resumen_negocio": "AXA SA, through its subsidiaries, provides insurance, asset management, and banking services worldwide. The company operates through France, Europe, AXA XL, Asia, Africa & EME-LATAM, and Transversal & Other segments."
     }
   }
 ]
