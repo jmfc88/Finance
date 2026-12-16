@@ -60492,7 +60492,7 @@
     "id": "BGN.MI-2026-11-26",
     "ticker": "BGN.MI",
     "nombre": "Banca Generali S.p.A.",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-11-26",
     "precio_entrada": 57.2,
     "acciones": 1.748252,
@@ -60576,6 +60576,54 @@
         ]
       },
       "resumen_negocio": "Banca Generali S.p.A. distributes financial products and services for high net worth, affluent and private customers through financial advisors in Italy. The company operates through Private Banking CGU (PB CGU) and Senior Partner CGU (SP CGU) segments."
+    },
+    "precio_salida": 53.7222,
+    "fecha_salida": "2026-12-16",
+    "sesiones": 14,
+    "motivo_salida": "stop inicial",
+    "rentabilidad_bruta_pct": -6.08,
+    "rentabilidad_neta_pct": -8.08,
+    "resultado_neto_eur": -8.08,
+    "indice_pct": -0.82,
+    "vs_indice_pct": -7.26,
+    "rentabilidad_7d_pct": -1.31,
+    "exito": false,
+    "llego_al_objetivo": false,
+    "sesiones_hasta_equilibrio": null,
+    "precio_equilibrio": 58.344,
+    "estado_resultado": "perdida",
+    "explicacion": "Aguanto un tiempo y acabo saltando el stop con perdida. La tesis tardo en romperse; puede ser el mercado y no la seleccion.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": -8.08,
+        "neto_pct": -8.08,
+        "sesiones": 14,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": -4.97,
+        "neto_pct": -4.97,
+        "sesiones": 7,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": -5.97,
+        "neto_pct": -5.97,
+        "sesiones": 11,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x4": {
+        "neto_eur": -7.96,
+        "neto_pct": -7.96,
+        "sesiones": 14,
+        "motivo": "stop inicial"
+      },
+      "stop corto (5%)": {
+        "neto_eur": -7.0,
+        "neto_pct": -7.0,
+        "sesiones": 11,
+        "motivo": "stop-loss"
+      }
     }
   },
   {
@@ -68392,6 +68440,191 @@
         ]
       },
       "resumen_negocio": "RELX PLC, together with its subsidiaries, provides information-based analytics and decision tools for professional and business customers in North America, Europe, and internationally."
+    }
+  },
+  {
+    "id": "ASRNL.AS-2026-12-16",
+    "ticker": "ASRNL.AS",
+    "nombre": "ASR Nederland N.V.",
+    "estado": "abierta",
+    "fecha_entrada": "2026-12-16",
+    "precio_entrada": 77.56,
+    "acciones": 1.289324,
+    "invertido": 100.0,
+    "posicion_ranking": 23,
+    "tramo": "21-30",
+    "score": 42.8,
+    "potencial_pct": 7.8,
+    "tarjeta": {
+      "ticker": "ASRNL.AS",
+      "nombre_empresa": "ASR Nederland N.V.",
+      "isin": null,
+      "sector": "Financial Services",
+      "score": 42.8,
+      "version_scoring": 33,
+      "precio_actual": 77.56,
+      "consenso": "buy",
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 7.7,
+        "pct_strong_buy": 33.3,
+        "pct_vender": 0.0,
+        "total_analistas": 15
+      },
+      "precio_objetivo_medio": 83.62571,
+      "dispersion_pct": 92.4,
+      "momentum_30d_pct": -2.1,
+      "momentum_5d_pct": -4.7,
+      "fuerza_relativa_pct": 2.8,
+      "regimen_mercado": "adverso",
+      "indice_referencia": "^STOXX50E",
+      "rsi_14": 52.9,
+      "tendencia_tecnica": "alcista",
+      "sma50": 77.11,
+      "sma200": 68.05,
+      "tendencia_analistas": "mejorando",
+      "catalizador_resultados": null,
+      "cotiza_en_euros": true,
+      "liquidez_dia": 40119231.226135254,
+      "volumen_relativo": 1.02,
+      "volatilidad_diaria_pct": 1.59,
+      "sesiones_hasta_stop": 61,
+      "distancia_max_52s_pct": -5.9,
+      "metodo_datos": "periodo_220d",
+      "noticias": {
+        "sentimiento_total": 4,
+        "titulares": [
+          {
+            "titulo": "Earnings call transcript: ASR Nederland posts record H1 2026 profit, stock steady - Investing.com",
+            "fuente": "Investing.com",
+            "sentimiento": 2
+          },
+          {
+            "titulo": "ASR convence con su plan a tres años y sus acciones suben - MarketScreener España",
+            "fuente": "MarketScreener España",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "ASR Nederland to Cut 15% of Workforce as AI Investment Accelerates; Shares Hit Record - BigGo Finance",
+            "fuente": "BigGo Finance",
+            "sentimiento": 1
+          }
+        ]
+      },
+      "profundizacion": {
+        "sentimiento_adicional": 0,
+        "puntos_roe_sostenido": 0.0,
+        "verificado": true,
+        "ajuste": 0,
+        "titulares_adicionales": [
+          {
+            "titulo": "Acciones ASR Nederland N.V. - Cotizacion ASRNL Euronext Amsterdam - MarketScreener España",
+            "fuente": "MarketScreener España",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "Precio de acciones, noticias, cotización e historial de ASR Nederland N.V. (ASRNL.AS) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "resumen_negocio": "ASR Nederland N.V. provides insurance, pensions, and mortgages products and services for consumers, businesses, and employers in the Netherlands. The company operates through five segments: Non-Life, Life, Asset Management, Distribution and Services, and Holding and Other."
+    }
+  },
+  {
+    "id": "ENGI.PA-2026-12-16",
+    "ticker": "ENGI.PA",
+    "nombre": "Engie SA",
+    "estado": "abierta",
+    "fecha_entrada": "2026-12-16",
+    "precio_entrada": 26.22,
+    "acciones": 3.813883,
+    "invertido": 100.0,
+    "posicion_ranking": 24,
+    "tramo": "21-30",
+    "score": 42.7,
+    "potencial_pct": 16.9,
+    "tarjeta": {
+      "ticker": "ENGI.PA",
+      "nombre_empresa": "Engie SA",
+      "isin": null,
+      "sector": "Utilities",
+      "score": 42.7,
+      "version_scoring": 33,
+      "precio_actual": 26.22,
+      "consenso": "buy",
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 7.6,
+        "pct_strong_buy": 31.6,
+        "pct_vender": 0.0,
+        "total_analistas": 19
+      },
+      "precio_objetivo_medio": 30.66111,
+      "dispersion_pct": 49.0,
+      "momentum_30d_pct": 3.7,
+      "momentum_5d_pct": -1.1,
+      "fuerza_relativa_pct": 8.6,
+      "regimen_mercado": "adverso",
+      "indice_referencia": "^STOXX50E",
+      "rsi_14": 73.5,
+      "tendencia_tecnica": "alcista",
+      "sma50": 24.32,
+      "sma200": 25.71,
+      "tendencia_analistas": "estable",
+      "catalizador_resultados": null,
+      "cotiza_en_euros": true,
+      "liquidez_dia": 96622881.54398346,
+      "volumen_relativo": 1.04,
+      "volatilidad_diaria_pct": 1.12,
+      "sesiones_hasta_stop": 124,
+      "distancia_max_52s_pct": -6.8,
+      "metodo_datos": "periodo_220d",
+      "noticias": {
+        "sentimiento_total": 0,
+        "titulares": [
+          {
+            "titulo": "Datos y precios históricos de acciones de Engie SA (GZFB.DU) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "Engie pide al nuevo Gobierno bajar los impuestos a la electricidad y desbloquear el acceso a las redes - El Español",
+            "fuente": "El Español",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "Engie acuerda con Caisse des Dépôts la venta del 30% de Storengy, valorada en 4.900 millones - El Economista",
+            "fuente": "El Economista",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "profundizacion": {
+        "sentimiento_adicional": 5,
+        "puntos_roe_sostenido": 0.12,
+        "verificado": true,
+        "ajuste": 0,
+        "titulares_adicionales": [
+          {
+            "titulo": "Las acciones de Engie suben tras superar previsiones y mejorar perspectivas - Investing.com España",
+            "fuente": "Investing.com España",
+            "sentimiento": 3
+          },
+          {
+            "titulo": "La energética francesa Engie multiplica por diez sus beneficios en 2023 y gana 2.208 millones de euros - El Español",
+            "fuente": "El Español",
+            "sentimiento": 2
+          },
+          {
+            "titulo": "Los analistas opinan hoy: Engie, Technip, GTT, Vallourec... la energía, protagonista - MarketScreener España",
+            "fuente": "MarketScreener España",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "resumen_negocio": "Engie SA engages in renewables and decentralized and low-carbon energy networks in France, Europe, North America, Asia, the Middle East, Oceania, South America, Africa, and internationally."
     }
   }
 ]
