@@ -57273,7 +57273,7 @@
     "id": "FBK.MI-2026-11-20",
     "ticker": "FBK.MI",
     "nombre": "FinecoBank Banca Fineco S.p.A.",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-11-20",
     "precio_entrada": 21.44,
     "acciones": 4.664179,
@@ -57357,6 +57357,90 @@
         ]
       },
       "resumen_negocio": "FinecoBank Banca Fineco S.p.A. provides banking, credit, trading and investment services in Italy. It offers banking services, including current account services, payment services, mortgages, overdrafts, and personal loans, as well as debit, credit, and prepaid cards; and brokerage services comprising order execution services on behalf of customers with direct access to global equity markets, as well as trading of..."
+    },
+    "precio_salida": 21.18,
+    "fecha_salida": "2026-12-18",
+    "sesiones": 20,
+    "motivo_salida": "plazo maximo",
+    "rentabilidad_bruta_pct": -1.21,
+    "rentabilidad_neta_pct": -3.21,
+    "resultado_neto_eur": -3.21,
+    "indice_pct": 2.56,
+    "vs_indice_pct": -5.77,
+    "rentabilidad_7d_pct": 1.21,
+    "exito": false,
+    "llego_al_objetivo": false,
+    "sesiones_hasta_equilibrio": null,
+    "precio_equilibrio": 21.8688,
+    "estado_resultado": "perdida",
+    "explicacion": "Aguanto un tiempo y acabo saltando el stop con perdida. La tesis tardo en romperse; puede ser el mercado y no la seleccion.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": -3.21,
+        "neto_pct": -3.21,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": -4.65,
+        "neto_pct": -4.65,
+        "sesiones": 3,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": -5.58,
+        "neto_pct": -5.58,
+        "sesiones": 15,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x4": {
+        "neto_eur": -3.21,
+        "neto_pct": -3.21,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "actual (8% / +5% / 5%)": {
+        "neto_eur": -3.21,
+        "neto_pct": -3.21,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "trailing suelto (7%)": {
+        "neto_eur": -3.21,
+        "neto_pct": -3.21,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "trailing pegado (3%)": {
+        "neto_eur": -3.21,
+        "neto_pct": -3.21,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "arranca antes (+3%)": {
+        "neto_eur": -3.21,
+        "neto_pct": -3.21,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "arranca despues (+8%)": {
+        "neto_eur": -3.21,
+        "neto_pct": -3.21,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "stop corto (5%)": {
+        "neto_eur": -3.21,
+        "neto_pct": -3.21,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "sin trailing, solo stop": {
+        "neto_eur": -3.21,
+        "neto_pct": -3.21,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      }
     }
   },
   {
@@ -57811,7 +57895,7 @@
     "id": "ORA.PA-2026-11-20",
     "ticker": "ORA.PA",
     "nombre": "Orange S.A.",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-11-20",
     "precio_entrada": 15.09,
     "acciones": 6.626905,
@@ -57900,6 +57984,90 @@
         ]
       },
       "resumen_negocio": "Orange S.A. operates as a telecommunications operator in France and internationally. The company offers mobile services, such as voice, SMS, and data; and fixed broadband and narrowband services, as well as B2B fixed solutions and network services, including voice and data services."
+    },
+    "precio_salida": 16.875,
+    "fecha_salida": "2026-12-18",
+    "sesiones": 20,
+    "motivo_salida": "plazo maximo",
+    "rentabilidad_bruta_pct": 11.83,
+    "rentabilidad_neta_pct": 9.83,
+    "resultado_neto_eur": 9.83,
+    "indice_pct": 2.56,
+    "vs_indice_pct": 7.27,
+    "rentabilidad_7d_pct": -0.13,
+    "exito": true,
+    "llego_al_objetivo": true,
+    "sesiones_hasta_equilibrio": 16,
+    "precio_equilibrio": 15.3918,
+    "estado_resultado": "beneficio",
+    "explicacion": "Dejo 9.83 EUR limpios: por encima del liston de los 5 EUR.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": 9.83,
+        "neto_pct": 9.83,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": -4.04,
+        "neto_pct": -4.04,
+        "sesiones": 1,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": -4.04,
+        "neto_pct": -4.04,
+        "sesiones": 1,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x4": {
+        "neto_eur": -5.05,
+        "neto_pct": -5.05,
+        "sesiones": 1,
+        "motivo": "stop inicial"
+      },
+      "actual (8% / +5% / 5%)": {
+        "neto_eur": 9.83,
+        "neto_pct": 9.83,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "trailing suelto (7%)": {
+        "neto_eur": 9.83,
+        "neto_pct": 9.83,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "trailing pegado (3%)": {
+        "neto_eur": 9.83,
+        "neto_pct": 9.83,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "arranca antes (+3%)": {
+        "neto_eur": 9.83,
+        "neto_pct": 9.83,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "arranca despues (+8%)": {
+        "neto_eur": 9.83,
+        "neto_pct": 9.83,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "stop corto (5%)": {
+        "neto_eur": 9.83,
+        "neto_pct": 9.83,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "sin trailing, solo stop": {
+        "neto_eur": 9.83,
+        "neto_pct": 9.83,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      }
     }
   },
   {
@@ -69828,6 +69996,79 @@
       },
       "profundizacion": null,
       "resumen_negocio": "Exor N.V. engages in the automotive, agriculture and construction, sports car, commercial vehicle, health technology, football and powertrain businesses in the Netherlands and internationally."
+    }
+  },
+  {
+    "id": "NXG.AX-2026-12-18",
+    "ticker": "NXG.AX",
+    "nombre": "NexGen Energy Ltd.",
+    "estado": "abierta",
+    "fecha_entrada": "2026-12-18",
+    "precio_entrada": 11.6,
+    "acciones": 8.62069,
+    "invertido": 100.0,
+    "posicion_ranking": 26,
+    "tramo": "21-30",
+    "score": 41.7,
+    "potencial_pct": 71.2,
+    "tarjeta": {
+      "ticker": "NXG.AX",
+      "nombre_empresa": "NexGen Energy Ltd.",
+      "isin": null,
+      "sector": "Energy",
+      "score": 41.7,
+      "version_scoring": 33,
+      "precio_actual": 11.6,
+      "consenso": "strong_buy",
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 7.8,
+        "pct_strong_buy": 28.6,
+        "pct_vender": 0.0,
+        "total_analistas": 7
+      },
+      "precio_objetivo_medio": 19.853455,
+      "dispersion_pct": 78.0,
+      "momentum_30d_pct": 8.9,
+      "momentum_5d_pct": 6.0,
+      "fuerza_relativa_pct": 10.9,
+      "regimen_mercado": "adverso",
+      "indice_referencia": "^GSPC",
+      "rsi_14": 60.2,
+      "tendencia_tecnica": "mixta",
+      "sma50": 11.49,
+      "sma200": 14.12,
+      "tendencia_analistas": "estable",
+      "catalizador_resultados": null,
+      "cotiza_en_euros": false,
+      "liquidez_dia": 7771913.796965599,
+      "volumen_relativo": 1.14,
+      "volatilidad_diaria_pct": 2.09,
+      "sesiones_hasta_stop": 35,
+      "distancia_max_52s_pct": -36.7,
+      "metodo_datos": "periodo_220d",
+      "noticias": {
+        "sentimiento_total": 3,
+        "titulares": [
+          {
+            "titulo": "RBC Capital Maintains NexGen Energy(NXE.US) With Buy Rating, Raises Target Price to $13.86 - Moomoo",
+            "fuente": "Moomoo",
+            "sentimiento": 2
+          },
+          {
+            "titulo": "NexGen Energy Ltd. : Barrenjoey Markets mantiene su recomendación de compra - MarketScreener España",
+            "fuente": "MarketScreener España",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "Gráfico de rentabilidades estacionales de NexGen Energy Ltd. (6NEA.F) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "profundizacion": null,
+      "resumen_negocio": "NexGen Energy Ltd., an exploration and development stage company, engages in the acquisition, exploration, evaluation, and development of uranium properties in Canada. The company holds a 100% interest in the Rook I project that consists of 32 contiguous mineral claims totaling an area of approximately 35,065 hectares located in the southwestern Athabasca Basin of Saskatchewan."
     }
   }
 ]
