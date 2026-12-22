@@ -69845,7 +69845,7 @@
     "id": "ORCL-2026-12-17",
     "ticker": "ORCL",
     "nombre": "Oracle Corporation",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-12-17",
     "precio_entrada": 119.34,
     "acciones": 0.837942,
@@ -69934,6 +69934,48 @@
         ]
       },
       "resumen_negocio": "Oracle Corporation offers products and services that build, run and support enterprise information technology frameworks worldwide. Its Oracle cloud software as a service offering includes various cloud software applications, including Oracle Fusion cloud enterprise resource planning ERP, Oracle Fusion cloud enterprise performance management EPM, Oracle Fusion cloud supply chain and manufacturing management SCM..."
+    },
+    "precio_salida": 122.9202,
+    "fecha_salida": "2026-12-22",
+    "sesiones": 3,
+    "motivo_salida": "stop subido",
+    "rentabilidad_bruta_pct": 3.0,
+    "rentabilidad_neta_pct": 1.0,
+    "resultado_neto_eur": 1.0,
+    "indice_pct": 1.41,
+    "vs_indice_pct": -0.41,
+    "rentabilidad_7d_pct": null,
+    "exito": false,
+    "llego_al_objetivo": false,
+    "sesiones_hasta_equilibrio": null,
+    "precio_equilibrio": 121.7268,
+    "estado_resultado": "flojo",
+    "explicacion": "Acabo en positivo (1.00 EUR) pero sin llegar a los 5 EUR limpios. La escalera protegio la ganancia, aunque fuera pequena.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 3,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 3,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 3,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x4": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 3,
+        "motivo": "stop subido"
+      }
     }
   },
   {
@@ -70868,6 +70910,101 @@
         ]
       },
       "resumen_negocio": "Sonae, SGPS, S.A. operates a portfolio of businesses in retail, real estate, telecommunications, technology, and financial services in Portugal and internationally. The company operates through six segments: MC, Worten, Musti, Sierra, Bright Pixel, and NOS."
+    }
+  },
+  {
+    "id": "STMPA.PA-2026-12-22",
+    "ticker": "STMPA.PA",
+    "nombre": "STMicroelectronics N.V.",
+    "estado": "abierta",
+    "fecha_entrada": "2026-12-22",
+    "precio_entrada": 41.935,
+    "acciones": 2.384643,
+    "invertido": 100.0,
+    "posicion_ranking": 23,
+    "tramo": "21-30",
+    "score": 47.1,
+    "potencial_pct": 46.6,
+    "tarjeta": {
+      "ticker": "STMPA.PA",
+      "nombre_empresa": "STMicroelectronics N.V.",
+      "isin": null,
+      "sector": "Technology",
+      "score": 47.1,
+      "version_scoring": 33,
+      "precio_actual": 41.935,
+      "consenso": "buy",
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 3.2,
+        "pct_strong_buy": 14.3,
+        "pct_vender": 0.0,
+        "total_analistas": 21
+      },
+      "precio_objetivo_medio": 61.48222,
+      "dispersion_pct": 60.0,
+      "momentum_30d_pct": 5.1,
+      "momentum_5d_pct": 12.2,
+      "fuerza_relativa_pct": 3.2,
+      "regimen_mercado": "neutro",
+      "indice_referencia": "^STOXX50E",
+      "rsi_14": 59.3,
+      "tendencia_tecnica": "mixta",
+      "sma50": 40.05,
+      "sma200": 46.06,
+      "tendencia_analistas": "mejorando",
+      "catalizador_resultados": null,
+      "cotiza_en_euros": true,
+      "liquidez_dia": 89235640.3257637,
+      "volumen_relativo": 1.13,
+      "volatilidad_diaria_pct": 3.69,
+      "sesiones_hasta_stop": 11,
+      "distancia_max_52s_pct": -39.3,
+      "metodo_datos": "periodo_220d",
+      "noticias": {
+        "sentimiento_total": 3,
+        "titulares": [
+          {
+            "titulo": "STMicroelectronics climbs 8% amid expanded AWS supply agreement (STM) - Seeking Alpha",
+            "fuente": "Seeking Alpha",
+            "sentimiento": 2
+          },
+          {
+            "titulo": "STMicroelectronics N.V. Completes Acquisition of PICadvanced to Expand Silicon-Photonics Capabilities - Nasdaq",
+            "fuente": "Nasdaq",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "STMicroelectronics NV (SGMR.MU) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+            "fuente": "Yahoo! Finance Canada",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "profundizacion": {
+        "sentimiento_adicional": 3,
+        "puntos_roe_sostenido": 0.18,
+        "verificado": true,
+        "ajuste": 0,
+        "titulares_adicionales": [
+          {
+            "titulo": "STMicroelectronics aims to double STM32 revenue as data centres fuel growth - Reuters",
+            "fuente": "Reuters",
+            "sentimiento": 2
+          },
+          {
+            "titulo": "¿Por qué suben hoy las acciones de STMicroelectronics NV? - Investing.com España",
+            "fuente": "Investing.com España",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "Calificaciones, estimaciones y previsiones de analistas de STMicroelectronics NV (SGMR.HA) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "resumen_negocio": "STMicroelectronics N.V., together with its subsidiaries, designs, develops, manufactures, and sells semiconductor products in Europe, the Middle East, Africa, the Americas, and the Asia Pacific."
     }
   }
 ]
