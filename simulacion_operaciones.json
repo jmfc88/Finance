@@ -67779,7 +67779,7 @@
     "id": "TTE.PA-2026-12-12",
     "ticker": "TTE.PA",
     "nombre": "TotalEnergies SE",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-12-12",
     "precio_entrada": 76.13,
     "acciones": 1.313543,
@@ -67868,6 +67868,48 @@
         ]
       },
       "resumen_negocio": "TotalEnergies SE, an integrated energy company, produces and markets oil and biofuels, natural gas, biogas and low-carbon hydrogen, renewables, and electricity in France, the United States, Europe, Africa, and internationally."
+    },
+    "precio_salida": 78.4139,
+    "fecha_salida": "2026-12-23",
+    "sesiones": 8,
+    "motivo_salida": "stop subido",
+    "rentabilidad_bruta_pct": 3.0,
+    "rentabilidad_neta_pct": 1.0,
+    "resultado_neto_eur": 1.0,
+    "indice_pct": 2.67,
+    "vs_indice_pct": -1.67,
+    "rentabilidad_7d_pct": 3.55,
+    "exito": false,
+    "llego_al_objetivo": false,
+    "sesiones_hasta_equilibrio": null,
+    "precio_equilibrio": 77.6526,
+    "estado_resultado": "flojo",
+    "explicacion": "Acabo en positivo (1.00 EUR) pero sin llegar a los 5 EUR limpios. La escalera protegio la ganancia, aunque fuera pequena.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 8,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": -4.04,
+        "neto_pct": -4.04,
+        "sesiones": 2,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": -4.04,
+        "neto_pct": -4.04,
+        "sesiones": 2,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x4": {
+        "neto_eur": -5.09,
+        "neto_pct": -5.09,
+        "sesiones": 2,
+        "motivo": "stop inicial"
+      }
     }
   },
   {
@@ -71005,6 +71047,91 @@
         ]
       },
       "resumen_negocio": "STMicroelectronics N.V., together with its subsidiaries, designs, develops, manufactures, and sells semiconductor products in Europe, the Middle East, Africa, the Americas, and the Asia Pacific."
+    }
+  },
+  {
+    "id": "BPE.MI-2026-12-23",
+    "ticker": "BPE.MI",
+    "nombre": "BPER Banca SpA",
+    "estado": "abierta",
+    "fecha_entrada": "2026-12-23",
+    "precio_entrada": 12.8,
+    "acciones": 7.8125,
+    "invertido": 100.0,
+    "posicion_ranking": 22,
+    "tramo": "21-30",
+    "score": 49.4,
+    "potencial_pct": 23.2,
+    "tarjeta": {
+      "ticker": "BPE.MI",
+      "nombre_empresa": "BPER Banca SpA",
+      "isin": null,
+      "sector": "Financial Services",
+      "score": 49.4,
+      "version_scoring": 33,
+      "precio_actual": 12.8,
+      "consenso": "buy",
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 3.9,
+        "pct_strong_buy": 33.3,
+        "pct_vender": 0.0,
+        "total_analistas": 12
+      },
+      "precio_objetivo_medio": 15.775,
+      "dispersion_pct": 22.1,
+      "momentum_30d_pct": 5.4,
+      "momentum_5d_pct": 8.8,
+      "fuerza_relativa_pct": 2.6,
+      "regimen_mercado": "neutro",
+      "indice_referencia": "^STOXX50E",
+      "rsi_14": 59.8,
+      "tendencia_tecnica": "alcista",
+      "sma50": 12.53,
+      "sma200": 12.61,
+      "tendencia_analistas": "estable",
+      "catalizador_resultados": null,
+      "cotiza_en_euros": true,
+      "liquidez_dia": 63865158.05146408,
+      "volumen_relativo": 1.0,
+      "volatilidad_diaria_pct": 1.43,
+      "sesiones_hasta_stop": 76,
+      "distancia_max_52s_pct": -11.3,
+      "metodo_datos": "periodo_220d",
+      "noticias": {
+        "sentimiento_total": 0,
+        "titulares": [
+          {
+            "titulo": "BPER Banca avanza en su recompra de acciones por más de 26 millones EUR - MarketScreener España",
+            "fuente": "MarketScreener España",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "BPER pone en marcha un programa de recompra de 30 millones EUR destinado a planes de incentivos - MarketScreener España",
+            "fuente": "MarketScreener España",
+            "sentimiento": 0
+          },
+          {
+            "titulo": "Perfil y datos de empresa de BPER Banca SpA (BPE.MI) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "profundizacion": {
+        "sentimiento_adicional": 0,
+        "puntos_roe_sostenido": 2.2,
+        "verificado": true,
+        "ajuste": 0,
+        "titulares_adicionales": [
+          {
+            "titulo": "Precio de acciones, noticias, cotización e historial de BPER Banca SpA (BPE.MI) - Yahoo",
+            "fuente": "Yahoo",
+            "sentimiento": 0
+          }
+        ]
+      },
+      "resumen_negocio": "BPER Banca SpA engages in the provision of banking products and services for individuals, and businesses and professionals in Italy and internationally. It offers current and saving accounts, loans, mortgages, insurance and social security, and digital banking and related services; cards; and investments and savings products and services."
     }
   }
 ]
