@@ -60775,7 +60775,7 @@
     "id": "BVI.PA-2026-11-26",
     "ticker": "BVI.PA",
     "nombre": "Bureau Veritas SA",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-11-26",
     "precio_entrada": 32.18,
     "acciones": 3.10752,
@@ -60864,6 +60864,90 @@
         ]
       },
       "resumen_negocio": "Bureau Veritas SA provides laboratory testing, inspection, and certification services. It operates through six segments: Marine & Offshore; Agri-Food & Commodities; Industry; Buildings & Infrastructure; Certification; and Consumer Products services."
+    },
+    "precio_salida": 32.79,
+    "fecha_salida": "2026-12-24",
+    "sesiones": 20,
+    "motivo_salida": "plazo maximo",
+    "rentabilidad_bruta_pct": 1.9,
+    "rentabilidad_neta_pct": -0.1,
+    "resultado_neto_eur": -0.1,
+    "indice_pct": 3.77,
+    "vs_indice_pct": -3.87,
+    "rentabilidad_7d_pct": 0.78,
+    "exito": false,
+    "llego_al_objetivo": false,
+    "sesiones_hasta_equilibrio": null,
+    "precio_equilibrio": 32.8236,
+    "estado_resultado": "plano",
+    "explicacion": "Veinte dias sin moverse. Con las comisiones esto es perder, y ademas tuvo bloqueada una posicion todo ese tiempo.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": -0.1,
+        "neto_pct": -0.1,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": -4.39,
+        "neto_pct": -4.39,
+        "sesiones": 1,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": -5.27,
+        "neto_pct": -5.27,
+        "sesiones": 1,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x4": {
+        "neto_eur": -0.1,
+        "neto_pct": -0.1,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "actual (8% / +5% / 5%)": {
+        "neto_eur": -0.1,
+        "neto_pct": -0.1,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "trailing suelto (7%)": {
+        "neto_eur": -0.1,
+        "neto_pct": -0.1,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "trailing pegado (3%)": {
+        "neto_eur": -0.1,
+        "neto_pct": -0.1,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "arranca antes (+3%)": {
+        "neto_eur": -0.1,
+        "neto_pct": -0.1,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "arranca despues (+8%)": {
+        "neto_eur": -0.1,
+        "neto_pct": -0.1,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "stop corto (5%)": {
+        "neto_eur": -0.1,
+        "neto_pct": -0.1,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      },
+      "sin trailing, solo stop": {
+        "neto_eur": -0.1,
+        "neto_pct": -0.1,
+        "sesiones": 20,
+        "motivo": "plazo maximo"
+      }
     }
   },
   {
