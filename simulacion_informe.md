@@ -1,6 +1,6 @@
 # Simulacion en paralelo
 
-Actualizado: 2026-12-28 20:02 · dia 127 de ejecucion
+Actualizado: 2026-12-28 23:21 · dia 127 de ejecucion
 Proxima revision de ponderacion en 8 dias.
 
 - Operaciones cerradas: **500**
