@@ -68589,7 +68589,7 @@
     "id": "ZIP.AX-2026-12-15",
     "ticker": "ZIP.AX",
     "nombre": "Zip Co Limited",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-12-15",
     "precio_entrada": 10.27,
     "acciones": 9.737098,
@@ -68662,6 +68662,60 @@
         "titulares_adicionales": []
       },
       "resumen_negocio": "Zip Co Limited engages in the provision of digital retail finance, personal finance, and payments solutions in Australia and the United States. The company offers retail line of credit products and personal loans; retail installment products; and Buy Now Pay Later installment products to consumers."
+    },
+    "precio_salida": 11.1496,
+    "fecha_salida": "2026-12-30",
+    "sesiones": 9,
+    "motivo_salida": "stop subido",
+    "rentabilidad_bruta_pct": 8.56,
+    "rentabilidad_neta_pct": 6.56,
+    "resultado_neto_eur": 6.56,
+    "indice_pct": 7.25,
+    "vs_indice_pct": -0.69,
+    "rentabilidad_7d_pct": 7.5,
+    "exito": true,
+    "llego_al_objetivo": true,
+    "sesiones_hasta_equilibrio": 4,
+    "precio_equilibrio": 10.4754,
+    "estado_resultado": "beneficio",
+    "explicacion": "Dejo 6.56 EUR limpios: por encima del liston de los 5 EUR.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": 6.56,
+        "neto_pct": 6.56,
+        "sesiones": 9,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": 6.56,
+        "neto_pct": 6.56,
+        "sesiones": 9,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": 6.56,
+        "neto_pct": 6.56,
+        "sesiones": 9,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x4": {
+        "neto_eur": 6.56,
+        "neto_pct": 6.56,
+        "sesiones": 9,
+        "motivo": "stop subido"
+      },
+      "trailing pegado (3%)": {
+        "neto_eur": 6.43,
+        "neto_pct": 6.43,
+        "sesiones": 9,
+        "motivo": "trailing"
+      },
+      "stop corto (5%)": {
+        "neto_eur": -7.0,
+        "neto_pct": -7.0,
+        "sesiones": 1,
+        "motivo": "stop-loss"
+      }
     }
   },
   {
@@ -69158,7 +69212,7 @@
     "id": "AAI.AX-2026-12-16",
     "ticker": "AAI.AX",
     "nombre": "Alcoa Corporation",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-12-16",
     "precio_entrada": 53.16,
     "acciones": 1.881114,
@@ -69224,6 +69278,48 @@
       },
       "profundizacion": null,
       "resumen_negocio": "Alcoa Corporation, together with its subsidiaries, engages in the bauxite mining, alumina refining, aluminum production, and energy generation business in Australia, Brazil, Canada, Iceland, Norway, Spain, the United States, and internationally."
+    },
+    "precio_salida": 54.7548,
+    "fecha_salida": "2026-12-30",
+    "sesiones": 8,
+    "motivo_salida": "stop subido",
+    "rentabilidad_bruta_pct": 3.0,
+    "rentabilidad_neta_pct": 1.0,
+    "resultado_neto_eur": 1.0,
+    "indice_pct": 6.01,
+    "vs_indice_pct": -5.01,
+    "rentabilidad_7d_pct": 4.55,
+    "exito": false,
+    "llego_al_objetivo": false,
+    "sesiones_hasta_equilibrio": null,
+    "precio_equilibrio": 54.2232,
+    "estado_resultado": "flojo",
+    "explicacion": "Acabo en positivo (1.00 EUR) pero sin llegar a los 5 EUR limpios. La escalera protegio la ganancia, aunque fuera pequena.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 8,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 8,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 8,
+        "motivo": "stop subido"
+      },
+      "escalera + stop vol x4": {
+        "neto_eur": 1.0,
+        "neto_pct": 1.0,
+        "sesiones": 8,
+        "motivo": "stop subido"
+      }
     }
   },
   {
