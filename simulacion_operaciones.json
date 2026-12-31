@@ -72908,7 +72908,7 @@
     "id": "RKT-2026-12-30",
     "ticker": "RKT",
     "nombre": "Rocket Companies, Inc.",
-    "estado": "abierta",
+    "estado": "cerrada",
     "fecha_entrada": "2026-12-30",
     "precio_entrada": 15.22,
     "acciones": 6.570302,
@@ -72997,6 +72997,48 @@
         ]
       },
       "resumen_negocio": "Rocket Companies, Inc., a fintech company, engages in the mortgage, real estate, and personal finance businesses in the United States and Canada. It operates in two segments, Direct to Consumer and Partner Network."
+    },
+    "precio_salida": 14.2946,
+    "fecha_salida": "2026-12-31",
+    "sesiones": 1,
+    "motivo_salida": "stop inicial",
+    "rentabilidad_bruta_pct": -6.08,
+    "rentabilidad_neta_pct": -8.08,
+    "resultado_neto_eur": -8.08,
+    "indice_pct": -1.27,
+    "vs_indice_pct": -6.81,
+    "rentabilidad_7d_pct": null,
+    "exito": false,
+    "llego_al_objetivo": false,
+    "sesiones_hasta_equilibrio": null,
+    "precio_equilibrio": 15.5244,
+    "estado_resultado": "nefasta",
+    "explicacion": "El stop salto en solo 1 sesion y con perdida (-8.08 EUR). La entrada estaba mal desde el principio: aqui falla la recomendacion, no el mercado.",
+    "variantes": {
+      "LA REAL (escalera 25/08)": {
+        "neto_eur": -8.08,
+        "neto_pct": -8.08,
+        "sesiones": 1,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x2.5": {
+        "neto_eur": -6.21,
+        "neto_pct": -6.21,
+        "sesiones": 1,
+        "motivo": "stop inicial"
+      },
+      "escalera + stop vol x3": {
+        "neto_eur": -7.45,
+        "neto_pct": -7.45,
+        "sesiones": 1,
+        "motivo": "stop inicial"
+      },
+      "stop corto (5%)": {
+        "neto_eur": -7.0,
+        "neto_pct": -7.0,
+        "sesiones": 1,
+        "motivo": "stop-loss"
+      }
     }
   },
   {
@@ -73187,6 +73229,79 @@
         ]
       },
       "resumen_negocio": "Renault SA engages in the design, manufacture, sale, repair, maintenance, and leasing of motor vehicles in Europe, Eurasia, Africa, the Middle East, the Asia Pacific, and the Americas."
+    }
+  },
+  {
+    "id": "WKL.AS-2026-12-31",
+    "ticker": "WKL.AS",
+    "nombre": "Wolters Kluwer N.V.",
+    "estado": "abierta",
+    "fecha_entrada": "2026-12-31",
+    "precio_entrada": 97.8,
+    "acciones": 1.022495,
+    "invertido": 100.0,
+    "posicion_ranking": 29,
+    "tramo": "21-30",
+    "score": 41.3,
+    "potencial_pct": 5.2,
+    "tarjeta": {
+      "ticker": "WKL.AS",
+      "nombre_empresa": "Wolters Kluwer N.V.",
+      "isin": null,
+      "sector": "Industrials",
+      "score": 41.3,
+      "version_scoring": 33,
+      "precio_actual": 97.8,
+      "consenso": "buy",
+      "consenso_real": {
+        "excluida": false,
+        "empujon": 3.4,
+        "pct_strong_buy": 18.8,
+        "pct_vender": 6.2,
+        "total_analistas": 16
+      },
+      "precio_objetivo_medio": 102.875,
+      "dispersion_pct": 92.3,
+      "momentum_30d_pct": 11.3,
+      "momentum_5d_pct": 0.2,
+      "fuerza_relativa_pct": 7.7,
+      "regimen_mercado": "neutro",
+      "indice_referencia": "^STOXX50E",
+      "rsi_14": 73.9,
+      "tendencia_tecnica": "alcista",
+      "sma50": 90.61,
+      "sma200": 71.23,
+      "tendencia_analistas": "estable",
+      "catalizador_resultados": null,
+      "cotiza_en_euros": true,
+      "liquidez_dia": 80128498.5914917,
+      "volumen_relativo": 0.51,
+      "volatilidad_diaria_pct": 1.21,
+      "sesiones_hasta_stop": 106,
+      "distancia_max_52s_pct": -0.1,
+      "metodo_datos": "periodo_220d",
+      "noticias": {
+        "sentimiento_total": 4,
+        "titulares": [
+          {
+            "titulo": "Doximity and Wolters Kluwer Expand UpToDate Partnership - Wolters Kluwer",
+            "fuente": "Wolters Kluwer",
+            "sentimiento": 2
+          },
+          {
+            "titulo": "IA, ¿un punto de inflexión para la gestión de contratos? - Wolters Kluwer",
+            "fuente": "Wolters Kluwer",
+            "sentimiento": 1
+          },
+          {
+            "titulo": "Wolters Kluwer N.V. (WTKWY) Legal AI Teach-In: Libra Workspace Deployment and Growth Opportunities - Slideshow - Seeking Alpha",
+            "fuente": "Seeking Alpha",
+            "sentimiento": 1
+          }
+        ]
+      },
+      "profundizacion": null,
+      "resumen_negocio": "Wolters Kluwer N.V. provides information, software solutions, and services for professionals in the Netherlands, rest of Europe, the United States, Canada, the Asia Pacific, and internationally."
     }
   }
 ]
