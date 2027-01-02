@@ -1,7 +1,7 @@
 # Simulacion en paralelo
 
-Actualizado: 2027-01-01 23:36 · dia 131 de ejecucion
-Proxima revision de ponderacion en 4 dias.
+Actualizado: 2027-01-02 02:01 · dia 132 de ejecucion
+Proxima revision de ponderacion en 3 dias.
 
 - Operaciones cerradas: **506**
 - Operaciones abiertas: 75
